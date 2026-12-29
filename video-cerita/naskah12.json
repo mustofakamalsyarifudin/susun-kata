@@ -1,0 +1,318 @@
+{
+ "judul": [
+  "ISI PANCI",
+  "MAK IJAH!"
+ ],
+ "seri": "Kos Mak Ijah",
+ "part": "PART 2",
+ "lanjut": "ke Part 3",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  }
+ },
+ "musik": [
+  [
+   "v_tiga",
+   "v_pedas",
+   "stop"
+  ],
+  [
+   "v_pedas",
+   "v_nangis",
+   "kejar"
+  ],
+  [
+   "v_level",
+   "v_dodi",
+   "stop"
+  ],
+  [
+   "v_tujuh",
+   "v_mata",
+   "tegang"
+  ],
+  [
+   "v_mata",
+   "v_ini",
+   "stop"
+  ],
+  [
+   "v_sendiri",
+   "v_kabur",
+   "stop"
+  ],
+  [
+   "v_warung",
+   "v_pantas",
+   "stop"
+  ],
+  [
+   "v_bel",
+   "v_beku",
+   "tegang"
+  ],
+  [
+   "v_beku",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "v_hook",
+   "who": "narator",
+   "text": "Isi panci Mak Ijah, bikin satu kos nangis.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "v_sendok",
+   "who": "mak",
+   "text": "Coba satu sendok aja, Nak.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "v_makan",
+   "who": "narator",
+   "text": "Aku nggak enak nolak. Jadi, kumakan.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "v_enak",
+   "who": "narator",
+   "text": "Awalnya, enak banget.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "v_tiga",
+   "who": "narator",
+   "text": "Tiga detik kemudian.",
+   "jeda": 0.1
+  },
+  {
+   "shot": "v_api",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "v_pedas",
+   "who": "bayu",
+   "text": "Pedas! Air! Mana air!",
+   "jeda": 0.1
+  },
+  {
+   "shot": "v_antre",
+   "who": "narator",
+   "text": "Aku lari ke dapur. Ternyata, yang lain udah antre.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "v_nangis",
+   "who": "narator",
+   "text": "Semuanya nangis. Kepedasan.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "v_level",
+   "who": "mak",
+   "text": "Itu baru level satu, Nak.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "v_sepuluh",
+   "who": "narator",
+   "text": "Levelnya, ada sepuluh.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "v_dodi",
+   "who": "narator",
+   "text": "Paginya, Dodi buka rahasia.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "v_lomba",
+   "who": "dodi",
+   "text": "Nenek mau ikut lomba sambal, Kak.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "v_cicip",
+   "who": "dodi",
+   "text": "Anak kos, buat nyicipin.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "v_murah",
+   "who": "narator",
+   "text": "Pantesan, bayarnya cuma seratus ribu.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "v_lampu",
+   "who": "narator",
+   "text": "Lampu dimatiin, biar nggak kelihatan warna sambalnya.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "v_tujuh",
+   "who": "narator",
+   "text": "Tinggal satu misteri. Kamar nomor tujuh.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "v_intip",
+   "who": "narator",
+   "text": "Aku ngintip, dari lubang kunci.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "v_mata",
+   "who": null,
+   "text": "",
+   "dur": 1.2,
+   "jeda": 0
+  },
+  {
+   "shot": "v_balik",
+   "who": "narator",
+   "text": "Ada mata. Ngintip balik!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "v_ini",
+   "who": "supir",
+   "text": "Bayu! Ini saya. Pakde kamu.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "v_kurung",
+   "who": "bayu",
+   "text": "Pak Surya?! Siapa yang ngurung Bapak?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "v_sendiri",
+   "who": "supir",
+   "text": "Nggak ada. Saya kunci sendiri.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "v_teriak",
+   "who": "bayu",
+   "text": "Jadi, semalam Bapak yang teriak?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "v_lidah",
+   "who": "supir",
+   "text": "Iya. Saya nyelametin lidah kamu.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "v_kabur",
+   "who": "supir",
+   "text": "Saya lagi kabur, dari Bude.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "v_salah",
+   "who": "bayu",
+   "text": "Bapak salah apa?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "v_warung",
+   "who": "supir",
+   "text": "Bude masak. Saya bilang, enakan warung sebelah.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "v_pantas",
+   "who": "narator",
+   "text": "Oke. Itu memang salah besar.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "v_tigahari",
+   "who": "supir",
+   "text": "Udah tiga hari, saya makan sambal terus.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "v_janji",
+   "who": "supir",
+   "text": "Jangan bilang siapa-siapa, ya!",
+   "jeda": 0.15
+  },
+  {
+   "shot": "v_aman",
+   "who": "bayu",
+   "text": "Tenang, Pak. Rahasia aman.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "v_bel",
+   "who": "narator",
+   "text": "Terus, ada tamu datang.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "v_bude",
+   "who": "bude",
+   "text": "Permisi. Ada yang lihat suami saya?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "v_beku",
+   "who": "narator",
+   "text": "Aku diam. Mak Ijah juga diam.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "v_dobel",
+   "who": "narator",
+   "text": "Pak Surya, langsung kunci pintunya. Tiga kali.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "v_bocor",
+   "who": "dodi",
+   "text": "Oh! Kakek-kakek yang di kamar tujuh?",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}

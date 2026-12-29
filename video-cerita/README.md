@@ -17,4 +17,4 @@ Season 2: `naskah5.json` (Part 1) dan `naskah6.json` (Part 2), gambarnya di `mus
 
 Seri Grup Keluarga: `naskah7.json` (Part 1), `naskah8.json` (Part 2), `naskah9.json` (Part 3), `naskah10.json` (Part 4, tamat), gambarnya di `grup.js`. Suaranya memakai Supertonic 3 (model OpenRAIL-M, https://huggingface.co/Supertone/supertonic-3) yang berjalan di komputer sendiri: `pip install supertonic`. Lisensinya melarang menyembunyikan bahwa suaranya buatan mesin, jadi cantumkan di caption. Suara dengan kunci `voice` masih memakai edge-tts.
 
-Seri Kos Mak Ijah: `naskah11.json` (Part 1), gambarnya di `kos.js`. Pemerannya sama dengan seri lain. Kunci `nada` pada suara mengubah tinggi-rendah suara tokoh.
+Seri Kos Mak Ijah: `naskah11.json` (Part 1), `naskah12.json` (Part 2), gambarnya di `kos.js`. Pemerannya sama dengan seri lain. Kunci `nada` pada suara mengubah tinggi-rendah suara tokoh.
