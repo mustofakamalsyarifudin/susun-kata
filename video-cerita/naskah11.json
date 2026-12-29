@@ -1,0 +1,302 @@
+{
+ "judul": [
+  "KOS MURAH,",
+  "ATURAN ANEH!"
+ ],
+ "seri": "Kos Mak Ijah",
+ "part": "PART 1",
+ "lanjut": "ke Part 2",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  }
+ },
+ "musik": [
+  [
+   "u_curiga",
+   "u_mak",
+   "stop"
+  ],
+  [
+   "u_satu",
+   "u_siapa",
+   "tegang"
+  ],
+  [
+   "u_tujuh",
+   "u_murah",
+   "stop"
+  ],
+  [
+   "u_malam",
+   "u_ketuk",
+   "tegang"
+  ],
+  [
+   "u_ketuk",
+   "u_panik",
+   "stop"
+  ],
+  [
+   "u_panik",
+   "u_hening",
+   "kejar"
+  ],
+  [
+   "u_hening",
+   "u_kunci",
+   "stop"
+  ],
+  [
+   "u_buka",
+   "u_teriak",
+   "tegang"
+  ],
+  [
+   "u_teriak",
+   "u_kenal",
+   "kejar"
+  ],
+  [
+   "u_kenal",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "u_hook",
+   "who": "narator",
+   "text": "Aku nemu kos. Seratus ribu, sebulan.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "u_mahal",
+   "who": "narator",
+   "text": "Soalnya, kos lamaku naik jadi dua juta.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "u_brosur",
+   "who": "narator",
+   "text": "Terus, aku lihat brosur. Kos Mak Ijah.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "u_rumah",
+   "who": "narator",
+   "text": "Rumahnya bersih. Kamarnya luas. Ada kipasnya!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "u_curiga",
+   "who": "narator",
+   "text": "Pasti ada yang aneh.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "u_mak",
+   "who": "mak",
+   "text": "Selamat datang! Ini peraturannya.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "u_gulung",
+   "who": "narator",
+   "text": "Kertasnya dibuka. Nggak habis-habis.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "u_satu",
+   "who": "mak",
+   "text": "Satu. Jam sembilan malam, lampu wajib mati.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "u_dua",
+   "who": "mak",
+   "text": "Dua. Kalau dengar orang nangis, pura-pura tidur.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "u_siapa",
+   "who": "bayu",
+   "text": "Hah? Siapa yang nangis, Mak?",
+   "jeda": 0.1
+  },
+  {
+   "shot": "u_tiga",
+   "who": "mak",
+   "text": "Tiga. Kalau ada yang ketuk pintu, jawab, sudah kenyang.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "u_tujuh",
+   "who": "mak",
+   "text": "Dan jangan pernah, buka kamar nomor tujuh.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "u_diam",
+   "who": null,
+   "text": "",
+   "dur": 1.2,
+   "jeda": 0
+  },
+  {
+   "shot": "u_murah",
+   "who": "narator",
+   "text": "Tapi, seratus ribu.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "u_ttd",
+   "who": "bayu",
+   "text": "Tanda tangan di mana, Mak?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "u_dodi",
+   "who": "narator",
+   "text": "Di lorong, aku ketemu Dodi. Cucunya Mak Ijah.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "u_kuat",
+   "who": "dodi",
+   "text": "Kak Bayu kuat berapa hari?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "u_maksud",
+   "who": "bayu",
+   "text": "Maksudnya?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "u_kemarin",
+   "who": "dodi",
+   "text": "Yang kemarin, cuma kuat dua hari.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "u_malam",
+   "who": "narator",
+   "text": "Jam sembilan. Semua lampu mati.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "u_nangis",
+   "who": "narator",
+   "text": "Terus, ada suara nangis. Dari kamar sebelah.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "u_pura",
+   "who": "narator",
+   "text": "Aku pura-pura tidur. Sesuai peraturan.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "u_ketuk",
+   "who": null,
+   "text": "",
+   "dur": 1.7,
+   "jeda": 0
+  },
+  {
+   "shot": "u_panik",
+   "who": "narator",
+   "text": "Ada yang ketuk! Aku lupa, harus jawab apa.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "u_lapar",
+   "who": "bayu",
+   "text": "Eh, saya masih lapar!",
+   "jeda": 0.1
+  },
+  {
+   "shot": "u_hening",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "u_kunci",
+   "who": "narator",
+   "text": "Semua kamar lain, langsung dikunci.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "u_buka",
+   "who": "narator",
+   "text": "Terus, pintuku kebuka sendiri.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "u_bagus",
+   "who": "mak",
+   "text": "Akhirnya. Ada juga yang lapar.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "u_panci",
+   "who": "narator",
+   "text": "Mak Ijah, bawa panci. Besar banget.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "u_teriak",
+   "who": "narator",
+   "text": "Terus, ada yang teriak. Dari kamar nomor tujuh!",
+   "jeda": 0.15
+  },
+  {
+   "shot": "u_lari",
+   "who": "supir",
+   "text": "Lari, Bayu! Jangan dimakan!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "u_kenal",
+   "who": "narator",
+   "text": "Aku kenal suara itu.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "u_bos",
+   "who": "narator",
+   "text": "Itu kan, suara bosku!",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}

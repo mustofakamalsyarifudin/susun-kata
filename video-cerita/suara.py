@@ -9,7 +9,9 @@ def supertonic(text,v):
     global _st
     if _st is None:
         from supertonic import TTS; _st=TTS()
-    w,_=_st.synthesize(text,voice_style=_st.get_voice_style(v['st']),lang='id',speed=v['speed'],total_steps=12); return w[0].astype(np.float32)
+    w,_=_st.synthesize(text,voice_style=_st.get_voice_style(v['st']),lang='id',speed=v['speed'],total_steps=12); w=w[0]; q=v.get('nada',1)
+    if q!=1: w=np.interp(np.arange(0,len(w)-1,q),np.arange(len(w)),w)  # nada <1 lebih berat, >1 lebih kecil
+    return w.astype(np.float32)
 def waktu_kata(text,x):
     # perkiraan waktu tiap kata: potong di jeda tanda baca, lalu bagi menurut panjang kata
     h=int(.01*SR); e=np.array([np.sqrt((x[i:i+h]**2).mean()) for i in range(0,len(x),h)])<.012*abs(x).max()*3
@@ -82,6 +84,7 @@ def fx(name):
         for _ in range(230):
             c=noise(.03)-lp(noise(.03),3); c*=env(len(c),.0008,.006); i=int(rng.random()*(len(o)-len(c))); o[i:i+len(c)]+=c*rng.uniform(.05,.16)
         return o*np.minimum(1,np.linspace(6,0,len(o)))
+    if name=='ketuk': n=int(.16*SR);t=np.arange(n)/SR; return .9*(np.sin(2*np.pi*170*t)+.5*np.sin(2*np.pi*390*t))*env(n,.001,.03)
     if name=='pintu':
         n=int(.7*SR);t=np.arange(n)/SR; f=260+90*np.sin(t*9)+120*t; return .12*np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*np.sin(np.linspace(0,np.pi,n))*(.6+.4*np.sin(2*np.pi*37*t))
     if name=='sobek': x=noise(.55); return .55*x*np.repeat(rng.random(len(x)//220+1),220)[:len(x)]*np.linspace(.4,1,len(x))**2
@@ -122,6 +125,8 @@ FXS={'hook':[('boom',.0),('pop',.15)],'soto':[('whoosh',-.15),('splash',.75)],'j
  'h_nabung':[('ting',.2)],'h_pintu':[('pintu',.2)],'h_bekal':[('ting',0)],'h_bude':[('boom',0)],'h_pakde':[('dramatis',0)],'h_makan':[('kertas',.2),('kertas',.8),('kertas',1.4)],'h_foto':[('ting',0)],'h_cekrek':[('ting',.1),('whoosh',1.2)],'h_lihat':[('jangkrik',.6)],'h_calon':[('boom',0),('pop',1.3)],'h_rini':[('boom',.6)],
  'i_lembur':[('kertas',.3)],'i_bunyi':[('dering',.1)],'i_darman':[('ting',0)],'i_hook':[('boom',0),('pop',.2)],'i_baik':[('ting',.8)],'i_satpam':[('whoosh',0),('sorak',.3)],'i_lupa':[('pop',1.3)],'i_rini':[('ting',0)],'i_meja':[('pop',.2),('pop',.4),('pop',.6),('pop',.8),('pop',1.0),('pop',1.2)],'i_masuk':[('whoosh',.1),('boom',.9)],'i_hendra':[('pop',0)],'i_atasan':[('boom',.7)],'i_antre':[('lari',.2)],'i_seragam':[('sobek',1.0)],'i_wc':[('splash',.9)],'i_istri':[('boom',.8)],
  'i_urusan':[('whoosh',0)],'i_tahan':[('bruk',1.2)],'i_diam':[('jangkrik',0)],'i_rendah':[('ting',.8)],'i_tepuk':[('tepuk',.1)],'i_datang':[('pintu',.2)],'i_lamar':[('sobek',.6)],'i_bukan':[('boom',.7)],'i_pelit':[('boom',0)],'i_gara':[('boom',.4)],'i_telepon':[('dering',.1)],'i_syarat':[('ting',.5)],'i_kipas':[('dramatis',0)],'i_hitung':[('pop',.3),('pop',.6),('pop',.9),('pop',1.2)],'i_pingsan':[('whoosh',.3),('bruk',.8)],
+ 'u_hook':[('boom',0),('pop',.2)],'u_mahal':[('ting',.8)],'u_brosur':[('kertas',.2)],'u_rumah':[('ting',.2)],'u_curiga':[('jangkrik',.4)],'u_mak':[('pintu',0)],'u_gulung':[('kertas',.2),('kertas',.9),('kertas',1.6)],'u_satu':[('pop',.1)],'u_dua':[('pop',.1)],'u_tiga':[('pop',.1)],'u_tujuh':[('boom',.2)],'u_diam':[('jangkrik',0)],'u_murah':[('ting',.4)],'u_ttd':[('whoosh',0)],'u_dodi':[('pop',.4)],'u_kemarin':[('boom',.9)],'u_malam':[('detik',0),('bruk',1.0)],
+ 'u_ketuk':[('ketuk',.2),('ketuk',.65),('ketuk',1.1)],'u_panik':[('boom',0)],'u_lapar':[('whoosh',0)],'u_hening':[('jangkrik',0)],'u_kunci':[('ketuk',.3),('ketuk',.55),('ketuk',.75),('ketuk',1.0),('ketuk',1.2)],'u_buka':[('pintu',.3)],'u_bagus':[('boom',0)],'u_panci':[('uap',.3),('uap',1.2)],'u_teriak':[('ketuk',.2),('ketuk',.4),('ketuk',.6),('ketuk',.8)],'u_lari':[('boom',0)],'u_bos':[('dramatis',.2)],
  'j_pantes':[('pop',.8)],'j_lagi':[('boom',0)],'j_hook':[('boom',0),('pop',.2)],'j_darman':[('ting',.3)],'j_mahal':[('whoosh',0)],'j_stiker':[('pop',.6)],'j_milik':[('boom',1.4)],'j_hilang':[('whoosh',0)],'j_siapa':[('boom',0)],'j_hening':[('jangkrik',0)],'j_beli':[('ting',.6)],'j_hari':[('sorak',.1)],'j_hitung':[('pop',.2),('pop',.5),('pop',.8),('pop',1.1),('pop',1.4)],'j_kurang':[('boom',1.1)],'j_batal':[('bruk',0),('sobek',.4)],'j_lari':[('lari',.1)],'j_bawa':[('pintu',0)],
  'j_gantian':[('ting',.3)],'j_sah':[('dramatis',.7),('tepuk',1.1)],'j_nikah':[('sorak',.1),('tepuk',.6)],'j_nyala':[('whoosh',.2),('whoosh',.8),('whoosh',1.4)],'j_mati':[('bruk',1.0)],'j_pakde':[('jangkrik',0)],'j_curhat':[('pop',.2),('pop',.5),('pop',.8)],'j_pesan':[('pop',.1)],'j_kirim':[('whoosh',.2),('ting',.7)],'j_salah':[('boom',1.0)],'j_grup':[('pop',.1),('boom',1.1)],'j_hapus':[('whoosh',0)],'j_saya':[('pop',.7),('boom',1.3)],'j_ngetik':[('detik',.1)],'j_bude':[('ting',-.1),('boom',.1)],
  'h_nikah':[('sorak',.2)],'h_mahar':[('pop',.2),('pop',.5),('pop',.8),('pop',1.1)],'h_darman':[('ting',.3)],'h_grup':[('ting',.7)],'h_sayang':[('pop',0)],'h_hening':[('jangkrik',0)],'h_salah':[('boom',0)],'h_hapus':[('whoosh',0)],'h_saya':[('pop',.9),('boom',1.6)],
