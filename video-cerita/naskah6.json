@@ -1,0 +1,325 @@
+{
+ "judul": [
+  "BOSNYA BOS",
+  "ITU SIAPA?!"
+ ],
+ "seri": "Salah Jas 2",
+ "part": "PART 2",
+ "lanjut": "...?",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "+1%",
+   "pitch": "+0Hz"
+  },
+  "bayu": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "-2%",
+   "pitch": "+22Hz"
+  },
+  "rini": {
+   "voice": "id-ID-GadisNeural",
+   "rate": "+2%",
+   "pitch": "+4Hz"
+  },
+  "satpam": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "+0%",
+   "pitch": "-8Hz"
+  },
+  "direktur": {
+   "voice": "su-ID-JajangNeural",
+   "rate": "-5%",
+   "pitch": "-14Hz"
+  },
+  "darman": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "+4%",
+   "pitch": "+14Hz"
+  },
+  "supir": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "-8%",
+   "pitch": "-24Hz"
+  },
+  "panitia": {
+   "voice": "jv-ID-SitiNeural",
+   "rate": "+2%",
+   "pitch": "+0Hz"
+  },
+  "dodi": {
+   "voice": "id-ID-GadisNeural",
+   "rate": "+2%",
+   "pitch": "+75Hz"
+  },
+  "mak": {
+   "voice": "su-ID-TutiNeural",
+   "rate": "-4%",
+   "pitch": "-22Hz"
+  }
+ },
+ "musik": [
+  [
+   "t_perosotan",
+   "t_untung",
+   "odong"
+  ],
+  [
+   "t_surat",
+   "t_nengok",
+   "tegang"
+  ],
+  [
+   "t_nengok",
+   "t_pintu",
+   "stop"
+  ],
+  [
+   "t_pintu",
+   "t_cumamak",
+   "tegang"
+  ],
+  [
+   "t_nenek",
+   "t_jas",
+   "stop"
+  ],
+  [
+   "t_nanya",
+   "t_nota",
+   "stop"
+  ],
+  [
+   "t_turun",
+   "t_tunjuk",
+   "tegang"
+  ],
+  [
+   "t_goreng",
+   "t_pipis",
+   "odong"
+  ],
+  [
+   "t_pipis",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "t_hook",
+   "who": "narator",
+   "text": "Direktur kami aja, takut sama anak ini.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_hilang",
+   "who": "supir",
+   "text": "Pemilik kantor ini nggak pernah kelihatan. Dua puluh tahun!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_cuma",
+   "who": "supir",
+   "text": "Saya cuma pernah lihat jasnya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_umur",
+   "who": "bayu",
+   "text": "Tapi Pak, dia umurnya sembilan tahun.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_awet",
+   "who": "supir",
+   "text": "Berarti, awet muda.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "t_aturan",
+   "who": "narator",
+   "text": "Sejak itu, semua omongannya jadi aturan kantor.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_perosotan",
+   "who": "narator",
+   "text": "Tangga kantor diganti perosotan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_tidur",
+   "who": "narator",
+   "text": "Jam dua, wajib tidur siang.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_kuda",
+   "who": "narator",
+   "text": "Pak Hendra, jadi kuda-kudaan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_pinggang",
+   "who": "direktur",
+   "text": "Pinggang saya, Pak!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "t_untung",
+   "who": "narator",
+   "text": "Anehnya, perusahaannya malah untung.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_surat",
+   "who": "narator",
+   "text": "Terus, ada surat. Dari pemilik perusahaan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_baca",
+   "who": "rini",
+   "text": "Hari ini saya datang. Tertanda, pemilik.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_siapa",
+   "who": "narator",
+   "text": "Lho? Terus, yang duduk di kursi itu siapa?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_nengok",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "t_pintu",
+   "who": "narator",
+   "text": "Tiba-tiba, pintunya kebuka.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "t_cumamak",
+   "who": "narator",
+   "text": "Yah. Ternyata cuma Mak Ijah.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_usir",
+   "who": "satpam",
+   "text": "Bu, lewat belakang! Pemiliknya mau datang!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_nenek",
+   "who": "dodi",
+   "text": "Nenek!",
+   "jeda": 0.2
+  },
+  {
+   "shot": "t_diam",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "t_jas",
+   "who": "mak",
+   "text": "Dodi! Itu kan jas Nenek. Kok kamu yang pakai?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_lemas",
+   "who": "narator",
+   "text": "Pak Satpam langsung lemas.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "t_ternyata",
+   "who": "narator",
+   "text": "Pemilik perusahaan kami, ternyata tukang gorengan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_kenapa",
+   "who": "bayu",
+   "text": "Mak, kenapa nggak pernah bilang?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_nanya",
+   "who": "mak",
+   "text": "Nggak ada yang nanya.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "t_nota",
+   "who": "narator",
+   "text": "Pantas, gorengan kantor habis sembilan juta sebulan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_turun",
+   "who": "mak",
+   "text": "Tapi bulan ini, pesanannya turun.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_nyuruh",
+   "who": "mak",
+   "text": "Siapa yang nyuruh kurangi gorengan?",
+   "jeda": 0.4
+  },
+  {
+   "shot": "t_tunjuk",
+   "who": "narator",
+   "text": "Semuanya nunjuk aku.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "t_goreng",
+   "who": "narator",
+   "text": "Besoknya, jabatanku baru lagi. Tukang goreng.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_darman",
+   "who": "narator",
+   "text": "Om Darman dihukum juga. Nyuci celemek.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "t_dodi",
+   "who": "narator",
+   "text": "Kalau Dodi? Tetap jadi bos.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "t_pipis",
+   "who": "dodi",
+   "text": "Om, dari kemarin aku nanya toilet, lho.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "t_basah",
+   "who": "dodi",
+   "text": "Sekarang, udah nggak usah.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ],
+ "akhir": "TAMAT"
+}

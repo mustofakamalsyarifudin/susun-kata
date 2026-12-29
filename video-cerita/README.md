@@ -12,3 +12,5 @@ Seri "Salah Jas". Ukuran 1080x1920, 30 fps.
 Contoh untuk Part 2: `python suara.py 2`, lalu `node render.js 2`. Hasilnya `build/ep2/video.mp4`.
 
 Font Baloo 2 berlisensi OFL (`OFL-Baloo2.txt`).
+
+Season 2: `naskah5.json` (Part 1) dan `naskah6.json` (Part 2), gambarnya di `musim2.js`. Jalankan `suara.py 5` lalu `render.js 5`, begitu juga dengan 6.

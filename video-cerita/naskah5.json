@@ -1,0 +1,295 @@
+{
+ "judul": [
+  "BOS BARU,",
+  "KELAS 3 SD?!"
+ ],
+ "seri": "Salah Jas 2",
+ "part": "PART 1",
+ "lanjut": "ke Part 2",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "+1%",
+   "pitch": "+0Hz"
+  },
+  "bayu": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "-2%",
+   "pitch": "+22Hz"
+  },
+  "rini": {
+   "voice": "id-ID-GadisNeural",
+   "rate": "+2%",
+   "pitch": "+4Hz"
+  },
+  "satpam": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "+0%",
+   "pitch": "-8Hz"
+  },
+  "direktur": {
+   "voice": "su-ID-JajangNeural",
+   "rate": "-5%",
+   "pitch": "-14Hz"
+  },
+  "darman": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "+4%",
+   "pitch": "+14Hz"
+  },
+  "supir": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "-8%",
+   "pitch": "-24Hz"
+  },
+  "panitia": {
+   "voice": "jv-ID-SitiNeural",
+   "rate": "+2%",
+   "pitch": "+0Hz"
+  },
+  "dodi": {
+   "voice": "id-ID-GadisNeural",
+   "rate": "+2%",
+   "pitch": "+75Hz"
+  },
+  "mak": {
+   "voice": "su-ID-TutiNeural",
+   "rate": "-4%",
+   "pitch": "-22Hz"
+  }
+ },
+ "musik": [
+  [
+   "s_odong",
+   "s_usir",
+   "odong"
+  ],
+  [
+   "s_datang",
+   "s_satpam",
+   "tegang"
+  ],
+  [
+   "s_hening",
+   "jenius",
+   "stop"
+  ],
+  [
+   "s_kertas",
+   "s_kerja",
+   "tegang"
+  ],
+  [
+   "s_kerja",
+   "s_pr",
+   "kejar"
+  ],
+  [
+   "s_pucat",
+   "s_mana",
+   "tegang"
+  ],
+  [
+   "s_mana",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "s_hook",
+   "who": "narator",
+   "text": "Bos baru kami, umurnya sembilan tahun.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_odong",
+   "who": "narator",
+   "text": "Sejak kejadian jas kemarin, aku jadi kru odong-odong.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_hendra",
+   "who": "narator",
+   "text": "Pak Hendra masih magang. Tugasnya niup balon.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_usir",
+   "who": "satpam",
+   "text": "Bu, gorengan lewat pintu belakang!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s_mak",
+   "who": "narator",
+   "text": "Itu Mak Ijah. Tiap hari nganter gorengan ke kantor.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_datang",
+   "who": "narator",
+   "text": "Terus, ada yang masuk. Jasnya kegedean.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_topi",
+   "who": "narator",
+   "text": "Topinya, topi SD.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s_kenal",
+   "who": "narator",
+   "text": "Aku kenal jas itu. Pasti dari laundry Om Darman.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_takut",
+   "who": "narator",
+   "text": "Tapi kemarin, kami pernah ngusir direktur asli.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_berani",
+   "who": "narator",
+   "text": "Jadi, nggak ada yang berani nanya.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s_satpam",
+   "who": "satpam",
+   "text": "Selamat pagi, Pak Bos! Silakan masuk!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_toilet",
+   "who": "dodi",
+   "text": "Om, toilet di mana?",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s_catat",
+   "who": "rini",
+   "text": "Toilet? Siap, Pak! Langsung kami renovasi!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_kursi",
+   "who": "narator",
+   "text": "Dia malah didudukin di kursi bos. Kakinya nggak nyampe lantai.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_tanya",
+   "who": "rini",
+   "text": "Pak, penjualan kita turun terus. Solusinya apa?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_mikir",
+   "who": "narator",
+   "text": "Dia mikir. Lama banget.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "s_eskrim",
+   "who": "dodi",
+   "text": "Es krim.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_hening",
+   "who": null,
+   "text": "",
+   "dur": 1.4,
+   "jeda": 0
+  },
+  {
+   "shot": "jenius",
+   "who": "rini",
+   "text": "Jenius, Pak!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_jual",
+   "who": "narator",
+   "text": "Jadi, tiap beli satu barang, gratis es krim.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_antre",
+   "who": "narator",
+   "text": "Sejam kemudian, antreannya sampai jalan raya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_kertas",
+   "who": "narator",
+   "text": "Terus, dia ngeluarin selembar kertas. Semuanya tegang.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_kerjain",
+   "who": "dodi",
+   "text": "Ini, tolong dikerjain, ya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_kerja",
+   "who": "narator",
+   "text": "Satu divisi keuangan ngerjain. Dua jam.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_pr",
+   "who": "narator",
+   "text": "Ternyata, itu PR matematika. Nilainya empat puluh.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "s_surya",
+   "who": "narator",
+   "text": "Sorenya, Pak Surya datang. Direktur yang asli.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_selesai",
+   "who": "narator",
+   "text": "Kupikir, semuanya bakal selesai.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_pucat",
+   "who": "narator",
+   "text": "Dia ngeliat jasnya. Mukanya langsung pucat.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_bukan",
+   "who": "supir",
+   "text": "Jas itu, bukan punya saya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "s_pemilik",
+   "who": "supir",
+   "text": "Itu punya pemilik perusahaan ini!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s_mana",
+   "who": "dodi",
+   "text": "Om, toiletnya mana?",
+   "jeda": 0.4
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}
