@@ -1,0 +1,348 @@
+{
+ "judul": [
+  "32 KIPAS",
+  "DEMI NIKAH!"
+ ],
+ "seri": "Grup Keluarga",
+ "part": "PART 4",
+ "lanjut": "Makasih, ya!",
+ "akhir": "TAMAT",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "pakde": {
+   "st": "M2",
+   "speed": 1.06
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.0
+  },
+  "rini": {
+   "st": "F2",
+   "speed": 1.1
+  },
+  "satpam": {
+   "st": "M4",
+   "speed": 1.1
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  }
+ },
+ "musik": [
+  [
+   "j_stiker",
+   "j_hilang",
+   "tegang"
+  ],
+  [
+   "j_siapa",
+   "j_satpam",
+   "tegang"
+  ],
+  [
+   "j_satpam",
+   "j_beli",
+   "stop"
+  ],
+  [
+   "j_hitung",
+   "j_kurang",
+   "tegang"
+  ],
+  [
+   "j_kurang",
+   "j_panik",
+   "stop"
+  ],
+  [
+   "j_panik",
+   "j_lari",
+   "sedih"
+  ],
+  [
+   "j_lari",
+   "j_gantian",
+   "kejar"
+  ],
+  [
+   "j_nikah",
+   "j_nyala",
+   "odong"
+  ],
+  [
+   "j_mati",
+   "j_aman",
+   "stop"
+  ],
+  [
+   "j_salah",
+   "j_hapus",
+   "stop"
+  ],
+  [
+   "j_hapus",
+   "j_saya",
+   "kejar"
+  ],
+  [
+   "j_saya",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "j_hook",
+   "who": "narator",
+   "text": "Demi nikah, bosku harus beli tiga puluh dua kipas.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "j_darman",
+   "who": "darman",
+   "text": "Satu kipas, lima ratus ribu.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "j_mahal",
+   "who": "supir",
+   "text": "Kok mahal? Ini kan kipas bekas!",
+   "jeda": 0.15
+  },
+  {
+   "shot": "j_bekas",
+   "who": "darman",
+   "text": "Bekas orang penting, Pak.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "j_stiker",
+   "who": "narator",
+   "text": "Terus, aku lihat ada stikernya.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "j_milik",
+   "who": "narator",
+   "text": "Milik PT Maju Mundur. Itu kan kantorku!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "j_hilang",
+   "who": "bayu",
+   "text": "Pak! Ini kipas kantor yang hilang!",
+   "jeda": 0.2
+  },
+  {
+   "shot": "j_nemu",
+   "who": "darman",
+   "text": "Lho, saya nemu di tempat sampah.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "j_siapa",
+   "who": "supir",
+   "text": "Siapa yang berani buang kipas kantor?!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "j_satpam",
+   "who": "satpam",
+   "text": "Kan Bapak yang nyuruh. Katanya, berisik.",
+   "jeda": 0.1
+  },
+  {
+   "shot": "j_hening",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "j_pantes",
+   "who": "narator",
+   "text": "Pantesan, di kantor tinggal satu!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "j_beli",
+   "who": "narator",
+   "text": "Jadi, bosku beli lagi kipasnya sendiri.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "j_hari",
+   "who": "narator",
+   "text": "Hari pernikahan pun tiba.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "j_hitung",
+   "who": "narator",
+   "text": "Ibu hitung kipasnya, satu per satu.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "j_kurang",
+   "who": "ibu",
+   "text": "Tiga puluh satu. Kurang satu!",
+   "jeda": 0.2
+  },
+  {
+   "shot": "j_batal",
+   "who": "ibu",
+   "text": "Nikahnya batal!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "j_panik",
+   "who": "narator",
+   "text": "Semua panik. Bude hampir nangis.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "j_lari",
+   "who": "narator",
+   "text": "Aku langsung lari ke kantor.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "j_bawa",
+   "who": "bayu",
+   "text": "Tunggu, Bu! Ini yang terakhir!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "j_gantian",
+   "who": "narator",
+   "text": "Kipas gantian, yang dulu aku curhatin.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "j_sah",
+   "who": "ibu",
+   "text": "Sudah lengkap! Nikahnya jadi!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "j_nikah",
+   "who": "narator",
+   "text": "Akhirnya, mereka resmi menikah.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "j_nyala",
+   "who": "narator",
+   "text": "Tiga puluh dua kipas, dinyalain bareng.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "j_mati",
+   "who": "narator",
+   "text": "Listrik satu kampung, langsung mati.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "j_pakde",
+   "who": "pakde",
+   "text": "Itu karena kurang minum air rebusan.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "j_aman",
+   "who": "narator",
+   "text": "Sekarang, aku punya kipas sendiri.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "j_curhat",
+   "who": "narator",
+   "text": "Saking senangnya, aku curhat lagi.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "j_pesan",
+   "who": "bayu",
+   "text": "Pakde Surya baik. Tapi, Bude cerewet banget!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "j_kirim",
+   "who": "narator",
+   "text": "Kukirim. Lega rasanya.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "j_salah",
+   "who": "narator",
+   "text": "Terus, kulihat nama grupnya.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "j_grup",
+   "who": "narator",
+   "text": "Pengantin Baru. Isinya, cuma kami bertiga.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "j_hapus",
+   "who": "narator",
+   "text": "Aku langsung pencet hapus.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "j_saya",
+   "who": "narator",
+   "text": "Kalian pasti tahu, apa yang kepencet.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "j_ngetik",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "j_bude",
+   "who": "bude",
+   "text": "Bayu. Besok, ke rumah Bude.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "j_lagi",
+   "who": "narator",
+   "text": "Aduh. Mulai lagi, deh.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.8,
+   "jeda": 0
+  }
+ ]
+}
