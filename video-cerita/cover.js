@@ -12,9 +12,10 @@ const gambarCover=e=>{
  4(){[['bayu',190,'panik',1310],['darman',890,'panik',1310],['dir',540,'marah',1270]].forEach(([n,x,m,y])=>at(x,y,n==='dir'?1.12:.92,()=>tokoh(n,{t:1,jas:n==='darman'?JAS:0,mood:m,look:[(540-x)/350,0],kiri:[-190,270],kanan:[190,270]})));
   T('?',190,860,190,'#fff6e4',34);T('?',890,860,190,'#fff6e4',34)}})[e]();
  at(540,300,1,()=>{R(-190,-66,380,132,'#1f8f8a',66,12);T('PART '+e,0,6,96,'#fff')});
+ logo(40,232,250);
  label(j1,540,455,j1.length>11?122:138,'#fff6e4',OUT,-.035);label(j2,540,625,j2.length>10?150:166,'#ef5b4c','#fff',.02);
  at(540,1610,1,()=>{R(-250,-58,500,116,'#fff6e4',58,11);T('SALAH JAS',0,6,82,OUT)});
  return K.toDataURL('image/jpeg',.94).slice(23)};
-(async()=>{const sv=http.createServer((q,r)=>{const f=q.url.slice(1);if(!['gambar.html','gambar.js','part3.js','part124.js','Baloo2.ttf'].includes(f)){r.statusCode=404;return r.end()}r.setHeader('content-type',f.endsWith('html')?'text/html':f.endsWith('js')?'text/javascript':'font/ttf');r.end(fs.readFileSync(f))}).listen(0);
+(async()=>{const sv=http.createServer((q,r)=>{const f=q.url.slice(1);if(!['gambar.html','gambar.js','part3.js','part124.js','Baloo2.ttf','logo.png'].includes(f)){r.statusCode=404;return r.end()}r.setHeader('content-type',f.endsWith('html')?'text/html':f.endsWith('js')?'text/javascript':f.endsWith('png')?'image/png':'font/ttf');r.end(fs.readFileSync(f))}).listen(0);
 const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto(`http://localhost:${sv.address().port}/gambar.html`);await p.evaluate(()=>mulai({}));
 for(const e of[1,2,3,4])fs.writeFileSync(`Cover-Part${e}.jpg`,Buffer.from(await p.evaluate(gambarCover,e),'base64'));await b.close();sv.close()})();

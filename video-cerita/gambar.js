@@ -196,7 +196,10 @@ const WR={narator:'#ef5b4c',bayu:'#d9782b',rini:'#1f8f8a',satpam:'#3b5fb0',direk
 function teks(s,t){if(!s.words.length)return;const gs=[];let g=[];for(const w of s.words){if(g.length&&(g.length>=4||(g.map(x=>x[2]).join(' ')+w[2]).length>20||/[.!?]$/.test(g.at(-1)[2]))){gs.push(g);g=[]}g.push(w)}gs.push(g);
  let i=gs.findLastIndex(g=>t>=g[0][0]-.05);if(i<0||t>s.e+.3)return;g=gs[i];let z=84;c.font=`800 ${z}px Baloo`;const sp=22;let ws=g.map(w=>c.measureText(w[2]).width),tot=ws.reduce((a,b)=>a+b,0)+sp*(g.length-1);if(tot>940){z*=940/tot;ws=ws.map(w=>w*940/tot);tot=940}
  at(540,1510,mix(.86,1,back((t-g[0][0]+.05)*7)),()=>{R(-tot/2-44,-62,tot+88,124,'rgba(40,15,45,.3)',34,0);R(-tot/2-44,-70,tot+88,124,'#fff6e4',34,0);let x=-tot/2;g.forEach((w,j)=>{const on=t>=w[0]-.03&&(j===g.length-1||t<g[j+1][0]-.03);if(on)R(x-13,-52,ws[j]+26,88,WR[s.who],20,0);T(w[2],x+ws[j]/2,-4,z,on?'#fff':OUT);x+=ws[j]+sp})})}
+// logo kanal: kartu bersudut bulat, x dan y = sudut kiri atas
+function logo(x,y,w){const h=w*LOGO.height/LOGO.width,p=new Path2D();p.roundRect(x,y,w,h,w*.1);c.save();c.clip(p);c.drawImage(LOGO,x,y,w,h);c.restore();c.lineWidth=5;c.strokeStyle='#fff6e4';c.stroke(p)}
 function frame(n){const t=n/TL.fps,s=TL.shots.findLast(s=>t>=s.a)||TL.shots[0],u=t-s.a,d=s.b-s.a,m=s.who==='narator'?0:TL.mouth[n]||0,k=KAM[s.id]||[1,1.07,540,950,0],p=ease(s.id.endsWith('hook')||s.id==='jenius'?u*3:u/d),z=mix(k[0],k[1],p),sh=k[4]*Math.max(0,1-u*2.5)*22;
  c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.fillStyle='#000';c.fillRect(0,0,W,H);c.save();c.translate(k[2]+Math.sin(t*90)*sh,k[3]+Math.cos(t*77)*sh);c.scale(z,z);c.translate(-k[2],-k[3]);A[s.id](t,u,d,m>.12?m:0);c.restore();
- if(s.id.endsWith('hook'))judul(u,d);if(LBL[s.id])tag(...LBL[s.id],u-.1);teks(s,t);}
-async function mulai(tl){TL=tl;const f=new FontFace('Baloo','url(Baloo2.ttf)',{weight:'400 800'});await f.load();document.fonts.add(f);const k=document.createElement('canvas');k.width=W;k.height=H;document.body.append(k);c=k.getContext('2d');window.K=k}
+ if(s.id.endsWith('hook'))judul(u,d);if(LBL[s.id])tag(...LBL[s.id],u-.1);teks(s,t);logo(44,88,232)}
+let LOGO;
+async function mulai(tl){TL=tl;const f=new FontFace('Baloo','url(Baloo2.ttf)',{weight:'400 800'});await f.load();document.fonts.add(f);LOGO=new Image();LOGO.src='logo.png';await LOGO.decode();const k=document.createElement('canvas');k.width=W;k.height=H;document.body.append(k);c=k.getContext('2d');window.K=k}

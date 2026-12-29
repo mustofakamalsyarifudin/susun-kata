@@ -4,6 +4,7 @@ Seri "Salah Jas". Ukuran 1080x1920, 30 fps.
 
 - `naskah1.json` sampai `naskah4.json`: judul, dialog, dan suara tiap tokoh per part
 - `suara.py`: membuat suara, musik, dan efek (`pip install edge-tts numpy`, perlu ffmpeg)
+- `logo.png`: logo kanal MuskalDev, otomatis dipasang di kiri atas semua video dan cover
 - `cover.js`: membuat `Cover-Part1.jpg` sampai `Cover-Part4.jpg` (`node cover.js`)
 - `gambar.js`: tokoh, latar, dan adegan dasar; `part3.js`: adegan Part 3; `part124.js`: adegan tambahan Part 1, 2, dan 4
 - `render.js`: menyusun video (`npm i playwright`)
