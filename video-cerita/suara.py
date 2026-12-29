@@ -1,11 +1,40 @@
 """python suara.py 1  ->  naskah1.json menjadi build/ep1/audio.wav + timeline.json"""
 import asyncio,json,os,subprocess,hashlib,sys
-import numpy as np, edge_tts
+import numpy as np
 SR=44100; FPS=30; EP=sys.argv[1]; D=f'build/ep{EP}'; os.makedirs('build/tts',exist_ok=True); os.makedirs(D,exist_ok=True)
 N=json.load(open(f'naskah{EP}.json')); rng=np.random.default_rng(7)
+_st=None
+def supertonic(text,v):
+    # Supertonic 3: suara terbuka (OpenRAIL-M), berjalan di komputer sendiri
+    global _st
+    if _st is None:
+        from supertonic import TTS; _st=TTS()
+    w,_=_st.synthesize(text,voice_style=_st.get_voice_style(v['st']),lang='id',speed=v['speed'],total_steps=12); return w[0].astype(np.float32)
+def waktu_kata(text,x):
+    # perkiraan waktu tiap kata: potong di jeda tanda baca, lalu bagi menurut panjang kata
+    h=int(.01*SR); e=np.array([np.sqrt((x[i:i+h]**2).mean()) for i in range(0,len(x),h)])<.012*abs(x).max()*3
+    W=text.split(); B=[[]]
+    for w in W:
+        B[-1].append(w)
+        if w[-1] in ',.?!': B.append([])
+    B=[b for b in B if b]; on=np.where(~e)[0]; a,b=on[0],on[-1]+1; G=[]; i=a
+    while i<b:
+        j=i
+        while j<b and e[j]: j+=1
+        if j-i>=6: G.append((j-i,i,j))
+        i=max(j,i+1)
+    G=sorted(sorted(G,reverse=True)[:len(B)-1],key=lambda g:g[1]); o=[]
+    if len(G)<len(B)-1: B=[W]; G=[]
+    for k,q in enumerate(B):
+        p0=a if k==0 else G[k-1][2]; p1=b if k==len(B)-1 else G[k][1]; n=sum(len(w)+1.5 for w in q); t=p0
+        for w in q: d=(p1-p0)*(len(w)+1.5)/n; o.append([t*.01,d*.01*.95,w]); t+=d
+    return o
 async def tts(text,v):
     key=hashlib.md5((text+json.dumps(v)).encode()).hexdigest()[:12]; f=f'build/tts/{key}'
+    if 'st' in v and not os.path.exists(f+'.json'):
+        x=supertonic(text,v); subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-b:a','192k',f+'.mp3'],input=x.tobytes(),check=True); json.dump(waktu_kata(text,x),open(f+'.json','w'))
     if not os.path.exists(f+'.json'):
+        import edge_tts
         for i in range(25):
             try:
                 a=b'';w=[]
@@ -87,6 +116,8 @@ FXS={'hook':[('boom',.0),('pop',.15)],'soto':[('whoosh',-.15),('splash',.75)],'j
  's_kursi':[('pop',.3)],'s_mikir':[('detik',.3)],'s_eskrim':[('ting',0)],'s_hening':[('jangkrik',.05)],'s_jual':[('pop',.3)],'s_antre':[('whoosh',0)],'s_kertas':[('kertas',.5),('boom',1.6)],'s_kerja':[('kertas',.2),('kertas',.9),('kertas',1.6)],'s_pr':[('kertas',0),('boom',1.8)],'s_surya':[('ting',.2)],'s_pucat':[('boom',1.1)],'s_pemilik':[('boom',0)],'s_mana':[('pop',0)],
  't_hook':[('boom',0),('pop',.2)],'t_cuma':[('ting',.3)],'t_umur':[('pop',.2)],'t_awet':[('pop',.1)],'t_aturan':[('pop',.3)],'t_perosotan':[('whoosh',.3)],'t_tidur':[('dering',0)],'t_kuda':[('lari',.1)],'t_untung':[('ting',.5)],'t_surat':[('kertas',.2)],'t_nengok':[('jangkrik',0)],'t_pintu':[('pintu',.2)],'t_cumamak':[('pop',.1)],
  't_nenek':[('lari',.1)],'t_diam':[('jangkrik',0)],'t_jas':[('whoosh',0)],'t_lemas':[('bruk',.9)],'t_ternyata':[('boom',.2),('ting',1.2)],'t_nota':[('kertas',.1)],'t_nyuruh':[('boom',0)],'t_tunjuk':[('whoosh',.1),('boom',.5)],'t_goreng':[('uap',.3),('uap',1.5)],'t_darman':[('splash',.4)],'t_dodi':[('ting',.2)],'t_basah':[('pop',0),('splash',1)],
+ 'g_hook':[('boom',0),('pop',.2)],'g_lembur':[('detik',.3)],'g_kesal':[('uap',.3)],'g_ketik':[('pop',.2),('pop',.5),('pop',.8)],'g_pesan':[('pop',.1)],'g_kirim':[('whoosh',.2),('ting',.7)],'g_salah':[('boom',1.0)],'g_grup':[('pop',.1)],'g_diam':[('jangkrik',0)],'g_hapus':[('whoosh',0)],'g_saya':[('pop',.3),('boom',.9)],'g_hilang':[('pop',.8)],
+ 'g_ibu':[('ting',-.1)],'g_bude':[('ting',-.1)],'g_stiker':[('pop',.2),('pop',.5),('pop',.8),('pop',1.1),('pop',1.4),('pop',1.7)],'g_pakde':[('ting',-.1)],'g_darman':[('ting',-.1)],'g_heboh':[('dering',0)],'g_nama':[('ting',-.1)],'g_jangan':[('boom',0)],'g_telat':[('whoosh',.3)],'g_suara':[('boom',0)],'g_nomor':[('pop',.9)],'g_ngetik':[('detik',.1)],'g_balas':[('ting',-.1),('boom',.1)],'g_foto':[('pop',.4)],'g_bos':[('boom',0)],'g_kok':[('whoosh',0)],'g_semua':[('kertas',.2)],'g_lupa':[('pop',0)],
  'akhir':[('dramatis',-.35),('whoosh',-.1)]}
 async def main():
     sem=asyncio.Semaphore(3)

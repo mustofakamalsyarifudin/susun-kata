@@ -1,0 +1,292 @@
+{
+ "judul": [
+  "SALAH KIRIM",
+  "KE KELUARGA!"
+ ],
+ "seri": "Grup Keluarga",
+ "part": "PART 1",
+ "lanjut": "ke Part 2",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "pakde": {
+   "st": "M2",
+   "speed": 1.06
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.0
+  }
+ },
+ "musik": [
+  [
+   "g_salah",
+   "g_hapus",
+   "stop"
+  ],
+  [
+   "g_hapus",
+   "g_saya",
+   "kejar"
+  ],
+  [
+   "g_saya",
+   "g_ibu",
+   "stop"
+  ],
+  [
+   "g_heboh",
+   "g_jangan",
+   "kejar"
+  ],
+  [
+   "g_nomor",
+   "g_beku",
+   "tegang"
+  ],
+  [
+   "g_beku",
+   "g_kok",
+   "tegang"
+  ],
+  [
+   "g_tahu",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "g_hook",
+   "who": "narator",
+   "text": "Aku salah kirim pesan. Masuknya, ke grup keluarga.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "g_lembur",
+   "who": "narator",
+   "text": "Semalam, aku lembur sampai jam dua belas.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_kesal",
+   "who": "narator",
+   "text": "Kesel banget sama bosku.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_ketik",
+   "who": "narator",
+   "text": "Jadi, aku curhat ke temanku.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_pesan",
+   "who": "bayu",
+   "text": "Bosku pelit banget. Kipas angin aja, gantian!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_kirim",
+   "who": "narator",
+   "text": "Kukirim. Lega rasanya.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "g_salah",
+   "who": "narator",
+   "text": "Terus, kulihat nama grupnya.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "g_grup",
+   "who": "narator",
+   "text": "Keluarga Besar Pakde Karno. Isinya tiga puluh dua orang.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_diam",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "g_hapus",
+   "who": "narator",
+   "text": "Aku langsung pencet hapus.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_saya",
+   "who": "narator",
+   "text": "Yang kepencet, hapus untuk saya.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "g_hilang",
+   "who": "narator",
+   "text": "Jadi, pesannya hilang. Tapi cuma di HP-ku.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_ibu",
+   "who": "ibu",
+   "text": "Bayu! Kerja di mana kamu, kok rebutan kipas?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_bude",
+   "who": "bude",
+   "text": "Kasihan Bayu. Sini, Bude kirimin doa.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_stiker",
+   "who": "narator",
+   "text": "Yang dikirim, gambar bunga. Dua puluh tujuh kali.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "g_pakde",
+   "who": "pakde",
+   "text": "Itu karena kamu kurang minum air rebusan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_darman",
+   "who": "darman",
+   "text": "Om punya kipas bekas. Dua puluh ribu sehari.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "g_heboh",
+   "who": "narator",
+   "text": "Satu grup heboh. Nggak ada yang bisa kuhentikan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_nama",
+   "who": "ibu",
+   "text": "Siapa nama bosmu? Biar Ibu yang ngomong!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_jangan",
+   "who": "bayu",
+   "text": "Jangan, Bu!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "g_telat",
+   "who": "narator",
+   "text": "Telat. Ibu udah kirim pesan suara.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_suara",
+   "who": "ibu",
+   "text": "Pak Bos! Anak saya jangan dikasih kipas gantian!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "g_untung",
+   "who": "narator",
+   "text": "Untung, bosku nggak ada di grup itu.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "g_nomor",
+   "who": "narator",
+   "text": "Terus, ada nomor nggak dikenal. Lagi ngetik.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_ngetik",
+   "who": null,
+   "text": "",
+   "dur": 1.5,
+   "jeda": 0
+  },
+  {
+   "shot": "g_balas",
+   "who": "supir",
+   "text": "Bayu. Besok, ke ruangan saya.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "g_beku",
+   "who": "narator",
+   "text": "Aku baca sampai tiga kali.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_foto",
+   "who": "narator",
+   "text": "Kubuka foto profilnya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_bos",
+   "who": "narator",
+   "text": "Itu Pak Surya. Bosku!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "g_kok",
+   "who": "bayu",
+   "text": "Kok Bapak ada di grup keluarga saya?!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "g_sejak",
+   "who": "narator",
+   "text": "Kulihat tanggalnya. Dia udah gabung dua tahun.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_semua",
+   "who": "narator",
+   "text": "Berarti, semua curhatku udah dia baca.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "g_tahu",
+   "who": "ibu",
+   "text": "Lho, Bayu belum tahu?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "g_lupa",
+   "who": "bude",
+   "text": "Aduh. Bude lupa bilang.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}
