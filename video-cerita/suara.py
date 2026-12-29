@@ -61,6 +61,9 @@ def fx(name):
         for i in range(17): x=lp(noise(.05),25)*env(int(.05*SR),.001,.015)*2.2;j=int(i*.108*SR);o[j:j+len(x)]+=x
         return o
     if name=='klakson': return np.concatenate([.16*note(f,.22,.3,(1,.7,.5,.3)) for f in (440,554)])
+    if name=='bruk': x=lp(noise(.5),30)*env(int(.5*SR),.002,.08)*5; return x+np.pad(fx('boom'),(0,0))[:len(x)]*.8
+    if name=='sorak':
+        n=int(1.6*SR);t=np.arange(n)/SR; return .05*sum(np.sin(2*np.pi*f*(1+.04*np.sin(2*np.pi*(3+i)*t))*t)*np.sin(np.pi*t/1.6)**.5 for i,f in enumerate((330,392,494,587,659)))+fx('tepuk')[:n]*.8
     if name=='detik': return np.concatenate([np.pad(.3*note(f,.04,.01,(1,.6,.8)),(0,int(.4*SR))) for f in (1800,1400,1800,1400)])
     if name=='ting': return .22*sum(note(f,.9,.3) for f in (1046.5,1318.5,1568))
     if name=='dering': n=int(1.5*SR);t=np.arange(n)/SR; return .13*np.sin(2*np.pi*np.where((t*16)%2<1,880,1108)*t)*((t%.75)<.5)
@@ -75,6 +78,11 @@ FXS={'hook':[('boom',.0),('pop',.15)],'soto':[('whoosh',-.15),('splash',.75)],'j
  'p_hook':[('boom',0),('pop',.2)],'p_mobil':[('ting',.1),('klakson',.7)],'p_nomor':[('kertas',0)],'p_layar':[('pop',.9)],'p_menang':[('ting',0)],'p_diam':[('jangkrik',.9)],'p_jassaya':[('whoosh',0)],'p_enakaja':[('boom',0)],
  'p_masuk':[('pintu',.1)],'p_utang':[('kertas',.1)],'p_tiga':[('pop',.2),('pop',.6),('pop',1)],'p_empat':[('pop',.1)],'p_tarik':[('kertas',.2),('kertas',.9)],'p_sobek':[('sobek',0),('boom',.35)],'p_nengok':[('pop',.1)],
  'p_selotip':[('sobek',.9)],'p_balik':[('whoosh',.3)],'p_syarat':[('boom',.1)],'p_jam':[('detik',.1)],'p_lari':[('lari',.1)],'p_odong':[('klakson',1.3)],'p_sampai':[('whoosh',0)],'p_orang':[('boom',.2)],'p_darman':[('boom',0)],'p_kembar':[('kertas',.2)],
+ 'q_alarm':[('dering',0)],'q_pinjam':[('lari',0)],'q_boleh':[('pop',.1)],'q_lap':[('kertas',.2),('kertas',1.1)],'q_uang':[('ting',.2)],'q_odong':[('klakson',.3)],'q_supir':[('pop',.2)],'q_tarik':[('whoosh',0),('lari',.1)],
+ 'q_ruang':[('whoosh',0)],'q_kursi':[('pop',.4)],'q_lihat':[('pop',.2)],'q_nulis':[('kertas',1.2)],'q_nota':[('pop',.3)],'q_bangga':[('ting',.4)],'r_tanaman':[('splash',.4),('pop',1.7)],'r_sewa':[('pop',.8)],'r_lama':[('detik',.4)],'r_naik':[('ting',.5)],
+ 'z_hook':[('boom',0),('pop',.2)],'z_balik':[('whoosh',.2),('boom',1)],'z_darman':[('boom',0)],'z_bolong':[('sobek',.9)],'z_lemas':[('jangkrik',0)],'z_ingat':[('ting',.2)],'z_lap':[('kertas',.2)],'z_kertas':[('kertas',.2)],'z_asli':[('ting',0)],
+ 'z_menang':[('sorak',.1)],'z_dorong':[('whoosh',.2)],'z_jatuh':[('bruk',1.0)],'z_mainan':[('klakson',1.2)],'z_noda':[('pop',.8)],'z_marah':[('boom',0)],'z_klakson':[('klakson',.7),('klakson',1.3)],'z_supir':[('pop',.1)],'z_kartu':[('kertas',.1),('boom',.9)],
+ 'z_hening':[('jangkrik',0)],'z_hilang':[('pop',1),('pop',1.35),('pop',1.7)],'z_nengok':[('whoosh',0)],'z_umur':[('pop',.3)],'z_pakai':[('ting',.6)],'z_bolos':[('boom',0)],'z_kabur':[('lari',.1)],'z_kru':[('klakson',.2)],'z_gaji':[('ting',.3)],'z_adek':[('pop',.1)],
  'akhir':[('dramatis',-.35),('whoosh',-.1)]}
 async def main():
     sem=asyncio.Semaphore(3)
@@ -116,9 +124,11 @@ async def main():
         while m=='tegang' and t<b-.3: add(mus,t,.2*note(82.4,.5,.2,(1,.5,.3)));add(mus,t+.22,.13*note(87.3,.4,.15,(1,.5,.3)));t+=.85
     nada=[0,4,7,12,9,7,4,7, 5,9,12,9,7,4,2,None, 0,4,7,12,14,12,9,7, 5,4,2,7,0,None,0,None]
     for a,b,m in J:
-        t=a;k=0;st={'odong':.17,'kejar':.15}.get(m)
+        t=a;k=0;st={'odong':.17,'kejar':.15,'sedih':.42}.get(m)
         while st and t<b-.1:
-            if m=='odong':
+            if m=='sedih':
+                add(mus,t,.13*note(220*2**([0,3,7,12,10,7,3,2, -4,0,3,8,7,3,0,-2][k%16]/12),1.3,.5,(1,.25,.1)))
+            elif m=='odong':
                 q=nada[k%32]
                 if q is not None: add(mus,t,.13*note(659.25*2**(q/12),.35,.12,(1,.1,.35)))
                 if k%2==0: add(mus,t,.17*note([130.8,196,174.6,196][(k//4)%4]*(1 if k%4==0 else 1.5),.3,.12,(1,.5)))
@@ -131,6 +141,6 @@ async def main():
     mix=np.tanh(mix*1.1)*.9; pcm=(mix*32767).astype('<i2').tobytes()
     subprocess.run(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(SR),'-ac','1','-i','-','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','48000',D+'/audio.wav'],input=pcm,check=True)
     F=int(T*FPS); m=[float(np.sqrt((voice[int(i*SR/FPS):int((i+1)*SR/FPS)]**2).mean())) for i in range(F)]
-    json.dump(dict(T=T,F=F,fps=FPS,shots=shots,mouth=[round(min(1,v/.16),3) for v in m],judul=N['judul'],seri=N['seri'],part=N['part'],lanjut=N['lanjut']),open(D+'/timeline.json','w'))
+    json.dump(dict(T=T,F=F,fps=FPS,shots=shots,mouth=[round(min(1,v/.16),3) for v in m],judul=N['judul'],seri=N['seri'],part=N['part'],lanjut=N['lanjut'],akhir=N.get('akhir')),open(D+'/timeline.json','w'))
     print('durasi',round(T,1)); [print(s['id'],round(s['a'],2),round(s['b'],2),len(s['words'])) for s in shots]
 asyncio.run(main())

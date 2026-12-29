@@ -1,0 +1,346 @@
+{
+ "judul": [
+  "DIREKTUR ASLI",
+  "ITU SIAPA?!"
+ ],
+ "seri": "Salah Jas",
+ "part": "PART 4",
+ "lanjut": "...?",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "+1%",
+   "pitch": "+0Hz"
+  },
+  "bayu": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "-2%",
+   "pitch": "+22Hz"
+  },
+  "rini": {
+   "voice": "id-ID-GadisNeural",
+   "rate": "+2%",
+   "pitch": "+4Hz"
+  },
+  "satpam": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "+0%",
+   "pitch": "-8Hz"
+  },
+  "direktur": {
+   "voice": "su-ID-JajangNeural",
+   "rate": "-5%",
+   "pitch": "-14Hz"
+  },
+  "darman": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "+4%",
+   "pitch": "+14Hz"
+  },
+  "supir": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "-8%",
+   "pitch": "-24Hz"
+  },
+  "panitia": {
+   "voice": "jv-ID-SitiNeural",
+   "rate": "+2%",
+   "pitch": "+0Hz"
+  }
+ },
+ "musik": [
+  [
+   "z_bolong",
+   "z_kertas",
+   "stop"
+  ],
+  [
+   "z_kertas",
+   "z_asli",
+   "tegang"
+  ],
+  [
+   "z_jatuh",
+   "z_marah",
+   "stop"
+  ],
+  [
+   "z_klakson",
+   "z_kartu",
+   "tegang"
+  ],
+  [
+   "z_kartu",
+   "z_hilang",
+   "stop"
+  ],
+  [
+   "z_hilang",
+   "z_nengok",
+   "sedih"
+  ],
+  [
+   "z_nengok",
+   "z_pakai",
+   "stop"
+  ],
+  [
+   "z_bolos",
+   "z_besok",
+   "stop"
+  ],
+  [
+   "z_besok",
+   "z_adek",
+   "odong"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "z_hook",
+   "who": "narator",
+   "text": "Kuponnya ada dua. Nomornya sama persis.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_cap",
+   "who": "panitia",
+   "text": "Yang asli, ada cap di belakangnya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_balik",
+   "who": "narator",
+   "text": "Dibalik. Dua-duanya nggak ada.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_darman",
+   "who": "direktur",
+   "text": "Darman!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_kopi",
+   "who": "darman",
+   "text": "Itu fotokopian, Pak. Biar nggak hilang.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_ketiga",
+   "who": "narator",
+   "text": "Yang asli, katanya ada di jas yang dia pakai.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_bolong",
+   "who": "narator",
+   "text": "Dia rogoh sakunya. Bolong.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "z_lemas",
+   "who": null,
+   "text": "",
+   "dur": 1.4,
+   "jeda": 0
+  },
+  {
+   "shot": "z_ingat",
+   "who": "narator",
+   "text": "Terus, aku ingat sesuatu.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_lap",
+   "who": "narator",
+   "text": "Kertas yang kupakai buat ngelap soto.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_kertas",
+   "who": "narator",
+   "text": "Masih ada di kantong celanaku.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_asli",
+   "who": "panitia",
+   "text": "Capnya ada! Ini yang asli!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_menang",
+   "who": "narator",
+   "text": "Kami menang! Semuanya pelukan.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "z_dorong",
+   "who": "narator",
+   "text": "Panitia dorong mobilnya ke depan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_jatuh",
+   "who": "narator",
+   "text": "Terus, mobilnya jatuh.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "z_kardus",
+   "who": "rini",
+   "text": "Lho, kok kardus?",
+   "jeda": 0.3
+  },
+  {
+   "shot": "z_mainan",
+   "who": "panitia",
+   "text": "Hadiahnya memang mobil-mobilan, Bu.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_noda",
+   "who": "narator",
+   "text": "Tulisannya ketutup noda soto.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_marah",
+   "who": "direktur",
+   "text": "Saya ini direktur! Saya nggak terima!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_klakson",
+   "who": "narator",
+   "text": "Terus, ada yang klakson dari belakang.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_mana",
+   "who": "supir",
+   "text": "Direktur yang mana, ya?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "z_supir",
+   "who": "narator",
+   "text": "Supir odong-odong yang tadi.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "z_jassaya",
+   "who": "supir",
+   "text": "Jas yang kalian pakai itu, jas saya. Tiga-tiganya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_kartu",
+   "who": "narator",
+   "text": "Dia keluarin kartu. Direktur utama.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_hening",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "z_hilang",
+   "who": "supir",
+   "text": "Dua tahun lalu, jas saya hilang semua di laundry.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_percaya",
+   "who": "supir",
+   "text": "Sejak itu, nggak ada yang percaya saya direktur.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_narik",
+   "who": "supir",
+   "text": "Ya udah. Saya narik odong-odong.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_nengok",
+   "who": "narator",
+   "text": "Semuanya nengok ke Pak Hendra.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_siapa",
+   "who": "rini",
+   "text": "Terus, Bapak ini siapa?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_magang",
+   "who": "direktur",
+   "text": "Saya, anak magang juga.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "z_umur",
+   "who": "narator",
+   "text": "Umurnya lima puluh delapan.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "z_pakai",
+   "who": "narator",
+   "text": "Direktur yang asli akhirnya pakai jasnya lagi.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_bolos",
+   "who": "supir",
+   "text": "Ini masih jam kerja, kan?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_kabur",
+   "who": null,
+   "text": "",
+   "dur": 1.0,
+   "jeda": 0
+  },
+  {
+   "shot": "z_besok",
+   "who": "narator",
+   "text": "Besoknya, kami semua dapat jabatan baru.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_kru",
+   "who": "narator",
+   "text": "Jadi kru odong-odong.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "z_gaji",
+   "who": "narator",
+   "text": "Anehnya, gajinya lebih gede.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "z_adek",
+   "who": "darman",
+   "text": "Mau pinjam jas, Dek? Nggak ada yang nyari, kok.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ],
+ "akhir": "TAMAT"
+}

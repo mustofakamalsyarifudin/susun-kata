@@ -4,150 +4,55 @@
   "BOS BARU?!"
  ],
  "seri": "Salah Jas",
+ "part": "PART 1",
+ "lanjut": "ke Part 2",
+ "jeda_dalam": 0.2,
  "suara": {
   "narator": {
    "voice": "id-ID-ArdiNeural",
-   "rate": "-5%",
+   "rate": "+1%",
    "pitch": "+0Hz"
   },
   "bayu": {
    "voice": "id-ID-ArdiNeural",
-   "rate": "-9%",
+   "rate": "-2%",
    "pitch": "+22Hz"
   },
   "rini": {
    "voice": "id-ID-GadisNeural",
-   "rate": "-4%",
+   "rate": "+2%",
    "pitch": "+4Hz"
   },
   "satpam": {
    "voice": "jv-ID-DimasNeural",
-   "rate": "-5%",
+   "rate": "+0%",
    "pitch": "-8Hz"
   },
   "direktur": {
    "voice": "su-ID-JajangNeural",
-   "rate": "-11%",
+   "rate": "-5%",
    "pitch": "-14Hz"
+  },
+  "darman": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "+4%",
+   "pitch": "+14Hz"
+  },
+  "supir": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "-8%",
+   "pitch": "-24Hz"
+  },
+  "panitia": {
+   "voice": "jv-ID-SitiNeural",
+   "rate": "+2%",
+   "pitch": "+0Hz"
   }
  },
- "baris": [
-  {
-   "shot": "hook",
-   "who": "narator",
-   "text": "Hari pertama magang, aku dikira direktur baru.",
-   "jeda": 0.43
-  },
-  {
-   "shot": "soto",
-   "who": "narator",
-   "text": "Semua gara-gara kemejaku ketumpahan kuah soto.",
-   "jeda": 0.33
-  },
-  {
-   "shot": "jas",
-   "who": "narator",
-   "text": "Yang bersih cuma jas pinjaman dari Om Darman.",
-   "jeda": 0.48
-  },
-  {
-   "shot": "satpam",
-   "who": "satpam",
-   "text": "Selamat pagi, Pak Direktur! Silakan masuk!",
-   "jeda": 0.33
-  },
-  {
-   "shot": "bingung",
-   "who": "narator",
-   "text": "Direktur? Aku kan cuma anak magang.",
-   "jeda": 0.38
-  },
-  {
-   "shot": "rini",
-   "who": "rini",
-   "text": "Akhirnya Bapak datang! Semua sudah menunggu.",
-   "jeda": 0.33
-  },
-  {
-   "shot": "rini2",
-   "who": "narator",
-   "text": "Padahal aku cuma mau tanya, toilet di mana.",
-   "jeda": 0.48
-  },
-  {
-   "shot": "rapat",
-   "who": "rini",
-   "text": "Jadi, apa arahan Bapak soal kerugian bulan ini?",
-   "jeda": 0.38
-  },
-  {
-   "shot": "panik",
-   "who": "narator",
-   "text": "Satu ruangan menatapku. Aku panik.",
-   "jeda": 0.43
-  },
-  {
-   "shot": "jawab",
-   "who": "bayu",
-   "text": "Ehm, gorengan rapatnya, kita kurangi.",
-   "jeda": 0.23
-  },
-  {
-   "shot": "hening",
-   "who": null,
-   "text": "",
-   "dur": 1.7,
-   "jeda": 0
-  },
-  {
-   "shot": "jenius",
-   "who": "rini",
-   "text": "Jenius, Pak!",
-   "jeda": 0.18
-  },
-  {
-   "shot": "tepuk",
-   "who": "narator",
-   "text": "Mereka malah tepuk tangan.",
-   "jeda": 0.68
-  },
-  {
-   "shot": "pintu",
-   "who": "narator",
-   "text": "Lalu, pintunya terbuka.",
-   "jeda": 0.58
-  },
-  {
-   "shot": "direktur",
-   "who": "direktur",
-   "text": "Maaf terlambat. Saya direktur yang baru.",
-   "jeda": 0.38
-  },
-  {
-   "shot": "kembar",
-   "who": "narator",
-   "text": "Dan jasnya, sama persis dengan punyaku.",
-   "jeda": 0.43
-  },
-  {
-   "shot": "siapa",
-   "who": "direktur",
-   "text": "Lho! Kamu siapa?",
-   "jeda": 0.78
-  },
-  {
-   "shot": "akhir",
-   "who": null,
-   "text": "",
-   "dur": 2.8,
-   "jeda": 0
-  }
- ],
- "part": "PART 1",
  "musik": [
   [
    "hening",
-   "jenius",
+   "q_nota",
    "stop"
   ],
   [
@@ -156,5 +61,200 @@
    "tegang"
   ]
  ],
- "lanjut": "ke Part 2"
+ "baris": [
+  {
+   "shot": "hook",
+   "who": "narator",
+   "text": "Hari pertama magang, aku dikira direktur baru.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_alarm",
+   "who": "narator",
+   "text": "Padahal paginya, aku kesiangan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "soto",
+   "who": "narator",
+   "text": "Kemejaku cuma satu. Malah ketumpahan kuah soto.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_pinjam",
+   "who": "narator",
+   "text": "Aku lari ke laundry Om Darman. Mau pinjam baju.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_boleh",
+   "who": "darman",
+   "text": "Pakai jas ini aja. Nggak ada yang nyari, kok.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "jas",
+   "who": "narator",
+   "text": "Jasnya bagus banget. Kayak punya bos.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_lap",
+   "who": "narator",
+   "text": "Nodanya kulap, pakai kertas yang nempel di jas.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_uang",
+   "who": "narator",
+   "text": "Ongkosku tinggal lima ribu.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_odong",
+   "who": "narator",
+   "text": "Cukupnya cuma naik odong-odong.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_supir",
+   "who": "narator",
+   "text": "Supirnya ngeliatin jasku terus.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "satpam",
+   "who": "satpam",
+   "text": "Selamat pagi, Pak Direktur! Silakan masuk!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "bingung",
+   "who": "narator",
+   "text": "Direktur? Aku kan cuma anak magang.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "rini",
+   "who": "rini",
+   "text": "Akhirnya Bapak datang! Semua udah nunggu.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "rini2",
+   "who": "narator",
+   "text": "Padahal aku cuma mau tanya, toilet di mana.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_tarik",
+   "who": "narator",
+   "text": "Tanganku keburu ditarik ke ruang rapat.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_ruang",
+   "who": "narator",
+   "text": "Di dalam, semua orang langsung berdiri.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_kursi",
+   "who": "narator",
+   "text": "Aku disuruh duduk di kursi paling gede.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "rapat",
+   "who": "rini",
+   "text": "Jadi, apa arahan Bapak soal kerugian bulan ini?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "panik",
+   "who": "narator",
+   "text": "Semuanya ngeliatin aku. Aku panik.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "q_lihat",
+   "who": "narator",
+   "text": "Di meja, yang ada cuma gorengan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "jawab",
+   "who": "bayu",
+   "text": "Ehm, gorengan rapatnya, kita kurangi.",
+   "jeda": 0.1
+  },
+  {
+   "shot": "hening",
+   "who": null,
+   "text": "",
+   "dur": 1.5,
+   "jeda": 0
+  },
+  {
+   "shot": "q_nulis",
+   "who": "narator",
+   "text": "Nggak ada yang ngomong. Bu Rini buka catatan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "q_nota",
+   "who": "narator",
+   "text": "Ternyata, gorengan sebulan habis sembilan juta.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "jenius",
+   "who": "rini",
+   "text": "Jenius, Pak!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "tepuk",
+   "who": "narator",
+   "text": "Mereka malah tepuk tangan.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "q_bangga",
+   "who": "narator",
+   "text": "Aku mulai ngerasa cocok jadi bos.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "pintu",
+   "who": "narator",
+   "text": "Terus, pintunya kebuka.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "direktur",
+   "who": "direktur",
+   "text": "Maaf, saya telat. Saya direktur yang baru.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "kembar",
+   "who": "narator",
+   "text": "Dan jasnya, sama persis kayak punyaku.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "siapa",
+   "who": "direktur",
+   "text": "Lho! Kamu siapa?",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
 }
