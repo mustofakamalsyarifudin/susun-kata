@@ -1,12 +1,12 @@
 # Video cerita kartun 2D
 
-Seri contoh: "Salah Jas". Ukuran 1080x1920, 30 fps.
+Seri "Salah Jas". Ukuran 1080x1920, 30 fps.
 
-- `naskah.json`: judul, dialog, dan suara tiap tokoh
+- `naskah1.json`, `naskah2.json`: judul, dialog, dan suara tiap tokoh per part
 - `suara.py`: membuat suara, musik, dan efek (`pip install edge-tts numpy`, perlu ffmpeg)
 - `gambar.js`: tokoh, latar, dan gerakan tiap adegan
 - `render.js`: menyusun video (`npm i playwright`)
 
-Jalankan `python suara.py`, lalu `node render.js`. Hasilnya `build/video.mp4`.
+Contoh untuk Part 2: `python suara.py 2`, lalu `node render.js 2`. Hasilnya `build/ep2/video.mp4`.
 
 Font Baloo 2 berlisensi OFL (`OFL-Baloo2.txt`).

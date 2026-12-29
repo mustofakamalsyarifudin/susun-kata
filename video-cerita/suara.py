@@ -1,8 +1,8 @@
-"""naskah.json -> build/audio.wav + build/timeline.json (suara, musik, efek)"""
-import asyncio,json,os,subprocess,hashlib
+"""python suara.py 1  ->  naskah1.json menjadi build/ep1/audio.wav + timeline.json"""
+import asyncio,json,os,subprocess,hashlib,sys
 import numpy as np, edge_tts
-SR=44100; FPS=30; os.makedirs('build/tts',exist_ok=True)
-N=json.load(open('naskah.json')); rng=np.random.default_rng(7)
+SR=44100; FPS=30; EP=sys.argv[1]; D=f'build/ep{EP}'; os.makedirs('build/tts',exist_ok=True); os.makedirs(D,exist_ok=True)
+N=json.load(open(f'naskah{EP}.json')); rng=np.random.default_rng(7)
 async def tts(text,v):
     key=hashlib.md5((text+json.dumps(v)).encode()).hexdigest()[:12]; f=f'build/tts/{key}'
     if not os.path.exists(f+'.json'):
@@ -42,10 +42,16 @@ def fx(name):
         return o*np.minimum(1,np.linspace(6,0,len(o)))
     if name=='pintu':
         n=int(.7*SR);t=np.arange(n)/SR; f=260+90*np.sin(t*9)+120*t; return .12*np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*np.sin(np.linspace(0,np.pi,n))*(.6+.4*np.sin(2*np.pi*37*t))
+    if name=='dering': n=int(1.5*SR);t=np.arange(n)/SR; return .13*np.sin(2*np.pi*np.where((t*16)%2<1,880,1108)*t)*((t%.75)<.5)
+    if name=='uap': x=noise(.9)-lp(noise(.9),6); return .16*x*np.sin(np.linspace(0,np.pi,len(x)))
+    if name=='kertas': x=noise(.45); return .12*x*(np.repeat(rng.random(len(x)//900+1),900)[:len(x)]>.5)
     if name=='dramatis': return .3*sum(note(f,1.8,.7,(1,.6,.4,.3)) for f in (110,130.8,155.6,220))
 FXS={'hook':[('boom',.0),('pop',.15)],'soto':[('whoosh',-.15),('splash',.75)],'jas':[('whoosh',-.15),('pop',.6)],'satpam':[('whoosh',-.15)],'bingung':[('pop',.1)],
  'rini':[('whoosh',-.15)],'rapat':[('whoosh',-.15)],'panik':[('boom',0)],'hening':[('jangkrik',.05)],'jenius':[('pop',0)],'tepuk':[('tepuk',-.1)],
- 'pintu':[('pintu',.2)],'direktur':[('boom',0)],'kembar':[('whoosh',-.1),('pop',.7)],'siapa':[],'akhir':[('dramatis',-.35),('whoosh',-.1)]}
+ 'pintu':[('pintu',.2)],'direktur':[('boom',0)],'kembar':[('whoosh',-.1),('pop',.7)],'siapa':[],'k_hook':[('boom',0),('pop',.2)],'k_siapa':[('whoosh',-.12)],'k_ngaku':[('whoosh',-.12)],'k_kaget':[('boom',0)],'k_sibuk':[('kertas',.2),('kertas',1.4)],'k_tanya':[('whoosh',-.12)],'k_pinjam':[('whoosh',-.12)],
+ 'k_siapa2':[('pop',0)],'k_marah':[('uap',1.3)],'k_laundry':[('whoosh',-.12)],'k_darman':[('pop',.1),('pop',2.7)],'k_periksa':[('whoosh',-.12)],'k_kertas':[('kertas',.3),('pop',.9)],'k_hening':[('jangkrik',.1)],'k_tulisan':[('boom',0)],
+ 'k_sama':[('pop',.6)],'k_asisten':[('whoosh',-.12),('pop',.3)],'k_tepuk':[('tepuk',-.1)],'k_kembali':[('boom',0)],'k_noda':[('whoosh',.1),('pop',1.3)],'k_telepon':[('dering',0),('dering',1.6)],'k_bicara':[('whoosh',-.12)],'k_saku':[('boom',.1)],
+ 'akhir':[('dramatis',-.35),('whoosh',-.1)]}
 async def main():
     t=.12; shots=[];clips=[]
     for b in N['baris']:
@@ -67,7 +73,8 @@ async def main():
     # musik: pizzicato jenaka asli, berhenti saat momen hening & pintu
     B=60/112; mel=[0,4,7,4, 9,7,4,None, 2,5,9,5, 7,None,4,2]; bas=[0,0,-3,-3,5,5,7,7]
     P={s['id']:s for s in shots}
-    def on(t): return not(P['hening']['a']-.1<t<P['jenius']['a'] or t>P['pintu']['a']-.1)
+    J=[(P[a]['a'],P[b]['a'],m) for a,b,m in N['musik']]
+    def on(t): return not any(a-.1<t<b-.05 for a,b,_ in J)
     k=0;t=0
     while t<T:
         if on(t):
@@ -76,13 +83,14 @@ async def main():
             if k%2==0: add(mus,t,.16*note(130.8*2**(bas[(k//2)%8]/12),.4,.16,(1,.3)))
             else: add(mus,t,.03*noise(.03)*env(int(.03*SR),.001,.01))
         k+=1;t+=B/2
-    t=P['pintu']['a']
-    while t<P['akhir']['a']-.3: add(mus,t,.2*note(82.4,.5,.2,(1,.5,.3)));add(mus,t+.22,.13*note(87.3,.4,.15,(1,.5,.3)));t+=.85
+    for a,b,m in J:
+        t=a
+        while m=='tegang' and t<b-.3: add(mus,t,.2*note(82.4,.5,.2,(1,.5,.3)));add(mus,t+.22,.13*note(87.3,.4,.15,(1,.5,.3)));t+=.85
     # musik mengecil saat ada orang bicara
     e=lp((abs(voice)>.01).astype(float),int(.25*SR)); mix=voice*1.5+sfx*.55+mus*(1-.45*np.clip(e*2,0,1))
     mix=np.tanh(mix*1.1)*.9; pcm=(mix*32767).astype('<i2').tobytes()
-    subprocess.run(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(SR),'-ac','1','-i','-','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','48000','build/audio.wav'],input=pcm,check=True)
+    subprocess.run(['ffmpeg','-v','error','-y','-f','s16le','-ar',str(SR),'-ac','1','-i','-','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','48000',D+'/audio.wav'],input=pcm,check=True)
     F=int(T*FPS); m=[float(np.sqrt((voice[int(i*SR/FPS):int((i+1)*SR/FPS)]**2).mean())) for i in range(F)]
-    json.dump(dict(T=T,F=F,fps=FPS,shots=shots,mouth=[round(min(1,v/.16),3) for v in m],judul=N['judul'],seri=N['seri'],eps=N['eps']),open('build/timeline.json','w'))
+    json.dump(dict(T=T,F=F,fps=FPS,shots=shots,mouth=[round(min(1,v/.16),3) for v in m],judul=N['judul'],seri=N['seri'],part=N['part'],lanjut=N['lanjut']),open(D+'/timeline.json','w'))
     print('durasi',round(T,1)); [print(s['id'],round(s['a'],2),round(s['b'],2),len(s['words'])) for s in shots]
 asyncio.run(main())

@@ -1,0 +1,217 @@
+{
+ "judul": [
+  "JASNYA",
+  "KETAHUAN!"
+ ],
+ "seri": "Salah Jas",
+ "part": "PART 2",
+ "lanjut": "ke Part 3",
+ "suara": {
+  "narator": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "-5%",
+   "pitch": "+0Hz"
+  },
+  "bayu": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "-9%",
+   "pitch": "+22Hz"
+  },
+  "rini": {
+   "voice": "id-ID-GadisNeural",
+   "rate": "-4%",
+   "pitch": "+4Hz"
+  },
+  "satpam": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "-5%",
+   "pitch": "-8Hz"
+  },
+  "direktur": {
+   "voice": "su-ID-JajangNeural",
+   "rate": "-11%",
+   "pitch": "-14Hz"
+  },
+  "darman": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "+0%",
+   "pitch": "+14Hz"
+  }
+ },
+ "musik": [
+  [
+   "k_hook",
+   "k_kaget",
+   "tegang"
+  ],
+  [
+   "k_marah",
+   "k_darman",
+   "tegang"
+  ],
+  [
+   "k_hening",
+   "k_sama",
+   "stop"
+  ],
+  [
+   "k_telepon",
+   "akhir",
+   "tegang"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "k_hook",
+   "who": "narator",
+   "text": "Direktur asli datang, dan jas kami sama persis.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "k_siapa",
+   "who": "direktur",
+   "text": "Saya tanya sekali lagi. Kamu siapa?",
+   "jeda": 0.3
+  },
+  {
+   "shot": "k_ngaku",
+   "who": "bayu",
+   "text": "Saya, Bayu, Pak. Anak magang.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "k_kaget",
+   "who": "rini",
+   "text": "Anak magang?!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "k_sibuk",
+   "who": "narator",
+   "text": "Semua yang tadi tepuk tangan, langsung pura-pura sibuk.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "k_tanya",
+   "who": "direktur",
+   "text": "Lalu, kenapa jas kamu sama dengan jas saya?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "k_pinjam",
+   "who": "bayu",
+   "text": "Ini pinjaman, Pak. Dari Om Darman.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "k_siapa2",
+   "who": "direktur",
+   "text": "Darman? Darman yang punya laundry?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "k_marah",
+   "who": "narator",
+   "text": "Aku mengangguk. Mukanya langsung merah.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "k_laundry",
+   "who": "direktur",
+   "text": "Dua tahun lalu, jas saya hilang di laundry itu!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "k_darman",
+   "who": "narator",
+   "text": "Ternyata Om Darman bukan meminjamkan jasnya. Dia meminjamkan jas pelanggan.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "k_periksa",
+   "who": "direktur",
+   "text": "Coba periksa sakunya.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "k_kertas",
+   "who": "narator",
+   "text": "Di dalamnya, ada kertas yang sudah lecek.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "k_baca",
+   "who": "rini",
+   "text": "Ide hemat nomor satu. Kurangi gorengan rapat.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "k_hening",
+   "who": null,
+   "text": "",
+   "dur": 1.8,
+   "jeda": 0
+  },
+  {
+   "shot": "k_tulisan",
+   "who": "direktur",
+   "text": "Itu, tulisan saya!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "k_sama",
+   "who": "narator",
+   "text": "Jawaban asalku tadi, ternyata sama dengan ide direktur.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "k_asisten",
+   "who": "direktur",
+   "text": "Mulai hari ini, kamu jadi asisten saya.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "k_tepuk",
+   "who": "narator",
+   "text": "Satu ruangan tepuk tangan lagi.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "k_kembali",
+   "who": "direktur",
+   "text": "Tapi, jas saya, kembalikan.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "k_noda",
+   "who": "narator",
+   "text": "Kubuka jasnya. Dan semua orang melihat noda soto itu.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "k_telepon",
+   "who": "narator",
+   "text": "Tiba-tiba ponselku berbunyi. Om Darman.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "k_bicara",
+   "who": "darman",
+   "text": "Bayu! Jasnya jangan dikembalikan dulu!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "k_saku",
+   "who": "darman",
+   "text": "Di saku dalamnya, ada...",
+   "jeda": 0.9
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 3.2,
+   "jeda": 0
+  }
+ ]
+}
