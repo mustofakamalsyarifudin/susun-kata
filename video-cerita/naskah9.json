@@ -1,0 +1,331 @@
+{
+ "judul": [
+  "MENDADAK",
+  "ORANG DALAM!"
+ ],
+ "seri": "Grup Keluarga",
+ "part": "PART 3",
+ "lanjut": "ke Part 4",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "pakde": {
+   "st": "M2",
+   "speed": 1.06
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.0
+  },
+  "rini": {
+   "st": "F2",
+   "speed": 1.1
+  },
+  "satpam": {
+   "st": "M4",
+   "speed": 1.1
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  }
+ },
+ "musik": [
+  [
+   "i_masuk",
+   "i_hendra",
+   "stop"
+  ],
+  [
+   "i_tahan",
+   "i_diam",
+   "tegang"
+  ],
+  [
+   "i_diam",
+   "i_tepuk",
+   "stop"
+  ],
+  [
+   "i_datang",
+   "i_lamar",
+   "tegang"
+  ],
+  [
+   "i_lamar",
+   "i_siapa",
+   "stop"
+  ],
+  [
+   "i_bukan",
+   "i_ibumu",
+   "stop"
+  ],
+  [
+   "i_gara",
+   "i_telepon",
+   "stop"
+  ],
+  [
+   "i_telepon",
+   "i_kipas",
+   "kejar"
+  ],
+  [
+   "i_kipas",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "i_hook",
+   "who": "narator",
+   "text": "Satu kantor tahu. Aku calon keponakannya bos.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "i_baik",
+   "who": "narator",
+   "text": "Besoknya, semua orang mendadak baik.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "i_satpam",
+   "who": "satpam",
+   "text": "Silakan masuk, Pak Bayu!",
+   "jeda": 0.15
+  },
+  {
+   "shot": "i_lupa",
+   "who": "narator",
+   "text": "Padahal kemarin, dia masih manggil aku Bagus.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "i_rini",
+   "who": "rini",
+   "text": "Bayu! Kopinya udah aku tiupin.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "i_meja",
+   "who": "narator",
+   "text": "Di mejaku, ada enam kipas angin.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "i_masuk",
+   "who": "narator",
+   "text": "Aku sampai masuk angin.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "i_hendra",
+   "who": "dir",
+   "text": "Bayu, pakai kursi saya aja. Empuk.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "i_atasan",
+   "who": "narator",
+   "text": "Itu Pak Hendra. Atasanku sendiri!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "i_lembur",
+   "who": "narator",
+   "text": "Padahal kemarin, dia yang nyuruh aku lembur.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "i_antre",
+   "who": "narator",
+   "text": "Terus, mereka antre. Nitip pesan buat bos.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "i_seragam",
+   "who": "satpam",
+   "text": "Bilangin, seragam saya kekecilan.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "i_wc",
+   "who": "rini",
+   "text": "Bilangin, toiletnya mampet.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "i_istri",
+   "who": "dir",
+   "text": "Bilangin, istri saya galak.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "i_urusan",
+   "who": "bayu",
+   "text": "Itu bukan urusan bos, Pak!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "i_tahan",
+   "who": "narator",
+   "text": "Aku nggak tahan. Aku naik ke meja.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "i_jujur",
+   "who": "bayu",
+   "text": "Aku ini orang biasa! Nggak usah dibaik-baikin!",
+   "jeda": 0.1
+  },
+  {
+   "shot": "i_diam",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "i_rendah",
+   "who": "rini",
+   "text": "Ya ampun. Rendah hati banget!",
+   "jeda": 0.2
+  },
+  {
+   "shot": "i_tepuk",
+   "who": "narator",
+   "text": "Malah, aku dikasih tepuk tangan.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "i_datang",
+   "who": "narator",
+   "text": "Terus, Pak Surya datang. Mukanya pucat.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "i_tolong",
+   "who": "supir",
+   "text": "Bayu. Saya butuh bantuan kamu.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "i_lamar",
+   "who": "supir",
+   "text": "Lamaran saya ditolak.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "i_siapa",
+   "who": "bayu",
+   "text": "Hah? Ditolak sama Bude?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "i_bukan",
+   "who": "supir",
+   "text": "Bukan. Sama ibumu.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "i_ibumu",
+   "who": "narator",
+   "text": "Ibu baru tahu. Pacarnya Bude, ternyata bosku.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "i_pelit",
+   "who": "ibu",
+   "text": "Bos yang pelit kipas, nggak boleh masuk keluarga!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "i_gara",
+   "who": "narator",
+   "text": "Itu kan, gara-gara curhatku!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "i_telepon",
+   "who": "narator",
+   "text": "Aku langsung telepon Ibu.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "i_syarat",
+   "who": "ibu",
+   "text": "Boleh nikah. Tapi, ada syaratnya!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "i_bukti",
+   "who": "ibu",
+   "text": "Buktikan kalau dia nggak pelit!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "i_apa",
+   "who": "supir",
+   "text": "Apa aja, Bu! Saya sanggup!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "i_kipas",
+   "who": "ibu",
+   "text": "Satu orang, satu kipas. Satu grup keluarga!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "i_hitung",
+   "who": "narator",
+   "text": "Satu grup itu, tiga puluh dua orang.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "i_pingsan",
+   "who": "narator",
+   "text": "Pak Surya langsung pingsan.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "i_bunyi",
+   "who": "narator",
+   "text": "Terus, HP-nya bunyi.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "i_darman",
+   "who": "darman",
+   "text": "Halo, Pak Bos! Katanya, lagi butuh kipas?",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}
