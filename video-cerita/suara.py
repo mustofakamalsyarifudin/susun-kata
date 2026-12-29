@@ -6,7 +6,7 @@ N=json.load(open(f'naskah{EP}.json')); rng=np.random.default_rng(7)
 async def tts(text,v):
     key=hashlib.md5((text+json.dumps(v)).encode()).hexdigest()[:12]; f=f'build/tts/{key}'
     if not os.path.exists(f+'.json'):
-        for i in range(12):
+        for i in range(25):
             try:
                 a=b'';w=[]
                 async for c in edge_tts.Communicate(text,**v,boundary='WordBoundary',proxy=os.environ.get('HTTPS_PROXY')).stream():
@@ -14,14 +14,27 @@ async def tts(text,v):
                     else:w.append([c['offset']/1e7,c['duration']/1e7,c['text']])
                 assert a and w; break
             except Exception as e:
-                print('ulang',i,type(e).__name__); await asyncio.sleep(2+i*2)
+                print('ulang',i,type(e).__name__); await asyncio.sleep(1+min(i,5))
         else: raise SystemExit('suara gagal: '+text)
         open(f+'.mp3','wb').write(a); json.dump(w,open(f+'.json','w'))
     raw=subprocess.run(['ffmpeg','-v','error','-i',f+'.mp3','-f','f32le','-ac','1','-ar',str(SR),'-'],capture_output=True,check=True).stdout
     x=np.frombuffer(raw,np.float32).copy(); w=json.load(open(f+'.json'))
     on=np.where(abs(x)>.01)[0]; a=max(0,on[0]-int(.03*SR)); b=min(len(x),on[-1]+int(.08*SR))
     x=x[a:b]; x*= .1/np.sqrt((x[abs(x)>.01]**2).mean())
-    return x,[[max(0,o-a/SR),d,t] for o,d,t in w]
+    w=[[max(0,o-a/SR),d,t] for o,d,t in w]
+    mx=N.get('jeda_dalam')
+    if mx:  # rapatkan hening di tengah kalimat menjadi paling lama mx detik
+        h=int(.01*SR); q=[np.sqrt((x[i:i+h]**2).mean())<.006 for i in range(0,len(x),h)]; pot=[]; i=0
+        while i<len(q):
+            j=i
+            while j<len(q) and q[j]: j+=1
+            if (j-i)*.01>mx and i>0 and j<len(q): m=int((j-i-mx*100)/2); c=(i+j)//2; pot.append(((c-m)*h,(c+m)*h))
+            i=max(j,i+1)
+        w=[[o-sum(max(0,min(o*SR,b)-p)/SR for p,b in pot),d,t] for o,d,t in w]
+        f=int(.004*SR)
+        for p,b in reversed(pot):
+            if b-p>2*f: x=np.concatenate([x[:p-f],x[p-f:p]*np.linspace(1,0,f)+x[b-f:b]*np.linspace(0,1,f),x[b:]])
+    return x,w
 def env(n,a,d): t=np.arange(n)/SR; return np.minimum(1,t/a)*np.exp(-t/d)
 def note(f,dur,d=.18,k=(1,.4,.15)):
     n=int(dur*SR);t=np.arange(n)/SR
@@ -42,6 +55,14 @@ def fx(name):
         return o*np.minimum(1,np.linspace(6,0,len(o)))
     if name=='pintu':
         n=int(.7*SR);t=np.arange(n)/SR; f=260+90*np.sin(t*9)+120*t; return .12*np.sign(np.sin(2*np.pi*np.cumsum(f)/SR))*np.sin(np.linspace(0,np.pi,n))*(.6+.4*np.sin(2*np.pi*37*t))
+    if name=='sobek': x=noise(.55); return .55*x*np.repeat(rng.random(len(x)//220+1),220)[:len(x)]*np.linspace(.4,1,len(x))**2
+    if name=='lari':
+        o=np.zeros(int(1.9*SR))
+        for i in range(17): x=lp(noise(.05),25)*env(int(.05*SR),.001,.015)*2.2;j=int(i*.108*SR);o[j:j+len(x)]+=x
+        return o
+    if name=='klakson': return np.concatenate([.16*note(f,.22,.3,(1,.7,.5,.3)) for f in (440,554)])
+    if name=='detik': return np.concatenate([np.pad(.3*note(f,.04,.01,(1,.6,.8)),(0,int(.4*SR))) for f in (1800,1400,1800,1400)])
+    if name=='ting': return .22*sum(note(f,.9,.3) for f in (1046.5,1318.5,1568))
     if name=='dering': n=int(1.5*SR);t=np.arange(n)/SR; return .13*np.sin(2*np.pi*np.where((t*16)%2<1,880,1108)*t)*((t%.75)<.5)
     if name=='uap': x=noise(.9)-lp(noise(.9),6); return .16*x*np.sin(np.linspace(0,np.pi,len(x)))
     if name=='kertas': x=noise(.45); return .12*x*(np.repeat(rng.random(len(x)//900+1),900)[:len(x)]>.5)
@@ -51,8 +72,15 @@ FXS={'hook':[('boom',.0),('pop',.15)],'soto':[('whoosh',-.15),('splash',.75)],'j
  'pintu':[('pintu',.2)],'direktur':[('boom',0)],'kembar':[('whoosh',-.1),('pop',.7)],'siapa':[],'k_hook':[('boom',0),('pop',.2)],'k_siapa':[('whoosh',-.12)],'k_ngaku':[('whoosh',-.12)],'k_kaget':[('boom',0)],'k_sibuk':[('kertas',.2),('kertas',1.4)],'k_tanya':[('whoosh',-.12)],'k_pinjam':[('whoosh',-.12)],
  'k_siapa2':[('pop',0)],'k_marah':[('uap',1.3)],'k_laundry':[('whoosh',-.12)],'k_darman':[('pop',.1),('pop',2.7)],'k_periksa':[('whoosh',-.12)],'k_kertas':[('kertas',.3),('pop',.9)],'k_hening':[('jangkrik',.1)],'k_tulisan':[('boom',0)],
  'k_sama':[('pop',.6)],'k_asisten':[('whoosh',-.12),('pop',.3)],'k_tepuk':[('tepuk',-.1)],'k_kembali':[('boom',0)],'k_noda':[('whoosh',.1),('pop',1.3)],'k_telepon':[('dering',0),('dering',1.6)],'k_bicara':[('whoosh',-.12)],'k_saku':[('boom',.1)],
+ 'p_hook':[('boom',0),('pop',.2)],'p_mobil':[('ting',.1),('klakson',.7)],'p_nomor':[('kertas',0)],'p_layar':[('pop',.9)],'p_menang':[('ting',0)],'p_diam':[('jangkrik',.9)],'p_jassaya':[('whoosh',0)],'p_enakaja':[('boom',0)],
+ 'p_masuk':[('pintu',.1)],'p_utang':[('kertas',.1)],'p_tiga':[('pop',.2),('pop',.6),('pop',1)],'p_empat':[('pop',.1)],'p_tarik':[('kertas',.2),('kertas',.9)],'p_sobek':[('sobek',0),('boom',.35)],'p_nengok':[('pop',.1)],
+ 'p_selotip':[('sobek',.9)],'p_balik':[('whoosh',.3)],'p_syarat':[('boom',.1)],'p_jam':[('detik',.1)],'p_lari':[('lari',.1)],'p_odong':[('klakson',1.3)],'p_sampai':[('whoosh',0)],'p_orang':[('boom',.2)],'p_darman':[('boom',0)],'p_kembar':[('kertas',.2)],
  'akhir':[('dramatis',-.35),('whoosh',-.1)]}
 async def main():
+    sem=asyncio.Semaphore(3)
+    async def siap(b):
+        async with sem: await tts(b['text'],N['suara'][b['who']])
+    await asyncio.gather(*[siap(b) for b in N['baris'] if b['who']])
     t=.12; shots=[];clips=[]
     for b in N['baris']:
         if b['who']:
@@ -86,6 +114,18 @@ async def main():
     for a,b,m in J:
         t=a
         while m=='tegang' and t<b-.3: add(mus,t,.2*note(82.4,.5,.2,(1,.5,.3)));add(mus,t+.22,.13*note(87.3,.4,.15,(1,.5,.3)));t+=.85
+    nada=[0,4,7,12,9,7,4,7, 5,9,12,9,7,4,2,None, 0,4,7,12,14,12,9,7, 5,4,2,7,0,None,0,None]
+    for a,b,m in J:
+        t=a;k=0;st={'odong':.17,'kejar':.15}.get(m)
+        while st and t<b-.1:
+            if m=='odong':
+                q=nada[k%32]
+                if q is not None: add(mus,t,.13*note(659.25*2**(q/12),.35,.12,(1,.1,.35)))
+                if k%2==0: add(mus,t,.17*note([130.8,196,174.6,196][(k//4)%4]*(1 if k%4==0 else 1.5),.3,.12,(1,.5)))
+            else:
+                add(mus,t,.15*note(98*2**([0,0,3,0,5,0,3,2][k%8]/12),.2,.08,(1,.6,.3)))
+                if k%2: add(mus,t,.04*noise(.03)*env(int(.03*SR),.001,.01))
+            k+=1;t+=st
     # musik mengecil saat ada orang bicara
     e=lp((abs(voice)>.01).astype(float),int(.25*SR)); mix=voice*1.5+sfx*.55+mus*(1-.45*np.clip(e*2,0,1))
     mix=np.tanh(mix*1.1)*.9; pcm=(mix*32767).astype('<i2').tobytes()

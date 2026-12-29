@@ -2,9 +2,9 @@
 
 Seri "Salah Jas". Ukuran 1080x1920, 30 fps.
 
-- `naskah1.json`, `naskah2.json`: judul, dialog, dan suara tiap tokoh per part
+- `naskah1.json` sampai `naskah3.json`: judul, dialog, dan suara tiap tokoh per part
 - `suara.py`: membuat suara, musik, dan efek (`pip install edge-tts numpy`, perlu ffmpeg)
-- `gambar.js`: tokoh, latar, dan gerakan tiap adegan
+- `gambar.js`: tokoh, latar, dan adegan Part 1-2; `part3.js`: adegan Part 3
 - `render.js`: menyusun video (`npm i playwright`)
 
 Contoh untuk Part 2: `python suara.py 2`, lalu `node render.js 2`. Hasilnya `build/ep2/video.mp4`.

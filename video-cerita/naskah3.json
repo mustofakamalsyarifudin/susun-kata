@@ -1,0 +1,300 @@
+{
+ "judul": [
+  "ISI SAKUNYA",
+  "MOBIL?!"
+ ],
+ "seri": "Salah Jas",
+ "part": "PART 3",
+ "lanjut": "ke Part 4",
+ "suara": {
+  "narator": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "+1%",
+   "pitch": "+0Hz"
+  },
+  "bayu": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "-2%",
+   "pitch": "+22Hz"
+  },
+  "rini": {
+   "voice": "id-ID-GadisNeural",
+   "rate": "+2%",
+   "pitch": "+4Hz"
+  },
+  "satpam": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "+0%",
+   "pitch": "-8Hz"
+  },
+  "direktur": {
+   "voice": "su-ID-JajangNeural",
+   "rate": "-5%",
+   "pitch": "-14Hz"
+  },
+  "darman": {
+   "voice": "jv-ID-DimasNeural",
+   "rate": "+4%",
+   "pitch": "+14Hz"
+  }
+ },
+ "musik": [
+  [
+   "p_diam",
+   "p_jassaya",
+   "stop"
+  ],
+  [
+   "p_tarik",
+   "p_sobek",
+   "tegang"
+  ],
+  [
+   "p_sobek",
+   "p_urus",
+   "stop"
+  ],
+  [
+   "p_jam",
+   "p_odong",
+   "kejar"
+  ],
+  [
+   "p_odong",
+   "p_sampai",
+   "odong"
+  ],
+  [
+   "p_orang",
+   "akhir",
+   "tegang"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "p_hook",
+   "who": "narator",
+   "text": "Di saku dalam jas itu, ada kupon undian.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_mobil",
+   "who": "narator",
+   "text": "Hadiahnya, mobil.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_nomor",
+   "who": "rini",
+   "text": "Nomornya, kosong tujuh satu dua.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_bukahp",
+   "who": "narator",
+   "text": "Bu Rini langsung buka HP.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_layar",
+   "who": "narator",
+   "text": "Pengumumannya baru keluar tadi pagi.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_menang",
+   "who": "rini",
+   "text": "Pak! Ini nomornya menang!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "p_diam",
+   "who": "narator",
+   "text": "Satu ruangan langsung diam.",
+   "jeda": 0.55
+  },
+  {
+   "shot": "p_jassaya",
+   "who": "direktur",
+   "text": "Ini jas saya. Berarti kupon saya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_enakaja",
+   "who": "darman",
+   "text": "Enak aja! Itu kupon saya!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "p_dengar",
+   "who": "narator",
+   "text": "Teleponnya ternyata belum mati. Om Darman dengar semuanya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_titip",
+   "who": "narator",
+   "text": "Katanya, kupon itu dia titip di situ, biar nggak hilang.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_jasorang",
+   "who": "direktur",
+   "text": "Titip kok di jas orang?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_gabisa",
+   "who": "narator",
+   "text": "Om Darman nggak bisa jawab.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "p_masuk",
+   "who": "narator",
+   "text": "Terus, Pak Satpam masuk.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_beli",
+   "who": "satpam",
+   "text": "Permisi. Yang beli kuponnya itu saya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_utang",
+   "who": "satpam",
+   "text": "Om Darman belum ganti uangnya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_tiga",
+   "who": "narator",
+   "text": "Sekarang, yang ngaku punya kupon ada tiga orang.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_empat",
+   "who": "rini",
+   "text": "Empat! Kan saya yang baca nomornya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_tarik",
+   "who": "narator",
+   "text": "Mereka mulai tarik-tarikan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_tipis",
+   "who": "narator",
+   "text": "Aku cuma mikir satu hal. Kertasnya tipis banget.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "p_sobek",
+   "who": null,
+   "text": "",
+   "dur": 1.1,
+   "jeda": 0
+  },
+  {
+   "shot": "p_lembar",
+   "who": "narator",
+   "text": "Sobek. Jadi empat.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_nengok",
+   "who": "narator",
+   "text": "Semuanya malah nengok ke aku.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "p_urus",
+   "who": "direktur",
+   "text": "Kamu asisten saya. Urus ini.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_selotip",
+   "who": "narator",
+   "text": "Aku ambil selotip. Kutempel pelan-pelan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_balik",
+   "who": "narator",
+   "text": "Pas kubalik, ada tulisan kecil di belakangnya.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_syarat",
+   "who": "narator",
+   "text": "Hadiah wajib diambil hari ini, sebelum jam lima sore.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_jam",
+   "who": "narator",
+   "text": "Aku lihat jam. Udah jam empat lewat.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_ikut",
+   "who": "direktur",
+   "text": "Semuanya, ikut saya!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_lari",
+   "who": "narator",
+   "text": "Satu kantor lari ke jalan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_odong",
+   "who": "narator",
+   "text": "Taksi nggak ada. Yang lewat cuma odong-odong.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_naik",
+   "who": "narator",
+   "text": "Ya udah, kami naik itu. Lengkap sama lagunya.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "p_sampai",
+   "who": "narator",
+   "text": "Lima menit sebelum tutup, kami sampai.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "p_orang",
+   "who": "narator",
+   "text": "Tapi di depan meja panitia, udah ada orang.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "p_darman",
+   "who": "narator",
+   "text": "Om Darman. Pakai jas yang sama.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "p_kembar",
+   "who": "narator",
+   "text": "Dan dia bawa kupon, yang nomornya juga sama.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.8,
+   "jeda": 0
+  }
+ ],
+ "jeda_dalam": 0.2
+}
