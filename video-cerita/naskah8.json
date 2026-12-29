@@ -1,0 +1,318 @@
+{
+ "judul": [
+  "KOK BOSKU",
+  "ADA DI SITU?!"
+ ],
+ "seri": "Grup Keluarga",
+ "part": "PART 2",
+ "lanjut": "ke Part 3",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "pakde": {
+   "st": "M2",
+   "speed": 1.06
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.0
+  },
+  "rini": {
+   "st": "F2",
+   "speed": 1.1
+  }
+ },
+ "musik": [
+  [
+   "h_malam",
+   "h_buku",
+   "tegang"
+  ],
+  [
+   "h_maaf",
+   "h_kopi",
+   "stop"
+  ],
+  [
+   "h_kipas",
+   "h_nabung",
+   "stop"
+  ],
+  [
+   "h_pintu",
+   "h_bekal",
+   "tegang"
+  ],
+  [
+   "h_bude",
+   "h_lupa",
+   "stop"
+  ],
+  [
+   "h_lihat",
+   "h_calon",
+   "tegang"
+  ],
+  [
+   "h_calon",
+   "h_salah",
+   "stop"
+  ],
+  [
+   "h_salah",
+   "h_saya",
+   "kejar"
+  ],
+  [
+   "h_saya",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "h_hook",
+   "who": "narator",
+   "text": "Bosku ada di grup keluargaku. Udah dua tahun.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_malam",
+   "who": "narator",
+   "text": "Semalaman, aku nggak bisa tidur.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_pagi",
+   "who": "narator",
+   "text": "Paginya, aku masuk ruangannya. Bawa surat resign.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_duduk",
+   "who": "supir",
+   "text": "Duduk, Bayu.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "h_buku",
+   "who": "narator",
+   "text": "Dia buka buku catatan. Tebal banget.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "h_minyak",
+   "who": "supir",
+   "text": "Tanggal tiga. Kata kamu, saya bau minyak angin.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_burung",
+   "who": "supir",
+   "text": "Tanggal sembilan. Saya mirip burung hantu.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_maaf",
+   "who": "bayu",
+   "text": "Maaf, Pak! Burung hantunya ganteng, kok!",
+   "jeda": 0.1
+  },
+  {
+   "shot": "h_diam",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "h_kopi",
+   "who": "supir",
+   "text": "Kata kamu, kopi kantor rasanya kayak air got.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_ganti",
+   "who": "supir",
+   "text": "Makanya, besoknya saya ganti.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "h_ingat",
+   "who": "narator",
+   "text": "Aku baru ingat. Kopinya memang jadi enak.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_kursi",
+   "who": "narator",
+   "text": "Kursiku juga diganti. Lampunya dibenerin.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_kabul",
+   "who": "narator",
+   "text": "Ternyata, semua curhatku dia kabulin.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "h_kipas",
+   "who": "bayu",
+   "text": "Terus, kenapa kipasnya masih gantian, Pak?",
+   "jeda": 0.3
+  },
+  {
+   "shot": "h_merah",
+   "who": "narator",
+   "text": "Mukanya langsung merah.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "h_nabung",
+   "who": "supir",
+   "text": "Saya lagi nabung. Buat nikah.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "h_siapa",
+   "who": "bayu",
+   "text": "Nikah? Sama siapa, Pak?",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_pintu",
+   "who": "narator",
+   "text": "Terus, pintunya kebuka.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_bekal",
+   "who": "bude",
+   "text": "Mas Surya! Bekalnya ketinggalan.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_bude",
+   "who": "bayu",
+   "text": "Bude?!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "h_lupa",
+   "who": "bude",
+   "text": "Nah, itu yang Bude lupa bilang.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_pakde",
+   "who": "supir",
+   "text": "Mulai sekarang, panggil saya Pakde.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "h_makan",
+   "who": "narator",
+   "text": "Surat resign-ku, langsung kumakan.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "h_rahasia",
+   "who": "supir",
+   "text": "Tapi, orang kantor belum ada yang tahu. Rahasia, ya.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "h_foto",
+   "who": "bude",
+   "text": "Eh, foto dulu bertiga! Buat grup keluarga.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "h_cekrek",
+   "who": "narator",
+   "text": "Cekrek! Pak Surya yang kirim.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "h_meja",
+   "who": "narator",
+   "text": "Aku balik ke mejaku. Rahasia aman.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "h_lihat",
+   "who": "narator",
+   "text": "Tapi, kok semua orang ngeliatin aku?",
+   "jeda": 0.3
+  },
+  {
+   "shot": "h_grup",
+   "who": "narator",
+   "text": "Terus, ada pesan masuk. Di grup kantor.",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_calon",
+   "who": "narator",
+   "text": "Isinya foto tadi. Calon istri, dan calon keponakan.",
+   "jeda": 0.1
+  },
+  {
+   "shot": "h_hening",
+   "who": null,
+   "text": "",
+   "dur": 1.4,
+   "jeda": 0
+  },
+  {
+   "shot": "h_salah",
+   "who": "narator",
+   "text": "Pak Surya, salah kirim.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "h_hapus",
+   "who": "bayu",
+   "text": "Hapus, Pak! Hapus!",
+   "jeda": 0.16
+  },
+  {
+   "shot": "h_saya",
+   "who": "supir",
+   "text": "Udah. Saya pencet, hapus untuk saya.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "h_rini",
+   "who": "rini",
+   "text": "Bayu. Jadi, kamu keponakannya bos?!",
+   "jeda": 0.6
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}

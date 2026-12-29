@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'),fs=require('fs'),http=require('http');
 const gambarCover=e=>{
  c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;
- const [w1,w2,j1,j2]={1:['#ffd97a','#ffcb52','DIKIRA','BOS BARU?!'],2:['#ef7a5b','#e5654a','JASNYA','KETAHUAN!'],3:['#8fd0ee','#78c0e4','SATU KANTOR','BOLOS!'],4:['#c3a5e6','#b08fdb','DIREKTUR ASLI','ITU SIAPA?!'],5:['#8fd0ee','#78c0e4','BOS BARU,','KELAS 3 SD?!'],6:['#ef7a9a','#e5688a','BOSNYA BOS','ITU SIAPA?!'],7:['#9ad9c8','#7cc9b6','SALAH KIRIM','KE KELUARGA!']}[e];
+ const [w1,w2,j1,j2]={1:['#ffd97a','#ffcb52','DIKIRA','BOS BARU?!'],2:['#ef7a5b','#e5654a','JASNYA','KETAHUAN!'],3:['#8fd0ee','#78c0e4','SATU KANTOR','BOLOS!'],4:['#c3a5e6','#b08fdb','DIREKTUR ASLI','ITU SIAPA?!'],5:['#8fd0ee','#78c0e4','BOS BARU,','KELAS 3 SD?!'],6:['#ef7a9a','#e5688a','BOSNYA BOS','ITU SIAPA?!'],7:['#9ad9c8','#7cc9b6','SALAH KIRIM','KE KELUARGA!'],8:['#ef5b4c','#d94a3e','KETAHUAN','PAK BOS!']}[e];
  sinar(.3,w1,w2);
  ({1(){at(540,1290,1.32,()=>tokoh('bayu',{t:1,mood:'panik',look:[.2,0],kiri:[-205,190],kanan:[205,190]}));balon(920,900,'WC?',1,100)},
  2(){at(280,1300,1.05,()=>tokoh('bayu',{t:1,mood:'panik',look:[1,-.1],kiri:[-190,250],kanan:[80,280]}));at(775,1290,1.2,()=>tokoh('dir',{t:1,mood:'marah',look:[-1,.1],kiri:[-245,20],kanan:[190,280]}));},
@@ -13,7 +13,8 @@ const gambarCover=e=>{
   T('?',190,860,190,'#fff6e4',34);T('?',890,860,190,'#fff6e4',34)},
  5(){at(540,1290,1.02,()=>kursiBos(0));dod(540,1370,1.12,{t:1,mood:'senang',look:[.3,0],kiri:[-215,120],kanan:[150,-10]});at(790,1090,.62,eskrim,.12);lenganKursi(1330)},
  6(){at(540,1230,1.02,()=>kursiBos(0));P('M270 1650Q270 1330 540 1320Q810 1330 810 1650Z','#2a1730',12);E(540,1090,205,225,'#2a1730',12);T('?',540,1100,330,'#ffd34d',0);lenganKursi(1300);dod(170,1430,.6,{t:1,mood:'kaget',look:[1,-.5]});at(920,1390,.66,()=>tokoh('bayu',{t:1,mood:'panik',look:[-1,-.3]}))},
- 7(){at(540,1270,1.25,()=>tokoh('bayu',{t:1,mood:'panik',look:[0,.9],kiri:[-110,160],kanan:[110,160]}));at(540,1420,1.25,()=>hp());[['ibu',130,900],['pakde',950,880],['bude',130,1230],['om',950,1210]].forEach(([n,x,y])=>foto(n,x,y,112));for(const[x,y]of[[250,800],[1010,790]])at(x,y,1,()=>{E(0,0,50,50,'#ef5b4c',9);T('!',0,4,76,'#fff')})}})[e]();
+ 7(){at(540,1270,1.25,()=>tokoh('bayu',{t:1,mood:'panik',look:[0,.9],kiri:[-110,160],kanan:[110,160]}));at(540,1420,1.25,()=>hp());[['ibu',130,900],['pakde',950,880],['bude',130,1230],['om',950,1210]].forEach(([n,x,y])=>foto(n,x,y,112));for(const[x,y]of[[250,800],[1010,790]])at(x,y,1,()=>{E(0,0,50,50,'#ef5b4c',9);T('!',0,4,76,'#fff')})},
+ 8(){surya(760,1130,1.05,{t:1,mood:'marah',look:[-.8,.3],kiri:[-190,240],kanan:[190,250]});at(290,1230,1.05,()=>tokoh('bayu',{t:1,mood:'panik',look:[1,-.2],kiri:[-190,250],kanan:[190,250]}));at(610,1390,1,()=>{R(-250,-150,500,300,'#8c2f45',18,13);R(-215,-120,430,240,'#fffdf4',8,8);T('CURHAT',0,-45,84,'#ef5b4c');T('BAYU',0,50,84,OUT)},-.05)}})[e]();
  at(540,300,1,()=>{R(-190,-66,380,132,'#1f8f8a',66,12);T('PART '+(e>6?e-6:e>4?e-4:e),0,6,96,'#fff')});
  logo(40,232,250);
  label(j1,540,455,j1.length>11?122:138,'#fff6e4',OUT,-.035);label(j2,540,625,j2.length>10?150:166,'#ef5b4c','#fff',.02);
@@ -21,4 +22,4 @@ const gambarCover=e=>{
  return K.toDataURL('image/jpeg',.94).slice(23)};
 (async()=>{const sv=http.createServer((q,r)=>{const f=q.url.slice(1);if(!['gambar.html','gambar.js','part3.js','part124.js','musim2.js','grup.js','Baloo2.ttf','logo.png'].includes(f)){r.statusCode=404;return r.end()}r.setHeader('content-type',f.endsWith('html')?'text/html':f.endsWith('js')?'text/javascript':f.endsWith('png')?'image/png':'font/ttf');r.end(fs.readFileSync(f))}).listen(0);
 const b=await chromium.launch(),p=await b.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.goto(`http://localhost:${sv.address().port}/gambar.html`);await p.evaluate(()=>mulai({}));
-for(const e of[1,2,3,4,5,6,7])fs.writeFileSync(e>6?`Cover-Grup-Part${e-6}.jpg`:e>4?`Cover-S2-Part${e-4}.jpg`:`Cover-Part${e}.jpg`,Buffer.from(await p.evaluate(gambarCover,e),'base64'));await b.close();sv.close()})();
+for(const e of[1,2,3,4,5,6,7,8])fs.writeFileSync(e>6?`Cover-Grup-Part${e-6}.jpg`:e>4?`Cover-S2-Part${e-4}.jpg`:`Cover-Part${e}.jpg`,Buffer.from(await p.evaluate(gambarCover,e),'base64'));await b.close();sv.close()})();

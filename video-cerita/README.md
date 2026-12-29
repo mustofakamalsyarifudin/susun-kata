@@ -15,4 +15,4 @@ Font Baloo 2 berlisensi OFL (`OFL-Baloo2.txt`).
 
 Season 2: `naskah5.json` (Part 1) dan `naskah6.json` (Part 2), gambarnya di `musim2.js`. Jalankan `suara.py 5` lalu `render.js 5`, begitu juga dengan 6.
 
-Seri Grup Keluarga: `naskah7.json` (Part 1), gambarnya di `grup.js`. Suaranya memakai Supertonic 3 (model OpenRAIL-M, https://huggingface.co/Supertone/supertonic-3) yang berjalan di komputer sendiri: `pip install supertonic`. Lisensinya melarang menyembunyikan bahwa suaranya buatan mesin, jadi cantumkan di caption. Suara dengan kunci `voice` masih memakai edge-tts.
+Seri Grup Keluarga: `naskah7.json` (Part 1), `naskah8.json` (Part 2), gambarnya di `grup.js`. Suaranya memakai Supertonic 3 (model OpenRAIL-M, https://huggingface.co/Supertone/supertonic-3) yang berjalan di komputer sendiri: `pip install supertonic`. Lisensinya melarang menyembunyikan bahwa suaranya buatan mesin, jadi cantumkan di caption. Suara dengan kunci `voice` masih memakai edge-tts.
