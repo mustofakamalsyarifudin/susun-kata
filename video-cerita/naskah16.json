@@ -1,0 +1,229 @@
+{
+ "judul": [
+  "MEREK",
+  "BERNAMA KOPI"
+ ],
+ "seri": "Kampung Copas",
+ "part": "EP 2",
+ "lanjut": "ke Episode 3",
+ "jeda_dalam": 0.25,
+ "suara": {
+  "narator": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "rara": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "ojat": {
+   "st": "M4",
+   "speed": 1.1,
+   "nada": 1.04
+  },
+  "nini": {
+   "st": "F5",
+   "speed": 1.0,
+   "nada": 0.92
+  },
+  "dimas": {
+   "st": "F2",
+   "speed": 0.92,
+   "nada": 1.15
+  },
+  "pasal": {
+   "st": "M5",
+   "speed": 1.1,
+   "nada": 0.84
+  },
+  "kadus": {
+   "st": "M3",
+   "speed": 0.98,
+   "nada": 0.94
+  }
+ },
+ "musik": [
+  [
+   "c2_isyarat",
+   "c2_melek",
+   "odong"
+  ],
+  [
+   "c2_sepi",
+   "c2_kadus",
+   "stop"
+  ],
+  [
+   "c2_kadus",
+   "c2_lima",
+   "tegang"
+  ],
+  [
+   "c2_surat",
+   "c2_ditolak",
+   "sedih"
+  ],
+  [
+   "c2_ditolak",
+   "c2_nini",
+   "stop"
+  ],
+  [
+   "c2_kata",
+   "c2_tagih",
+   "tegang"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "c2_hook",
+   "who": "narator",
+   "text": "Di kampungku, bilang kopi harus bayar.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c2_umum",
+   "who": "narator",
+   "text": "Gara-garanya, Pak Kadus mau daftarin kata KOPI jadi merek.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c2_punya",
+   "who": "kadus",
+   "text": "Mulai hari ini, kata kopi itu punya saya!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c2_ngopi",
+   "who": "rara",
+   "text": "Pak, saya cuma mau ngopi.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "c2_duaribu",
+   "who": "kadus",
+   "text": "Nah, itu dua ribu.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c2_isyarat",
+   "who": "narator",
+   "text": "Akhirnya, orang pesan pakai bahasa isyarat.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c2_melek",
+   "who": "ojat",
+   "text": "Neng, air hitam yang bikin melek, satu!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c2_ide",
+   "who": "narator",
+   "text": "Terus, Mang Ojat terinspirasi.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c2_nasi",
+   "who": "ojat",
+   "text": "Kalau gitu, kata NASI punya aku!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c2_teh",
+   "who": "dimas",
+   "text": "Kata TEH punya aku!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c2_habis",
+   "who": "narator",
+   "text": "Sorenya, semua kata habis didaftarin.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c2_sepi",
+   "who": "narator",
+   "text": "Kampungku jadi sepi. Ngomong sedikit, bangkrut.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "c2_kadus",
+   "who": "dimas",
+   "text": "Pak, aku juga daftarin kata KADUS.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c2_lho",
+   "who": "kadus",
+   "text": "Lho! Saya ini kan Pak... Pak...",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c2_lima",
+   "who": "dimas",
+   "text": "Lima ribu, Pak.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c2_surat",
+   "who": "narator",
+   "text": "Berbulan-bulan kemudian, suratnya datang.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c2_ditolak",
+   "who": "rara",
+   "text": "KOPI, ditolak. NASI, ditolak. TEH, ditolak.",
+   "jeda": 0.55
+  },
+  {
+   "shot": "c2_semua",
+   "who": "kadus",
+   "text": "Semuanya?! Terus, yang dipegang Nini itu apa?",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c2_nini",
+   "who": "nini",
+   "text": "Merek Nini, terdaftar. Kopi Kambing Begadang.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c2_kok",
+   "who": "rara",
+   "text": "Kok punya Nini bisa?",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c2_milik",
+   "who": "nini",
+   "text": "Kata kopi milik semua orang. Kambing Begadang, cuma punya Nini.",
+   "jeda": 0.8
+  },
+  {
+   "shot": "c2_kata",
+   "who": "pasal",
+   "text": "Merek tidak bisa didaftar kalau hanya menyebut barangnya, tidak punya daya pembeda, atau nama umum.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c2_kata2",
+   "who": "pasal",
+   "text": "Jualan kopi, jangan cuma dinamai kopi. Cari nama yang beda.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c2_tagih",
+   "who": "kadus",
+   "text": "Itu tadi bilang kopi dua kali. Empat ribu!",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c2_sepatu",
+   "who": "narator",
+   "text": "Besoknya, Mang Ojat jualan sepatu. Mereknya, Seblak Galau.",
+   "jeda": 2.3
+  }
+ ]
+}
