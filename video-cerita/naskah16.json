@@ -1,0 +1,322 @@
+{
+ "judul": [
+  "SATPAMNYA",
+  "AYAM?!"
+ ],
+ "seri": "Bank Mak Ijah",
+ "part": "PART 1",
+ "lanjut": "ke Part 2",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  }
+ },
+ "musik": [
+  [
+   "b1_malam",
+   "b1_tagih",
+   "tegang"
+  ],
+  [
+   "b1_kalah",
+   "b1_semua",
+   "stop"
+  ],
+  [
+   "b1_lihat",
+   "b1_panci",
+   "stop"
+  ],
+  [
+   "b1_curiga",
+   "b1_koper",
+   "tegang"
+  ],
+  [
+   "b1_ikut",
+   "b1_jatuh",
+   "tegang"
+  ],
+  [
+   "b1_cabai",
+   "b1_tengah",
+   "stop"
+  ],
+  [
+   "b1_tengah",
+   "b1_petok",
+   "tegang"
+  ],
+  [
+   "b1_petok",
+   "b1_ketuk",
+   "stop"
+  ],
+  [
+   "b1_darman",
+   "b1_mata",
+   "odong"
+  ],
+  [
+   "akhir",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "b1_hook",
+   "who": "narator",
+   "text": "Mak Ijah buka bank. Di dapur kos.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b1_brankas",
+   "who": "narator",
+   "text": "Brankasnya, panci sambal.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b1_satpam",
+   "who": "narator",
+   "text": "Satpamnya, ayam.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b1_galak",
+   "who": "narator",
+   "text": "Pak Hendra aja, nggak dikasih masuk.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b1_atm",
+   "who": "narator",
+   "text": "Terus, mesin ATM-nya. Dodi, di dalam kardus.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b1_kartu",
+   "who": "dodi",
+   "text": "Selamat datang. Masukkan kartu Anda.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b1_ambil",
+   "who": "bayu",
+   "text": "Dod, aku mau ambil lima puluh ribu.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b1_saldo",
+   "who": "dodi",
+   "text": "Maaf. Kakak kebanyakan jajan.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b1_struk",
+   "who": "narator",
+   "text": "Struknya keluar. Isinya, nasihat.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b1_malam",
+   "who": "narator",
+   "text": "Tiap malam, Mak Ijah keliling kamar.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b1_tagih",
+   "who": "mak",
+   "text": "Sepuluh ribu. Buat ditabung.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b1_sisa",
+   "who": "bayu",
+   "text": "Nanti ya, Mak. Kalau ada sisa.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b1_awal",
+   "who": "mak",
+   "text": "Nabung itu di awal! Kalau nunggu sisa, nggak bakal ada!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b1_kalah",
+   "who": "narator",
+   "text": "Aku kalah debat.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b1_semua",
+   "who": "narator",
+   "text": "Semua penghuni, ikut setor.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b1_receh",
+   "who": "narator",
+   "text": "Pak Hendra bayar, pakai recehan.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b1_catat",
+   "who": "narator",
+   "text": "Tiap uang masuk, Mak Ijah nyatet. Di buku merah.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b1_lihat",
+   "who": "bayu",
+   "text": "Boleh lihat bukunya, Mak?",
+   "jeda": 0.1
+  },
+  {
+   "shot": "b1_jangan",
+   "who": "mak",
+   "text": "Jangan!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b1_panci",
+   "who": "narator",
+   "text": "Bukunya, langsung dimasukin panci.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b1_curiga",
+   "who": "dir",
+   "text": "Bayu. Jangan-jangan, uang kita mau dibawa kabur.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b1_koper",
+   "who": "narator",
+   "text": "Besoknya, Mak Ijah keluar bawa koper.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b1_ikut",
+   "who": "narator",
+   "text": "Aku ikutin, diam-diam.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b1_jatuh",
+   "who": "narator",
+   "text": "Tiba-tiba, kopernya jatuh. Kebuka.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b1_cabai",
+   "who": "narator",
+   "text": "Isinya, cabai semua.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b1_tengah",
+   "who": "narator",
+   "text": "Tengah malam, aku nyelinap ke dapur.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b1_tidur",
+   "who": "narator",
+   "text": "Satpamnya tidur. Aman.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b1_buka",
+   "who": "narator",
+   "text": "Pelan-pelan, kubuka pancinya. Bukunya ada.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b1_nama",
+   "who": "narator",
+   "text": "Halaman pertama, ada namaku.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b1_tulis",
+   "who": "narator",
+   "text": "Bayu. Jangan sampai dia tahu!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "b1_petok",
+   "who": null,
+   "text": "",
+   "dur": 1.5,
+   "jeda": 0
+  },
+  {
+   "shot": "b1_ketahuan",
+   "who": "mak",
+   "text": "Cari apa, Nak?",
+   "jeda": 0.6
+  },
+  {
+   "shot": "b1_ketuk",
+   "who": "narator",
+   "text": "Untung, ada yang ngetuk pintu.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b1_darman",
+   "who": "darman",
+   "text": "Titip seratus ribu! Besok, jadi dua ratus ribu!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b1_mata",
+   "who": "narator",
+   "text": "Satu kos, langsung bangun.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}

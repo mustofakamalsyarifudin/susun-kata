@@ -1,0 +1,344 @@
+{
+ "judul": [
+  "UANGNYA",
+  "JADI DOBEL?!"
+ ],
+ "seri": "Bank Mak Ijah",
+ "part": "PART 2",
+ "lanjut": "ke Part 3",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  },
+  "rini": {
+   "st": "F2",
+   "speed": 1.1
+  }
+ },
+ "musik": [
+  [
+   "b2_jago",
+   "b2_coba",
+   "stop"
+  ],
+  [
+   "b2_gila",
+   "b2_kipas",
+   "odong"
+  ],
+  [
+   "b2_pamit",
+   "b2_joko",
+   "sedih"
+  ],
+  [
+   "b2_bohong",
+   "b2_ambil",
+   "stop"
+  ],
+  [
+   "b2_struk",
+   "b2_koper",
+   "stop"
+  ],
+  [
+   "b2_mimpi",
+   "b2_pagi",
+   "odong"
+  ],
+  [
+   "b2_pagi",
+   "b2_nangis",
+   "tegang"
+  ],
+  [
+   "b2_nangis",
+   "b2_datang",
+   "sedih"
+  ],
+  [
+   "b2_alamat",
+   "b2_ceo",
+   "tegang"
+  ],
+  [
+   "b2_ceo",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "b2_hook",
+   "who": "narator",
+   "text": "Titip seratus ribu. Besok, jadi dua ratus ribu.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b2_antre",
+   "who": "narator",
+   "text": "Satu kos, langsung antre.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b2_rini",
+   "who": "rini",
+   "text": "Saya titip gaji saya!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b2_tanya",
+   "who": "bayu",
+   "text": "Om, kok bisa dobel?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "b2_rahasia",
+   "who": "darman",
+   "text": "Rahasia! Pokoknya, pasti untung!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b2_jago",
+   "who": "narator",
+   "text": "Cuma Jago, yang curiga.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "b2_petok",
+   "who": null,
+   "text": "",
+   "dur": 1.4,
+   "jeda": 0
+  },
+  {
+   "shot": "b2_coba",
+   "who": "narator",
+   "text": "Aku coba dulu. Seratus ribu aja.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b2_besok",
+   "who": "narator",
+   "text": "Besoknya, uangku beneran jadi dobel.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b2_dobel",
+   "who": "bayu",
+   "text": "Dua ratus ribu!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b2_gila",
+   "who": "narator",
+   "text": "Satu kos, langsung heboh.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b2_kipas",
+   "who": "narator",
+   "text": "Pak Hendra, jual kipas kesayangannya.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b2_pamit",
+   "who": "dir",
+   "text": "Maafkan saya, Kipas.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b2_joko",
+   "who": "narator",
+   "text": "Pak Joko, jual seragamnya.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b2_jual",
+   "who": "narator",
+   "text": "Dodi, malah mau jual Jago.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "b2_mak",
+   "who": "mak",
+   "text": "Nak. Untungnya itu, dari mana?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b2_pokok",
+   "who": "bayu",
+   "text": "Pokoknya pasti untung, Mak!",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b2_bohong",
+   "who": "mak",
+   "text": "Yang janji pasti untung, itu pasti bohong!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b2_iri",
+   "who": "bayu",
+   "text": "Mak iri, ya?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b2_ketipu",
+   "who": "mak",
+   "text": "Mak bukan iri. Mak pernah ketipu.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "b2_dengar",
+   "who": "narator",
+   "text": "Nggak ada yang dengerin.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b2_ambil",
+   "who": "narator",
+   "text": "Aku ambil semua tabunganku. Satu juta.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b2_yakin",
+   "who": "dodi",
+   "text": "Kakak yakin? Coba pikir dulu.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b2_yakin2",
+   "who": "bayu",
+   "text": "Yakin!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b2_struk",
+   "who": "narator",
+   "text": "Struknya keluar. Tulisannya, nanti nyesel.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b2_koper",
+   "who": "narator",
+   "text": "Uang satu kos, masuk koper Om Darman.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b2_janji",
+   "who": "darman",
+   "text": "Besok pagi, dobel semua!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b2_mimpi",
+   "who": "narator",
+   "text": "Malamnya, aku mimpi jadi sultan.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "b2_pagi",
+   "who": "narator",
+   "text": "Paginya, rumah Om Darman sepi.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b2_buka",
+   "who": "narator",
+   "text": "Pintunya nggak dikunci. Isinya, kosong.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b2_ikat",
+   "who": "narator",
+   "text": "Tinggal ikat kepalanya.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b2_nangis",
+   "who": "dir",
+   "text": "Kipas saya!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b2_uang",
+   "who": "bayu",
+   "text": "Terus, uang dobel yang kemarin?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b2_teman",
+   "who": "mak",
+   "text": "Itu uang temanmu sendiri, Nak.",
+   "jeda": 0.55
+  },
+  {
+   "shot": "b2_putar",
+   "who": "mak",
+   "text": "Uang yang baru masuk, dipakai bayar yang lama.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b2_datang",
+   "who": "narator",
+   "text": "Tiba-tiba, Jago datang. Bawa sobekan kertas.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b2_alamat",
+   "who": "bayu",
+   "text": "Ini alamat bosnya Om Darman!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b2_ceo",
+   "who": "narator",
+   "text": "Kantor CEO. Kelas empat SD.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}
