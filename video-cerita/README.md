@@ -21,4 +21,4 @@ Seri Kos Mak Ijah: `naskah11.json` (Part 1), `naskah12.json` (Part 2), `naskah13
 
 Seri Kampung Copas: `naskah15.json` (Episode 1), gambar dan tokoh barunya di `copas.js`.
 
-Seri Bank Mak Ijah: `naskah16.json` (Part 1), gambarnya di `bank.js`. Kunci `nada` pada suara mengubah tinggi-rendah suara tokoh.
+Seri Bank Mak Ijah: `naskah16.json` (Part 1), `naskah17.json` (Part 2), gambarnya di `bank.js`. Kunci `nada` pada suara mengubah tinggi-rendah suara tokoh.
