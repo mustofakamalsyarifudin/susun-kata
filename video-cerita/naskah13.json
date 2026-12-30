@@ -1,0 +1,326 @@
+{
+ "judul": [
+  "BUDE LAWAN",
+  "MAK IJAH!"
+ ],
+ "seri": "Kos Mak Ijah",
+ "part": "PART 3",
+ "lanjut": "ke Part 4",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  }
+ },
+ "musik": [
+  [
+   "x_gedor",
+   "x_tangkap",
+   "kejar"
+  ],
+  [
+   "x_tunjuk",
+   "x_tantang",
+   "stop"
+  ],
+  [
+   "x_takut",
+   "x_juri",
+   "stop"
+  ],
+  [
+   "x_aku",
+   "x_malam",
+   "stop"
+  ],
+  [
+   "x_malam",
+   "x_selamat",
+   "tegang"
+  ],
+  [
+   "x_selamat",
+   "x_hari",
+   "stop"
+  ],
+  [
+   "x_hari",
+   "x_sepuluh",
+   "odong"
+  ],
+  [
+   "x_leleh",
+   "x_merah",
+   "stop"
+  ],
+  [
+   "x_manis",
+   "x_gula",
+   "stop"
+  ],
+  [
+   "x_pilih",
+   "x_drum",
+   "tegang"
+  ],
+  [
+   "x_drum",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "x_hook",
+   "who": "narator",
+   "text": "Bude nemuin suaminya, di kosku.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "x_gedor",
+   "who": "bude",
+   "text": "Mas Surya! Keluar!",
+   "jeda": 0.2
+  },
+  {
+   "shot": "x_lewat",
+   "who": "narator",
+   "text": "Pak Surya keluar. Lewat jendela.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "x_tangkap",
+   "who": "narator",
+   "text": "Tapi, Bude udah nunggu di bawah.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "x_jelasin",
+   "who": "supir",
+   "text": "Sayang! Saya bisa jelasin.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "x_tanya",
+   "who": "bude",
+   "text": "Warung mana, yang lebih enak dari masakanku?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "x_tunjuk",
+   "who": "narator",
+   "text": "Pak Surya nunjuk, pelan-pelan.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "x_langganan",
+   "who": "mak",
+   "text": "Oh, iya. Dia langganan saya.",
+   "jeda": 0.1
+  },
+  {
+   "shot": "x_tatap",
+   "who": null,
+   "text": "",
+   "dur": 1.4,
+   "jeda": 0
+  },
+  {
+   "shot": "x_tantang",
+   "who": "bude",
+   "text": "Oke! Kita ketemu di lomba sambal!",
+   "jeda": 0.15
+  },
+  {
+   "shot": "x_takut",
+   "who": "mak",
+   "text": "Siapa takut!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "x_juri",
+   "who": "narator",
+   "text": "Masalahnya, lombanya butuh juri.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "x_lihat",
+   "who": "narator",
+   "text": "Terus, semua orang ngeliatin aku.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "x_aku",
+   "who": "bayu",
+   "text": "Kok saya?!",
+   "jeda": 0.15
+  },
+  {
+   "shot": "x_lidah",
+   "who": "dodi",
+   "text": "Lidah Kak Bayu kan, udah mati rasa.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "x_nolak",
+   "who": "narator",
+   "text": "Aku mau nolak. Tapi, nggak ada yang dengar.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "x_malam",
+   "who": "narator",
+   "text": "Malamnya, ada yang ketuk pintu.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "x_dua",
+   "who": "mak",
+   "text": "Pilih Mak, ya. Kalau nggak, kosnya naik dua juta.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "x_lagi",
+   "who": "narator",
+   "text": "Lima menit kemudian, ada ketukan lagi.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "x_coret",
+   "who": "bude",
+   "text": "Pilih Bude, ya. Kalau nggak, kamu Bude coret dari keluarga.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "x_tiga",
+   "who": "narator",
+   "text": "Terus, ada ketukan ketiga.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "x_selamat",
+   "who": "supir",
+   "text": "Bayu. Pilih yang bikin saya selamat.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "x_tidur",
+   "who": "narator",
+   "text": "Malam itu, aku nggak bisa tidur.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "x_hari",
+   "who": "narator",
+   "text": "Hari lomba. Satu kota datang.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "x_sepuluh",
+   "who": "narator",
+   "text": "Sambal Mak Ijah. Level sepuluh.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "x_leleh",
+   "who": "narator",
+   "text": "Sendoknya, sampai meleleh.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "x_sendok",
+   "who": "mak",
+   "text": "Itu sendok ketiga, hari ini.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "x_merah",
+   "who": "narator",
+   "text": "Terus, sambal Bude. Warnanya cantik.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "x_manis",
+   "who": "bayu",
+   "text": "Lho. Kok manis?",
+   "jeda": 0.3
+  },
+  {
+   "shot": "x_gula",
+   "who": "narator",
+   "text": "Ternyata, Bude salah masukin. Itu gula, bukan garam.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "x_bangga",
+   "who": "bude",
+   "text": "Enak, kan? Itu resep rahasia.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "x_pilih",
+   "who": "narator",
+   "text": "Pilih Mak Ijah, hilang keluarga. Pilih Bude, hilang kos.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "x_menang",
+   "who": "bayu",
+   "text": "Pemenangnya, adalah.",
+   "jeda": 0.1
+  },
+  {
+   "shot": "x_drum",
+   "who": null,
+   "text": "",
+   "dur": 1.4,
+   "jeda": 0
+  },
+  {
+   "shot": "x_tunggu",
+   "who": "ibu",
+   "text": "Tunggu! Masih ada satu peserta lagi!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "x_ibu",
+   "who": "narator",
+   "text": "Itu, ibuku sendiri!",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}
