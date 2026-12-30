@@ -1,0 +1,228 @@
+{
+ "judul": [
+  "SEBLAK GALAU",
+  "PUNYA SIAPA?"
+ ],
+ "seri": "Kampung Copas",
+ "part": "EP 1",
+ "lanjut": "ke Episode 2",
+ "jeda_dalam": 0.25,
+ "suara": {
+  "narator": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "rara": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "ojat": {
+   "st": "M4",
+   "speed": 1.1,
+   "nada": 1.04
+  },
+  "nini": {
+   "st": "F5",
+   "speed": 1.0,
+   "nada": 0.92
+  },
+  "dimas": {
+   "st": "F2",
+   "speed": 0.92,
+   "nada": 1.15
+  },
+  "pasal": {
+   "st": "M5",
+   "speed": 1.1,
+   "nada": 0.84
+  }
+ },
+ "musik": [
+  [
+   "c1_intip",
+   "c1_asli",
+   "tegang"
+  ],
+  [
+   "c1_genteng",
+   "c1_turun",
+   "odong"
+  ],
+  [
+   "c1_terbang",
+   "c1_pulang",
+   "stop"
+  ],
+  [
+   "c1_pulang",
+   "c1_pasal",
+   "sedih"
+  ],
+  [
+   "c1_lomba",
+   "c1_map",
+   "stop"
+  ],
+  [
+   "c1_map",
+   "c1_mohon",
+   "tegang"
+  ],
+  [
+   "c1_kata",
+   "c1_ngomong",
+   "tegang"
+  ],
+  [
+   "c1_ngomong",
+   "c1_kadus",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "c1_hook",
+   "who": "narator",
+   "text": "Hari ketiga jualan, seblakku viral.",
+   "jeda": 0.47
+  },
+  {
+   "shot": "c1_intip",
+   "who": "narator",
+   "text": "Hari keempat, ada yang ngaku itu punya dia.",
+   "jeda": 0.47
+  },
+  {
+   "shot": "c1_asli",
+   "who": "ojat",
+   "text": "Seblak Galau! Yang asli, cuma di sini!",
+   "jeda": 0.42
+  },
+  {
+   "shot": "c1_mang",
+   "who": "rara",
+   "text": "Mang! Itu nama warungku!",
+   "jeda": 0.37
+  },
+  {
+   "shot": "c1_inspirasi",
+   "who": "ojat",
+   "text": "Cuma terinspirasi, Neng.",
+   "jeda": 0.57
+  },
+  {
+   "shot": "c1_depan",
+   "who": "narator",
+   "text": "Besoknya, dia pindah ke depan warungku.",
+   "jeda": 0.47
+  },
+  {
+   "shot": "c1_genteng",
+   "who": "narator",
+   "text": "Lusanya, dia jualan di atas gentengku.",
+   "jeda": 0.72
+  },
+  {
+   "shot": "c1_turun",
+   "who": "rara",
+   "text": "Mang, turun! Itu rumahku!",
+   "jeda": 0.37
+  },
+  {
+   "shot": "c1_daftar",
+   "who": "ojat",
+   "text": "Siapa cepat dia dapat. Aku udah daftar!",
+   "jeda": 0.42
+  },
+  {
+   "shot": "c1_duluan",
+   "who": "rara",
+   "text": "Tapi aku yang duluan jualan!",
+   "jeda": 0.37
+  },
+  {
+   "shot": "c1_terbang",
+   "who": "ojat",
+   "text": "Jualan duluan nggak dihitung. Yang dihitung daftar duluan!",
+   "jeda": 0.52
+  },
+  {
+   "shot": "c1_pulang",
+   "who": "narator",
+   "text": "Aku pulang. Nangis di samping kambing Nini.",
+   "jeda": 0.52
+  },
+  {
+   "shot": "c1_pasal",
+   "who": "narator",
+   "text": "Kambingnya namanya Pasal. Dia nggak peduli, dia lagi makan kertas.",
+   "jeda": 0.72
+  },
+  {
+   "shot": "c1_tarik",
+   "who": "dimas",
+   "text": "Kak, ini kertas Mang Ojat yang jatuh dari genteng.",
+   "jeda": 0.47
+  },
+  {
+   "shot": "c1_baca",
+   "who": "dimas",
+   "text": "Tulisannya, formulir pendaftaran lomba makan seblak.",
+   "jeda": 0.62
+  },
+  {
+   "shot": "c1_lomba",
+   "who": "rara",
+   "text": "Jadi dia daftar lomba, bukan daftar merek?!",
+   "jeda": 0.62
+  },
+  {
+   "shot": "c1_map",
+   "who": "narator",
+   "text": "Terus Nini keluar dari kamar, bawa map.",
+   "jeda": 0.52
+  },
+  {
+   "shot": "c1_mohon",
+   "who": "nini",
+   "text": "Nini udah ajukan permohonan mereknya bulan lalu. Atas nama kamu.",
+   "jeda": 0.62
+  },
+  {
+   "shot": "c1_tahu",
+   "who": "rara",
+   "text": "Nini kok tahu bakal viral?",
+   "jeda": 0.47
+  },
+  {
+   "shot": "c1_tetangga",
+   "who": "nini",
+   "text": "Nggak tahu. Nini cuma tahu tetangga kita Ojat.",
+   "jeda": 0.82
+  },
+  {
+   "shot": "c1_kata",
+   "who": "pasal",
+   "text": "Hak atas merek diperoleh setelah merek terdaftar.",
+   "jeda": 0.62
+  },
+  {
+   "shot": "c1_kata2",
+   "who": "pasal",
+   "text": "Yang dihitung siapa duluan mendaftar, bukan siapa duluan jualan. Daftarkan sebelum viral.",
+   "jeda": 0.72
+  },
+  {
+   "shot": "c1_ngomong",
+   "who": "rara",
+   "text": "Kambingnya... ngomong?",
+   "jeda": 0.82
+  },
+  {
+   "shot": "c1_kadus",
+   "who": "narator",
+   "text": "Besoknya, Pak Kadus mau daftarin kata KOPI.",
+   "jeda": 2.32
+  }
+ ]
+}
