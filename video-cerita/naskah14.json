@@ -1,0 +1,324 @@
+{
+ "judul": [
+  "JURI PALING",
+  "SIAL!"
+ ],
+ "seri": "Kos Mak Ijah",
+ "part": "PART 4",
+ "lanjut": "Makasih, ya!",
+ "akhir": "TAMAT",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  }
+ },
+ "musik": [
+  [
+   "y_arisan",
+   "y_cicip",
+   "stop"
+  ],
+  [
+   "y_mata",
+   "y_rasa",
+   "sedih"
+  ],
+  [
+   "y_tatap",
+   "y_enak",
+   "tegang"
+  ],
+  [
+   "y_enak",
+   "y_rebut",
+   "stop"
+  ],
+  [
+   "y_tiga",
+   "y_lari",
+   "stop"
+  ],
+  [
+   "y_lari",
+   "y_esteh",
+   "kejar"
+  ],
+  [
+   "y_menang",
+   "y_akur",
+   "odong"
+  ],
+  [
+   "y_malam",
+   "y_ketuk",
+   "tegang"
+  ],
+  [
+   "y_ketuk",
+   "y_kunci",
+   "stop"
+  ],
+  [
+   "y_tidur",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "y_hook",
+   "who": "narator",
+   "text": "Ibuku ikut lomba sambal. Dan aku, jurinya.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "y_arisan",
+   "who": "ibu",
+   "text": "Lho, ini lomba? Ibu kira arisan!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "y_cicip",
+   "who": "narator",
+   "text": "Aku cicipin sambal Ibu.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "y_asin",
+   "who": "bayu",
+   "text": "Asin banget, Bu!",
+   "jeda": 0.15
+  },
+  {
+   "shot": "y_mata",
+   "who": "ibu",
+   "text": "Itu air mata Ibu. Kamu jarang telepon!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "y_maaf",
+   "who": "bayu",
+   "text": "Maaf, Bu. Nanti malam aku telepon.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "y_rasa",
+   "who": "narator",
+   "text": "Jadi, satu pedas. Satu manis. Satu asin.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "y_tatap",
+   "who": "narator",
+   "text": "Tiga-tiganya, nungguin jawabanku.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "y_kabur",
+   "who": "dodi",
+   "text": "Kak, mending kabur aja.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "y_campur",
+   "who": "narator",
+   "text": "Aku panik. Semuanya, kucampur.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "y_enak",
+   "who": "bayu",
+   "text": "Lho. Kok jadi enak?!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "y_rebut",
+   "who": "narator",
+   "text": "Penonton langsung rebutan nyobain.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "y_tiga",
+   "who": "narator",
+   "text": "Tiga detik kemudian.",
+   "jeda": 0.1
+  },
+  {
+   "shot": "y_api",
+   "who": null,
+   "text": "",
+   "dur": 1.4,
+   "jeda": 0
+  },
+  {
+   "shot": "y_lari",
+   "who": "narator",
+   "text": "Satu kota kepedasan. Semua lari, ke satu gerobak.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "y_esteh",
+   "who": "darman",
+   "text": "Es teh! Dua puluh ribu, segelas!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "y_mahal",
+   "who": "narator",
+   "text": "Padahal tadi pagi, harganya cuma tiga ribu.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "y_laku",
+   "who": "narator",
+   "text": "Om Darman nggak ikut lomba. Tapi, paling laku.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "y_menang",
+   "who": "bayu",
+   "text": "Pemenangnya, Om Darman!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "y_numpang",
+   "who": "darman",
+   "text": "Lho! Saya cuma numpang jualan!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "y_piala",
+   "who": "narator",
+   "text": "Pialanya, langsung diisi es teh.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "y_akur",
+   "who": "narator",
+   "text": "Bude, Ibu, sama Mak Ijah, malah jadi akur.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "y_jualan",
+   "who": "mak",
+   "text": "Kita jualan bareng aja, yuk!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "y_merek",
+   "who": "narator",
+   "text": "Namanya, Sambal Tiga Rasa. Laku keras.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "y_pulang",
+   "who": "narator",
+   "text": "Pak Surya, akhirnya boleh pulang.",
+   "jeda": 0.15
+  },
+  {
+   "shot": "y_piring",
+   "who": "bude",
+   "text": "Tapi, cuci piring, setahun!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "y_siap",
+   "who": "supir",
+   "text": "Siap! Masakan kamu, paling enak sedunia!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "y_kos",
+   "who": "narator",
+   "text": "Dan kosku, tetap seratus ribu.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "y_baru",
+   "who": "narator",
+   "text": "Terus, ada penghuni baru. Pak Hendra, atasanku.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "y_pesan",
+   "who": "bayu",
+   "text": "Kalau diketuk, jawab sudah kenyang, ya Pak.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "y_malam",
+   "who": "narator",
+   "text": "Malamnya, jam sembilan.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "y_ketuk",
+   "who": null,
+   "text": "",
+   "dur": 1.7,
+   "jeda": 0
+  },
+  {
+   "shot": "y_lapar",
+   "who": "dir",
+   "text": "Masuk aja! Saya lapar!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "y_kunci",
+   "who": "narator",
+   "text": "Semua kamar, langsung dikunci.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "y_tidur",
+   "who": "narator",
+   "text": "Dan aku, pura-pura tidur.",
+   "jeda": 0.8
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.8,
+   "jeda": 0
+  }
+ ]
+}
