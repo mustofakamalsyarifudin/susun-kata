@@ -28,3 +28,5 @@ Kampung Copas Episode 2: `naskah102.json`, gambarnya di `copas2.js`. `node cover
 Kampung Copas Episode 3: `naskah103.json`, gambarnya di `copas3.js` (memakai alat bantu dari `copas2.js`).
 
 Kampung Copas Episode 4: `naskah104.json`, gambarnya di `copas4.js`. Mulai Episode 2, nomor Kampung Copas = 100 + episode, supaya tidak bentrok dengan seri lain.
+
+Seri Sekolah Mak Ijah: `naskah20.json` (Part 1), gambarnya di `sekolah.js`.

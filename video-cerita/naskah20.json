@@ -1,0 +1,332 @@
+{
+ "judul": [
+  "GURUNYA",
+  "ANAK SD?!"
+ ],
+ "seri": "Sekolah Mak Ijah",
+ "part": "PART 1",
+ "lanjut": "ke Part 2",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  },
+  "kiki": {
+   "st": "F1",
+   "speed": 1.0,
+   "nada": 1.22
+  }
+ },
+ "musik": [
+  [
+   "s1_ketua",
+   "s1_hoaks",
+   "stop"
+  ],
+  [
+   "s1_pesan",
+   "s1_kubur",
+   "tegang"
+  ],
+  [
+   "s1_kubur",
+   "s1_siapa",
+   "stop"
+  ],
+  [
+   "s1_ciri1",
+   "s1_tiga",
+   "odong"
+  ],
+  [
+   "s1_saring",
+   "s1_telusur",
+   "stop"
+  ],
+  [
+   "s1_telusur",
+   "s1_hendra",
+   "tegang"
+  ],
+  [
+   "s1_hendra",
+   "s1_alasan",
+   "stop"
+  ],
+  [
+   "s1_panik",
+   "s1_gali",
+   "odong"
+  ],
+  [
+   "s1_gali",
+   "s1_papan",
+   "stop"
+  ],
+  [
+   "s1_papan",
+   "s1_ttd",
+   "tegang"
+  ],
+  [
+   "s1_ttd",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "s1_hook",
+   "who": "narator",
+   "text": "Guru kami, anak kelas empat SD.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s1_murid",
+   "who": "narator",
+   "text": "Muridnya, bapak-bapak.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s1_sekolah",
+   "who": "narator",
+   "text": "Mak Ijah, buka sekolah malam. Di dapur kos.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s1_salam",
+   "who": "kiki",
+   "text": "Selamat malam, anak-anak!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s1_malam",
+   "who": "dir",
+   "text": "Malam, Dek. Eh, Pak Guru.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s1_bangku",
+   "who": "narator",
+   "text": "Pak Hendra, duduk di bangku TK. Nggak bisa berdiri lagi.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s1_ketua",
+   "who": "narator",
+   "text": "Ketua kelasnya, Jago.",
+   "jeda": 0.1
+  },
+  {
+   "shot": "s1_petok",
+   "who": null,
+   "text": "",
+   "dur": 1.2,
+   "jeda": 0
+  },
+  {
+   "shot": "s1_hoaks",
+   "who": "kiki",
+   "text": "Pelajaran hari ini. Hoaks!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s1_heboh",
+   "who": "narator",
+   "text": "Soalnya tadi pagi, grup kos heboh.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s1_pesan",
+   "who": "narator",
+   "text": "Awas! Mulai besok, kipas angin kena pajak!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s1_kubur",
+   "who": "narator",
+   "text": "Pak Hendra, langsung ngubur kipasnya.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s1_nisan",
+   "who": "narator",
+   "text": "Dikasih batu nisan. Selamat jalan, Kipas.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s1_siapa",
+   "who": "kiki",
+   "text": "Siapa yang nyebarin?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "s1_darman",
+   "who": "darman",
+   "text": "Saya! Dari grup sebelah.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s1_mana",
+   "who": "kiki",
+   "text": "Grup sebelah, dapat dari mana?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "s1_lagi",
+   "who": "darman",
+   "text": "Dari, grup sebelahnya lagi.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s1_ciri1",
+   "who": "kiki",
+   "text": "Ciri hoaks. Satu. Bikin panik.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s1_ciri2",
+   "who": "kiki",
+   "text": "Dua. Sumbernya, nggak jelas.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s1_ciri3",
+   "who": "kiki",
+   "text": "Tiga. Disuruh, sebarin!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s1_tiga",
+   "who": "narator",
+   "text": "Pesan Om Darman, tiga-tiganya ada.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s1_saring",
+   "who": "mak",
+   "text": "Makanya. Saring dulu, baru sharing!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s1_cek",
+   "who": "kiki",
+   "text": "Kalau ragu, cari di situs cek fakta.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s1_telusur",
+   "who": "narator",
+   "text": "Kami telusuri pesannya, sampai ke pengirim pertama.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s1_nomor",
+   "who": "narator",
+   "text": "Nomornya, kami kenal banget.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s1_hendra",
+   "who": "narator",
+   "text": "Pak Hendra.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "s1_alasan",
+   "who": "dir",
+   "text": "Itu, cuma mimpi saya! Saya ceritain ke satu orang!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s1_muter",
+   "who": "narator",
+   "text": "Mimpinya muter satu kota. Terus balik lagi, ke dia.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s1_panik",
+   "who": "dir",
+   "text": "Pantesan, kok saya percaya!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s1_gali",
+   "who": "narator",
+   "text": "Kipasnya, digali lagi.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s1_maaf",
+   "who": "dir",
+   "text": "Maaf ya, Kipas.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s1_papan",
+   "who": "narator",
+   "text": "Pas mau pulang, papan tulisnya, penuh rumus.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s1_bingung",
+   "who": "kiki",
+   "text": "Ini, bukan tulisanku.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s1_geleng",
+   "who": "narator",
+   "text": "Nggak ada yang ngaku.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s1_ttd",
+   "who": "narator",
+   "text": "Di pojoknya, ada tanda tangan. Profesor.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}
