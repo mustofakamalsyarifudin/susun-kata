@@ -1,0 +1,332 @@
+{
+ "judul": [
+  "JANGAN",
+  "KASIH KODE!"
+ ],
+ "seri": "Sekolah Mak Ijah",
+ "part": "PART 2",
+ "lanjut": "ke Part 3",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  },
+  "kiki": {
+   "st": "F1",
+   "speed": 1.0,
+   "nada": 1.22
+  },
+  "penipu": {
+   "st": "M4",
+   "speed": 1.08
+  }
+ },
+ "musik": [
+  [
+   "s2_minta",
+   "s2_stop",
+   "tegang"
+  ],
+  [
+   "s2_stop",
+   "s2_sita",
+   "stop"
+  ],
+  [
+   "s2_nggak",
+   "s2_nama",
+   "stop"
+  ],
+  [
+   "s2_ide",
+   "s2_catat",
+   "odong"
+  ],
+  [
+   "s2_catat",
+   "s2_gantian",
+   "stop"
+  ],
+  [
+   "s2_ibu",
+   "s2_tobat",
+   "stop"
+  ],
+  [
+   "s2_tobat",
+   "s2_ingat",
+   "stop"
+  ],
+  [
+   "s2_bawa",
+   "s2_papan",
+   "odong"
+  ],
+  [
+   "s2_papan",
+   "s2_nengok",
+   "tegang"
+  ],
+  [
+   "s2_nengok",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "s2_hook",
+   "who": "narator",
+   "text": "Enam angka ini, hampir bikin Om Darman bangkrut.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s2_bunyi",
+   "who": "narator",
+   "text": "Lagi belajar, HP Om Darman bunyi.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s2_halo",
+   "who": "penipu",
+   "text": "Selamat malam. Saya, dari bank.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s2_hadiah",
+   "who": "penipu",
+   "text": "Selamat! Bapak menang, kulkas dua pintu!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s2_senang",
+   "who": "darman",
+   "text": "Kulkas! Buat es batu saya!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s2_minta",
+   "who": "penipu",
+   "text": "Sebutkan saja, kode enam angka di SMS.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "s2_satu",
+   "who": "darman",
+   "text": "Gampang! Satu,",
+   "jeda": 0.05
+  },
+  {
+   "shot": "s2_stop",
+   "who": "kiki",
+   "text": "Stop!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s2_sita",
+   "who": "narator",
+   "text": "Kiki langsung nyita HP-nya. Kayak guru beneran.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s2_otp",
+   "who": "kiki",
+   "text": "Itu kode rahasia. Kunci, ke uang kita!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s2_bank",
+   "who": "kiki",
+   "text": "Petugas bank, nggak pernah minta kode.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s2_jadi",
+   "who": "darman",
+   "text": "Jadi, kulkasnya?",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s2_nggak",
+   "who": "kiki",
+   "text": "Itu bohong, Om!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s2_nama",
+   "who": "narator",
+   "text": "Om Darman nangis. Kulkasnya, sudah dikasih nama.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s2_ide",
+   "who": "narator",
+   "text": "Tapi, Mak Ijah punya ide. HP-nya, dikasih ke Jago.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s2_berapa",
+   "who": "penipu",
+   "text": "Halo? Kodenya berapa, Pak?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "s2_petok",
+   "who": null,
+   "text": "",
+   "dur": 1.1,
+   "jeda": 0
+  },
+  {
+   "shot": "s2_angka",
+   "who": "penipu",
+   "text": "Petok itu, angka berapa ya?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "s2_petok2",
+   "who": null,
+   "text": "",
+   "dur": 1.1,
+   "jeda": 0
+  },
+  {
+   "shot": "s2_catat",
+   "who": "narator",
+   "text": "Penipunya, nyatat.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s2_gantian",
+   "who": "mak",
+   "text": "Sini. Gantian, Mak.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s2_dua",
+   "who": "narator",
+   "text": "Mak Ijah ceramah. Dua jam.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s2_ibu",
+   "who": "mak",
+   "text": "Ibumu tahu, kerjaanmu begini?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s2_pulsa",
+   "who": "penipu",
+   "text": "Nggak, Mak. Ibu tahunya, saya jual pulsa.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s2_tobat",
+   "who": "penipu",
+   "text": "Saya tobat, Mak. Boleh ikut sekolah?",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s2_ingat",
+   "who": "kiki",
+   "text": "Ingat ya! Jangan kasih kode. Tutup teleponnya!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s2_lapor",
+   "who": "narator",
+   "text": "Terus, hubungi bank. Nomornya, ada di balik kartu ATM.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s2_baru",
+   "who": "narator",
+   "text": "Besoknya, datang murid baru.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s2_bawa",
+   "who": "penipu",
+   "text": "Ini kulkasnya, Om. Beneran.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s2_siti",
+   "who": "darman",
+   "text": "Siti!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s2_papan",
+   "who": "narator",
+   "text": "Terus, di papan tulis, ada tulisan lagi.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s2_tulis",
+   "who": "narator",
+   "text": "Kerja bagus. Tertanda, Profesor.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s2_sambal",
+   "who": "kiki",
+   "text": "Kapurnya, bau sambal.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s2_nengok",
+   "who": "narator",
+   "text": "Semua, nengok ke Mak Ijah.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s2_apa",
+   "who": "mak",
+   "text": "Apa?",
+   "jeda": 0.8
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}
