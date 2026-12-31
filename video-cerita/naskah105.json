@@ -1,0 +1,233 @@
+{
+ "judul": [
+  "LAGU",
+  "POS RONDA"
+ ],
+ "seri": "Kampung Copas",
+ "part": "EP 5",
+ "lanjut": "ke Episode 6",
+ "jeda_dalam": 0.25,
+ "suara": {
+  "narator": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "rara": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "ojat": {
+   "st": "M4",
+   "speed": 1.1,
+   "nada": 1.04
+  },
+  "nini": {
+   "st": "F5",
+   "speed": 1.0,
+   "nada": 0.92
+  },
+  "dimas": {
+   "st": "F2",
+   "speed": 0.92,
+   "nada": 1.15
+  },
+  "pasal": {
+   "st": "M5",
+   "speed": 1.1,
+   "nada": 0.84
+  },
+  "kadus": {
+   "st": "M3",
+   "speed": 0.98,
+   "nada": 0.94
+  },
+  "muda": {
+   "st": "F5",
+   "speed": 1.12,
+   "nada": 1.12
+  }
+ },
+ "musik": [
+  [
+   "c5_hook",
+   "c5_nini",
+   "ronda"
+  ],
+  [
+   "c5_mana",
+   "c5_masuk",
+   "tegang"
+  ],
+  [
+   "c5_masuk",
+   "c5_rekam",
+   "stop"
+  ],
+  [
+   "c5_rekam",
+   "c5_suara",
+   "kaset"
+  ],
+  [
+   "c5_suara",
+   "c5_umur",
+   "stop"
+  ],
+  [
+   "c5_ronda",
+   "c5_kata",
+   "ronda"
+  ],
+  [
+   "c5_kata",
+   "c5_foto",
+   "tegang"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "c5_hook",
+   "who": "narator",
+   "text": "Satu kampung nggak bisa berhenti joget.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c5_gara",
+   "who": "narator",
+   "text": "Gara-garanya, lagu jualan baru Mang Ojat.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c5_lagu",
+   "who": "ojat",
+   "text": "Tok, tok, tok! Ronda, ronda! Perut lapar, beli seblak!",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c5_kadus",
+   "who": "kadus",
+   "text": "Saya mau rapat, kakinya joget sendiri!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c5_maling",
+   "who": "narator",
+   "text": "Maling lewat, ikut joget. Ketangkap.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c5_nini",
+   "who": "nini",
+   "text": "Lho, itu kan lagu Nini, buat pos ronda.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c5_mang",
+   "who": "rara",
+   "text": "Mang! Itu lagu ciptaan Nini!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c5_mana",
+   "who": "ojat",
+   "text": "Mana sertifikatnya? Nggak ada, kan?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c5_bebas",
+   "who": "ojat",
+   "text": "Berarti, lagunya bebas!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c5_masuk",
+   "who": "narator",
+   "text": "Nini diam. Terus, masuk kamar.",
+   "jeda": 0.8
+  },
+  {
+   "shot": "c5_kaset",
+   "who": "narator",
+   "text": "Keluarnya, bawa kaset tahun tujuh sembilan.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c5_putar",
+   "who": "nini",
+   "text": "Ojat, dengerin.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c5_rekam",
+   "who": "muda",
+   "text": "Tok, tok, tok! Ronda, ronda! Mata ngantuk, jangan tidur!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "c5_latar",
+   "who": "pasal",
+   "text": "Jangan tidur.",
+   "jeda": 0.8
+  },
+  {
+   "shot": "c5_suara",
+   "who": "rara",
+   "text": "Itu, suara Pasal?!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c5_umur",
+   "who": "dimas",
+   "text": "Ni, umur kambing ini berapa, sih?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c5_sst",
+   "who": "nini",
+   "text": "Jangan ditanya. Dia sensitif.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c5_izin",
+   "who": "ojat",
+   "text": "Ya udah, Ni. Aku minta izin.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c5_syarat",
+   "who": "nini",
+   "text": "Boleh. Syaratnya, kamu yang ronda.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c5_ronda",
+   "who": "narator",
+   "text": "Sekarang, Mang Ojat ronda tiap malam.",
+   "jeda": 1.1
+  },
+  {
+   "shot": "c5_kata",
+   "who": "pasal",
+   "text": "Hak cipta timbul otomatis, setelah ciptaan diwujudkan dalam bentuk nyata. Pencatatan bukan syarat.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c5_kata2",
+   "who": "pasal",
+   "text": "Mau pakai lagu orang buat jualan? Minta izin dulu.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c5_vokal",
+   "who": "pasal",
+   "text": "Suara emas. Itu saya.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c5_foto",
+   "who": "narator",
+   "text": "Besoknya, aku nemu foto seblak cantik di internet. Aku pakai, ah.",
+   "jeda": 2.3
+  }
+ ]
+}
