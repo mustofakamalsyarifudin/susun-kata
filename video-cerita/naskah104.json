@@ -1,0 +1,228 @@
+{
+ "judul": [
+  "SEBLAK",
+  "GAL4U"
+ ],
+ "seri": "Kampung Copas",
+ "part": "EP 4",
+ "lanjut": "ke Episode 5",
+ "jeda_dalam": 0.25,
+ "suara": {
+  "narator": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "rara": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "ojat": {
+   "st": "M4",
+   "speed": 1.1,
+   "nada": 1.04
+  },
+  "nini": {
+   "st": "F5",
+   "speed": 1.0,
+   "nada": 0.92
+  },
+  "dimas": {
+   "st": "F2",
+   "speed": 0.92,
+   "nada": 1.15
+  },
+  "pasal": {
+   "st": "M5",
+   "speed": 1.1,
+   "nada": 0.84
+  },
+  "kadus": {
+   "st": "M3",
+   "speed": 0.98,
+   "nada": 0.94
+  },
+  "tua": {
+   "st": "M4",
+   "speed": 0.95,
+   "nada": 0.88
+  }
+ },
+ "musik": [
+  [
+   "c4_ikut",
+   "c4_kadus",
+   "odong"
+  ],
+  [
+   "c4_surat",
+   "c4_tolak",
+   "sedih"
+  ],
+  [
+   "c4_tutup",
+   "c4_aman",
+   "stop"
+  ],
+  [
+   "c4_lama",
+   "c4_tua",
+   "tegang"
+  ],
+  [
+   "c4_panjang",
+   "c4_kata",
+   "stop"
+  ],
+  [
+   "c4_kata",
+   "c4_lagu",
+   "tegang"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "c4_hook",
+   "who": "narator",
+   "text": "Tetanggaku ganti satu huruf, terus ngaku beda.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c4_mang",
+   "who": "rara",
+   "text": "Mang! Itu Seblak Galau lagi!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c4_empat",
+   "who": "ojat",
+   "text": "Bukan, Neng. Ini Seblak Gal Empat U. Lebih modern!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c4_baca",
+   "who": "rara",
+   "text": "Bacanya tetap Galau!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c4_bingung",
+   "who": "kadus",
+   "text": "Saya pesan di Galau, kok bayarnya di Galau?",
+   "jeda": 0.55
+  },
+  {
+   "shot": "c4_ikut",
+   "who": "narator",
+   "text": "Terus, satu kampung ikut-ikutan pakai angka.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c4_kadus",
+   "who": "kadus",
+   "text": "Mulai sekarang, nama saya Pak Ka Empat Dus!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c4_nini",
+   "who": "nini",
+   "text": "De Satu Em Empat Es! Makan!",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c4_surat",
+   "who": "narator",
+   "text": "Berbulan-bulan kemudian, suratnya datang.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c4_tolak",
+   "who": "ojat",
+   "text": "Ditolak?! Kan udah beda satu huruf!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c4_tutup",
+   "who": "dimas",
+   "text": "Tutup mata, Mang. Seblak Galau. Seblak Galau. Beda nggak?",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c4_sama",
+   "who": "ojat",
+   "text": "Sama.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c4_jauh",
+   "who": "dimas",
+   "text": "Sekarang, lihat dari jauh.",
+   "jeda": 1.1
+  },
+  {
+   "shot": "c4_sama2",
+   "who": "ojat",
+   "text": "Sama juga.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c4_aman",
+   "who": "rara",
+   "text": "Berarti merekku aman selamanya!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c4_sepuluh",
+   "who": "nini",
+   "text": "Sepuluh tahun, Ra. Habis itu, diperpanjang.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c4_tunggu",
+   "who": "ojat",
+   "text": "Sepuluh tahun? Aku tunggu!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c4_lama",
+   "who": "narator",
+   "text": "Sepuluh tahun kemudian.",
+   "jeda": 2.6
+  },
+  {
+   "shot": "c4_tua",
+   "who": "tua",
+   "text": "Neng! Sekarang giliranku!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c4_panjang",
+   "who": "rara",
+   "text": "Udah aku perpanjang, Mang.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c4_bangun",
+   "who": "dimas",
+   "text": "Mang, bangun. Baru sepuluh menit.",
+   "jeda": 0.8
+  },
+  {
+   "shot": "c4_kata",
+   "who": "pasal",
+   "text": "Ganti satu huruf jadi angka, tetap bisa ditolak kalau mirip dengan merek orang lain untuk barang sejenis.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c4_kata2",
+   "who": "pasal",
+   "text": "Merek terdaftar dilindungi sepuluh tahun, dan bisa diperpanjang.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c4_lagu",
+   "who": "narator",
+   "text": "Besoknya, warung Mang Ojat punya lagu. Kok, kayak lagu Nini?",
+   "jeda": 2.3
+  }
+ ]
+}

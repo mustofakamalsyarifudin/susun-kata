@@ -22,3 +22,9 @@ Seri Kos Mak Ijah: `naskah11.json` (Part 1), `naskah12.json` (Part 2), `naskah13
 Seri Kampung Copas: `naskah15.json` (Episode 1), gambar dan tokoh barunya di `copas.js`.
 
 Seri Bank Mak Ijah: `naskah16.json` (Part 1), `naskah17.json` (Part 2), `naskah18.json` (Part 3), gambarnya di `bank.js`. Kunci `nada` pada suara mengubah tinggi-rendah suara tokoh.
+
+Kampung Copas Episode 2: `naskah102.json`, gambarnya di `copas2.js`. `node cover.js 102` membuat cover episode itu saja.
+
+Kampung Copas Episode 3: `naskah103.json`, gambarnya di `copas3.js` (memakai alat bantu dari `copas2.js`).
+
+Kampung Copas Episode 4: `naskah104.json`, gambarnya di `copas4.js`. Mulai Episode 2, nomor Kampung Copas = 100 + episode, supaya tidak bentrok dengan seri lain.

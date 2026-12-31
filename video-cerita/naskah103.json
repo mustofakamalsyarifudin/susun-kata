@@ -1,0 +1,239 @@
+{
+ "judul": [
+  "SEBLAK GALAU",
+  "RASA SEPATU"
+ ],
+ "seri": "Kampung Copas",
+ "part": "EP 3",
+ "lanjut": "ke Episode 4",
+ "jeda_dalam": 0.25,
+ "suara": {
+  "narator": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "rara": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "ojat": {
+   "st": "M4",
+   "speed": 1.1,
+   "nada": 1.04
+  },
+  "nini": {
+   "st": "F5",
+   "speed": 1.0,
+   "nada": 0.92
+  },
+  "dimas": {
+   "st": "F2",
+   "speed": 0.92,
+   "nada": 1.15
+  },
+  "pasal": {
+   "st": "M5",
+   "speed": 1.1,
+   "nada": 0.84
+  },
+  "kadus": {
+   "st": "M3",
+   "speed": 0.98,
+   "nada": 0.94
+  }
+ },
+ "musik": [
+  [
+   "c3_antre",
+   "c3_merekku",
+   "odong"
+  ],
+  [
+   "c3_coba",
+   "c3_beda",
+   "tegang"
+  ],
+  [
+   "c3_beda",
+   "c3_surat",
+   "stop"
+  ],
+  [
+   "c3_surat",
+   "c3_jenis",
+   "sedih"
+  ],
+  [
+   "c3_nini",
+   "c3_balas",
+   "stop"
+  ],
+  [
+   "c3_balas",
+   "c3_sandal",
+   "tegang"
+  ],
+  [
+   "c3_niru",
+   "c3_kata",
+   "stop"
+  ],
+  [
+   "c3_kata",
+   "c3_makan",
+   "tegang"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "c3_hook",
+   "who": "narator",
+   "text": "Di kampungku, ada orang makan sepatu.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c3_gara",
+   "who": "narator",
+   "text": "Gara-garanya, Mang Ojat jualan sepatu merek Seblak Galau.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c3_jual",
+   "who": "ojat",
+   "text": "Sepatu Seblak Galau! Pedasnya sampai tumit!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c3_alot",
+   "who": "kadus",
+   "text": "Kok alot, ya? Kuahnya mana?",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c3_kunyah",
+   "who": "ojat",
+   "text": "Itu dipakai, Pak. Bukan dikunyah.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c3_antre",
+   "who": "narator",
+   "text": "Besoknya, semua orang bawa sepatu ke warungku.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c3_level",
+   "who": "dimas",
+   "text": "Kak, ada yang minta sepatunya level lima.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c3_merekku",
+   "who": "rara",
+   "text": "Mang! Seblak Galau itu merekku!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c3_kaki",
+   "who": "ojat",
+   "text": "Merekmu buat makanan, Neng. Ini buat kaki.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c3_sama",
+   "who": "rara",
+   "text": "Sama aja!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "c3_jalan",
+   "who": "ojat",
+   "text": "Coba, seblakmu dipakai jalan.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c3_coba",
+   "who": "narator",
+   "text": "Jadi, aku coba.",
+   "jeda": 1.6
+  },
+  {
+   "shot": "c3_beda",
+   "who": "narator",
+   "text": "Ternyata, beda.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "c3_surat",
+   "who": "narator",
+   "text": "Aku pulang, buka surat merekku.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c3_jenis",
+   "who": "dimas",
+   "text": "Jenis barangnya, seblak. Udah, itu doang.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c3_nini",
+   "who": "rara",
+   "text": "Nini! Kok sepatu nggak sekalian didaftarin?",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c3_nanya",
+   "who": "nini",
+   "text": "Nini udah nanya. Kamu jawab, seblak aja, Ni.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c3_balas",
+   "who": "narator",
+   "text": "Besoknya, aku balas dendam.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c3_sandal",
+   "who": "rara",
+   "text": "Sandal Seblak Galau! Cuma terinspirasi, Mang!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c3_sejenis",
+   "who": "ojat",
+   "text": "Neng! Sandal sama sepatu itu sejenis! Aku udah ajuin duluan!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c3_niru",
+   "who": "rara",
+   "text": "Kok jadi aku yang niru?!",
+   "jeda": 0.75
+  },
+  {
+   "shot": "c3_kata",
+   "who": "pasal",
+   "text": "Merek didaftarkan untuk kelas dan jenis barang tertentu.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c3_kata2",
+   "who": "pasal",
+   "text": "Nama yang mirip bisa ditolak kalau barangnya sejenis. Jadi, pilih kelas sesuai usahamu.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c3_makan",
+   "who": "dimas",
+   "text": "Kak, sandalnya dimakan Pasal.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c3_gal4u",
+   "who": "narator",
+   "text": "Besoknya, Mang Ojat buka warung baru. Namanya, mirip banget.",
+   "jeda": 2.3
+  }
+ ]
+}
