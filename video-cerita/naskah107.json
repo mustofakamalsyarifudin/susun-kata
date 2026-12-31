@@ -1,0 +1,237 @@
+{
+ "judul": [
+  "NAMA",
+  "DIAMBIL ORANG"
+ ],
+ "seri": "Kampung Copas",
+ "part": "EP 7",
+ "lanjut": "ke Episode 8",
+ "jeda_dalam": 0.25,
+ "suara": {
+  "narator": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "rara": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "ojat": {
+   "st": "M4",
+   "speed": 1.1,
+   "nada": 1.04
+  },
+  "nini": {
+   "st": "F5",
+   "speed": 1.0,
+   "nada": 0.92
+  },
+  "dimas": {
+   "st": "F2",
+   "speed": 0.92,
+   "nada": 1.15
+  },
+  "pasal": {
+   "st": "M5",
+   "speed": 1.1,
+   "nada": 0.84
+  },
+  "kadus": {
+   "st": "M3",
+   "speed": 0.98,
+   "nada": 0.94
+  },
+  "jepret": {
+   "st": "M1",
+   "speed": 1.02
+  },
+  "gercep": {
+   "st": "M2",
+   "speed": 1.0,
+   "nada": 0.95
+  }
+ },
+ "musik": [
+  [
+   "c7_kerja",
+   "c7_nangis",
+   "tegang"
+  ],
+  [
+   "c7_nangis",
+   "c7_koran",
+   "sedih"
+  ],
+  [
+   "c7_koran",
+   "c7_umum",
+   "stop"
+  ],
+  [
+   "c7_umum",
+   "c7_lari",
+   "tegang"
+  ],
+  [
+   "c7_lari",
+   "c7_tolak",
+   "kejar"
+  ],
+  [
+   "c7_tolak",
+   "c7_kata",
+   "stop"
+  ],
+  [
+   "c7_kata",
+   "c7_nini",
+   "tegang"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "c7_hook",
+   "who": "gercep",
+   "text": "Kerupuk Ditinggal itu punya saya. Mau pakai? Bayar!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c7_belum",
+   "who": "narator",
+   "text": "Padahal, dia belum pernah goreng kerupuk. Seumur hidup.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c7_punya",
+   "who": "rara",
+   "text": "Aku kan udah punya merek, Seblak Galau!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c7_cuma",
+   "who": "dimas",
+   "text": "Itu buat seblak, Kak. Nama kerupuknya belum.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c7_kerja",
+   "who": "narator",
+   "text": "Namanya Om Gercep. Kerjanya nungguin nama viral, terus didaftarin duluan.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c7_koleksi",
+   "who": "gercep",
+   "text": "Ini koleksi saya. Bakso Kemarin, Es Teh Lusa, Cireng Minggu Depan.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c7_minggu",
+   "who": "dimas",
+   "text": "Minggu depan kan belum kejadian, Om.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c7_siap",
+   "who": "gercep",
+   "text": "Makanya, saya gercep.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c7_nangis",
+   "who": "narator",
+   "text": "Aku pulang. Nangis di samping Pasal, lagi.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c7_koran",
+   "who": "narator",
+   "text": "Dia lagi makan koran.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c7_baca",
+   "who": "pasal",
+   "text": "Ini bukan koran. Ini Berita Resmi Merek. Saya baca dulu, baru saya makan.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c7_tiap",
+   "who": "rara",
+   "text": "Kamu baca ini tiap hari?!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c7_sarapan",
+   "who": "pasal",
+   "text": "Sarapan.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c7_umum",
+   "who": "pasal",
+   "text": "Permohonan dia masih diumumkan. Sisa waktunya, satu hari.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c7_lari",
+   "who": "narator",
+   "text": "Satu hari! Kami langsung kumpulin bukti.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c7_bukti",
+   "who": "dimas",
+   "text": "Foto Kang Jepret! Ada namanya, ada tanggalnya!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c7_kadus",
+   "who": "kadus",
+   "text": "Saya saksinya. Ini bukan nangis, ini pedas.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c7_kirim",
+   "who": "narator",
+   "text": "Surat keberatan terkirim. Kurang satu menit.",
+   "jeda": 0.8
+  },
+  {
+   "shot": "c7_tolak",
+   "who": "gercep",
+   "text": "Ditolak?! Beriktikad tidak baik?!",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c7_kata",
+   "who": "pasal",
+   "text": "Hak atas merek diperoleh setelah terdaftar. Tapi, permohonan dengan iktikad tidak baik, ditolak.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c7_kata2",
+   "who": "pasal",
+   "text": "Namamu diajukan orang lain? Ajukan keberatan selama masa pengumuman, dua bulan.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c7_nini",
+   "who": "nini",
+   "text": "Ra, nama kerupuknya udah kamu ajukan?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c7_udah",
+   "who": "rara",
+   "text": "Udah, Ni. Sebelum viral lagi.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c7_artis",
+   "who": "narator",
+   "text": "Besoknya, Mang Ojat jual keripik. Kok, bungkusnya foto artis?",
+   "jeda": 2.3
+  }
+ ]
+}
