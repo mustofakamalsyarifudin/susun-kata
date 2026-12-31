@@ -1,0 +1,307 @@
+{
+ "judul": [
+  "UTANG 1 JUTA",
+  "JADI 10?!"
+ ],
+ "seri": "Sekolah Mak Ijah",
+ "part": "PART 3",
+ "lanjut": "ke Part 4",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  },
+  "kiki": {
+   "st": "F1",
+   "speed": 1.0,
+   "nada": 1.22
+  },
+  "penipu": {
+   "st": "M4",
+   "speed": 1.08
+  },
+  "satpam": {
+   "st": "M5",
+   "speed": 1.04,
+   "nada": 0.92
+  },
+  "penagih": {
+   "st": "M4",
+   "speed": 1.12,
+   "nada": 0.9
+  }
+ },
+ "musik": [
+  [
+   "s3_masuk",
+   "s3_kurang",
+   "stop"
+  ],
+  [
+   "s3_teror",
+   "s3_satu",
+   "tegang"
+  ],
+  [
+   "s3_satu",
+   "s3_kenal",
+   "stop"
+  ],
+  [
+   "s3_kenal",
+   "s3_malu",
+   "odong"
+  ],
+  [
+   "s3_malu",
+   "s3_lapor",
+   "stop"
+  ],
+  [
+   "s3_lapor",
+   "s3_kamera",
+   "odong"
+  ],
+  [
+   "s3_kamera",
+   "s3_jago",
+   "tegang"
+  ],
+  [
+   "s3_jago",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "s3_hook",
+   "who": "narator",
+   "text": "Pak Joko pinjam satu juta. Ditagih, sepuluh juta!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s3_iklan",
+   "who": "narator",
+   "text": "Awalnya, ada iklan lewat di HP-nya.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "s3_cair",
+   "who": "penagih",
+   "text": "Butuh uang? Cair, lima menit!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s3_buat",
+   "who": "satpam",
+   "text": "Lumayan. Buat beli seragam baru, Jago.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s3_klik",
+   "who": "narator",
+   "text": "Dia klik setuju. Setuju. Setuju.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s3_masuk",
+   "who": "narator",
+   "text": "Yang masuk, cuma enam ratus ribu.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s3_kurang",
+   "who": "satpam",
+   "text": "Lho, sisanya mana?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "s3_admin",
+   "who": "penagih",
+   "text": "Biaya admin.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s3_teror",
+   "who": "narator",
+   "text": "Seminggu kemudian, HP-nya diteror. Siang, malam.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s3_ancam",
+   "who": "penagih",
+   "text": "Bayar! Atau semua kontakmu, saya telepon!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s3_satu",
+   "who": "narator",
+   "text": "Untung kontaknya, cuma satu.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s3_halo",
+   "who": "mak",
+   "text": "Halo?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s3_salah",
+   "who": "penagih",
+   "text": "Eh, Mak Ijah? Maaf, salah sambung!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s3_kenal",
+   "who": "narator",
+   "text": "Mak Ijah, sudah terkenal di kalangan penipu.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s3_kelas",
+   "who": "kiki",
+   "text": "Pelajaran hari ini. Pinjol ilegal!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s3_hafal",
+   "who": "penipu",
+   "text": "Saya hafal triknya. Dulu, kerjaan saya.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s3_ciri1",
+   "who": "kiki",
+   "text": "Satu. Minta izin, buka semua kontak.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s3_ciri2",
+   "who": "kiki",
+   "text": "Dua. Bunganya, nggak jelas.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s3_ciri3",
+   "who": "kiki",
+   "text": "Tiga. Nggak terdaftar, di O J K.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s3_cek",
+   "who": "kiki",
+   "text": "Cek dulu! Telepon, satu lima tujuh.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s3_malu",
+   "who": "satpam",
+   "text": "Saya malu, Mak. Makanya, diam saja.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s3_cerita",
+   "who": "mak",
+   "text": "Kalau susah, cerita. Jangan ditanggung sendiri.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "s3_lapor",
+   "who": "narator",
+   "text": "Besoknya, kami lapor. Bareng-bareng.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s3_sepi",
+   "who": "narator",
+   "text": "Penagihnya, nggak berani nelepon lagi.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s3_jahit",
+   "who": "narator",
+   "text": "Seragam Jago, dijahit Mak Ijah. Dari taplak meja.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "s3_petok",
+   "who": null,
+   "text": "",
+   "dur": 1.2,
+   "jeda": 0
+  },
+  {
+   "shot": "s3_kamera",
+   "who": "narator",
+   "text": "Malamnya, kami pasang kamera. Buat nangkap, si Profesor.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s3_tidur",
+   "who": "narator",
+   "text": "Mak Ijah tidur. Berarti, bukan dia.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s3_putar",
+   "who": "narator",
+   "text": "Paginya, rekamannya kami putar.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s3_kapur",
+   "who": "narator",
+   "text": "Ada yang megang kapur.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "s3_jago",
+   "who": "narator",
+   "text": "Jago.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}
