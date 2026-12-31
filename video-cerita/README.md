@@ -34,3 +34,5 @@ Seri Sekolah Mak Ijah: `naskah20.json` (Part 1), `naskah21.json` (Part 2), `nask
 Kampung Copas Episode 5: `naskah105.json`, gambarnya di `copas5.js`. Lagu pos rondanya asli, ada di `suara.py` (musik `ronda` dan `kaset`).
 
 Kampung Copas Episode 6 dan 7: `naskah106.json` dan `naskah107.json`, gambarnya di `copas6.js` dan `copas7.js`.
+
+Cover utama Kampung Copas: `node cover-utama.js` (tegak 1080x1920 dan lebar 1920x1080).
