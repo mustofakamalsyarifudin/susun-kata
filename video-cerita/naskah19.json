@@ -1,0 +1,340 @@
+{
+ "judul": [
+  "MAK IJAH",
+  "KABUR?!"
+ ],
+ "seri": "Bank Mak Ijah",
+ "part": "PART 4",
+ "lanjut": "Makasih, ya!",
+ "akhir": "TAMAT",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  },
+  "kiki": {
+   "st": "F1",
+   "speed": 1.0,
+   "nada": 1.22
+  }
+ },
+ "musik": [
+  [
+   "b4_jejak",
+   "b4_pasar",
+   "odong"
+  ],
+  [
+   "b4_buku",
+   "b4_angka",
+   "tegang"
+  ],
+  [
+   "b4_angka",
+   "b4_apa",
+   "stop"
+  ],
+  [
+   "b4_kos",
+   "b4_bilang",
+   "sedih"
+  ],
+  [
+   "b4_bener",
+   "b4_dulu",
+   "stop"
+  ],
+  [
+   "b4_dulu",
+   "b4_nangis",
+   "sedih"
+  ],
+  [
+   "b4_peluk",
+   "b4_darman",
+   "stop"
+  ],
+  [
+   "b4_cara",
+   "b4_jago",
+   "odong"
+  ],
+  [
+   "b4_akhirb",
+   "b4_kaya",
+   "tegang"
+  ],
+  [
+   "b4_kaya",
+   "b4_kalah",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "b4_hook",
+   "who": "narator",
+   "text": "Mak Ijah kabur, bawa uang satu kos?!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b4_luar",
+   "who": "dir",
+   "text": "Pasti, ke luar negeri!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b4_jejak",
+   "who": "narator",
+   "text": "Tapi, Jago nemu jejaknya. Cabai.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b4_ikuti",
+   "who": "narator",
+   "text": "Satu kos, ngikutin cabai.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b4_pasar",
+   "who": "narator",
+   "text": "Jejaknya berhenti, di pasar loak.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b4_tawar",
+   "who": "mak",
+   "text": "Kipas begini? Lima ribu!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b4_kenal",
+   "who": "dir",
+   "text": "Itu, kipas saya!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b4_beli",
+   "who": "narator",
+   "text": "Ternyata, Mak Ijah beli balik barang kami semua.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b4_tong",
+   "who": "narator",
+   "text": "Pak Joko, akhirnya bisa lepas tong.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b4_uang",
+   "who": "bayu",
+   "text": "Terus uang kami, Mak?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "b4_utuh",
+   "who": "mak",
+   "text": "Utuh. Nih, sekoper.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b4_buku",
+   "who": "bayu",
+   "text": "Kalau, buku merahnya?",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b4_ya",
+   "who": "mak",
+   "text": "Ya sudah. Buka aja.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b4_nama",
+   "who": "narator",
+   "text": "Di bawah namaku, ada angka.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b4_angka",
+   "who": "narator",
+   "text": "Satu juta, dua ratus ribu.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b4_apa",
+   "who": "bayu",
+   "text": "Ini uang apa, Mak?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b4_kos",
+   "who": "mak",
+   "text": "Itu uang kosmu. Tiap bulan, Mak tabung.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "b4_gratis",
+   "who": "bayu",
+   "text": "Jadi, kos kami gratis?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "b4_sst",
+   "who": "mak",
+   "text": "Ssst! Nanti, semua orang pindah ke sini.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b4_semua",
+   "who": "narator",
+   "text": "Bukan cuma aku. Semua penghuni, ada namanya.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b4_bilang",
+   "who": "bayu",
+   "text": "Kok, nggak pernah bilang?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b4_habis",
+   "who": "mak",
+   "text": "Kalau kamu tahu, habis buat jajan!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b4_bener",
+   "who": "narator",
+   "text": "Ya, bener juga.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b4_dulu",
+   "who": "mak",
+   "text": "Dulu, tabungan Mak habis ketipu.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b4_jangan",
+   "who": "mak",
+   "text": "Mak nggak mau, kalian ngerasain juga.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "b4_nangis",
+   "who": "narator",
+   "text": "Satu kos nangis. Pak Hendra, paling kencang.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b4_peluk",
+   "who": "narator",
+   "text": "Dia langsung meluk. Kipasnya.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b4_darman",
+   "who": "darman",
+   "text": "Nama saya, ada nggak, Mak?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "b4_utang",
+   "who": "mak",
+   "text": "Ada. Di halaman utang.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b4_kiki",
+   "who": "kiki",
+   "text": "Aku mau nabung juga!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b4_cara",
+   "who": "narator",
+   "text": "Sejak itu, tiap gajian, kami nabung dulu. Baru jajan.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b4_resmi",
+   "who": "narator",
+   "text": "Nabungnya, di bank beneran. Yang resmi.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b4_jago",
+   "who": "narator",
+   "text": "Jago, naik pangkat. Jadi direktur bank.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b4_petok",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "b4_akhirb",
+   "who": "narator",
+   "text": "Tapi di halaman terakhir, ada satu nama lagi.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b4_kaya",
+   "who": "narator",
+   "text": "Jago. Tabungannya, paling banyak.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "b4_kalah",
+   "who": "dodi",
+   "text": "Kakak, kalah sama ayam.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.8,
+   "jeda": 0
+  }
+ ]
+}
