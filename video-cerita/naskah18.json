@@ -1,0 +1,339 @@
+{
+ "judul": [
+  "CEO-NYA",
+  "ANAK SD?!"
+ ],
+ "seri": "Bank Mak Ijah",
+ "part": "PART 3",
+ "lanjut": "ke Part 4",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  },
+  "kiki": {
+   "st": "F1",
+   "speed": 1.0,
+   "nada": 1.22
+  }
+ },
+ "musik": [
+  [
+   "b3_ruang",
+   "b3_kursi",
+   "tegang"
+  ],
+  [
+   "b3_susu",
+   "b3_pojok",
+   "stop"
+  ],
+  [
+   "b3_pojok",
+   "b3_korban",
+   "sedih"
+  ],
+  [
+   "b3_krayon",
+   "b3_dobel",
+   "stop"
+  ],
+  [
+   "b3_pr",
+   "b3_main",
+   "stop"
+  ],
+  [
+   "b3_malu",
+   "b3_cek",
+   "stop"
+  ],
+  [
+   "b3_bank",
+   "b3_jago",
+   "stop"
+  ],
+  [
+   "b3_nengok",
+   "b3_lari",
+   "stop"
+  ],
+  [
+   "b3_lari",
+   "b3_buka",
+   "odong"
+  ],
+  [
+   "b3_buka",
+   "b3_tutup",
+   "tegang"
+  ],
+  [
+   "b3_tutup",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "b3_hook",
+   "who": "narator",
+   "text": "Penipu satu kos, ternyata anak SD.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_ruang",
+   "who": "narator",
+   "text": "Kantor CEO-nya, di kelas empat.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_kursi",
+   "who": "narator",
+   "text": "Kursinya muter. Dasinya, kepanjangan.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_janji",
+   "who": "kiki",
+   "text": "Selamat datang. Sudah bikin janji?",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_marah",
+   "who": "dir",
+   "text": "Kembalikan kipas saya!",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b3_susu",
+   "who": "kiki",
+   "text": "Sebentar. Aku lagi istirahat.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b3_nomor",
+   "who": "narator",
+   "text": "Pak Hendra, disuruh ambil nomor antrean.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b3_pojok",
+   "who": "narator",
+   "text": "Di pojok kelas, ada yang nangis. Om Darman.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_ikut",
+   "who": "darman",
+   "text": "Uangku juga ikut, semua!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_korban",
+   "who": "narator",
+   "text": "Ternyata, dia korban juga.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_tanya",
+   "who": "bayu",
+   "text": "Kok Om bisa percaya?",
+   "jeda": 0.15
+  },
+  {
+   "shot": "b3_kartu",
+   "who": "darman",
+   "text": "Kartu namanya, bagus!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_krayon",
+   "who": "narator",
+   "text": "Kartunya, ditulis pakai krayon.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b3_dobel",
+   "who": "bayu",
+   "text": "Dek. Katanya, uang bisa jadi dobel?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b3_kali",
+   "who": "kiki",
+   "text": "Bisa. Seratus kali dua, dua ratus.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_pr",
+   "who": "narator",
+   "text": "Itu, PR matematika.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_rumus",
+   "who": "darman",
+   "text": "Om kira, itu rumus bisnis!",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b3_hening",
+   "who": null,
+   "text": "",
+   "dur": 1.3,
+   "jeda": 0
+  },
+  {
+   "shot": "b3_main",
+   "who": "kiki",
+   "text": "Aku kan, lagi main kantor-kantoran.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b3_malu",
+   "who": "narator",
+   "text": "Satu kos ketipu, sama anak yang lagi main.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b3_cek",
+   "who": "mak",
+   "text": "Makanya, cek dulu!",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b3_cek1",
+   "who": "mak",
+   "text": "Siapa orangnya? Untungnya, dari mana?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b3_cek2",
+   "who": "mak",
+   "text": "Terus, izinnya. Cek di OJK!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b3_mana",
+   "who": "bayu",
+   "text": "Terus, uangnya di mana, Dek?",
+   "jeda": 0.2
+  },
+  {
+   "shot": "b3_titip",
+   "who": "kiki",
+   "text": "Om Darman titip koper. Aku kira, mainan.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_aman",
+   "who": "kiki",
+   "text": "Aman. Udah aku tabung.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "b3_bank",
+   "who": "kiki",
+   "text": "Di bank paling aman. Satpamnya, ayam.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b3_jago",
+   "who": null,
+   "text": "",
+   "dur": 1.5,
+   "jeda": 0
+  },
+  {
+   "shot": "b3_nengok",
+   "who": "narator",
+   "text": "Kami nengok ke Mak Ijah. Orangnya, udah nggak ada.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b3_lari",
+   "who": "narator",
+   "text": "Satu kos, lari ke dapur.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b3_depan",
+   "who": "narator",
+   "text": "Pak Hendra, paling depan. Demi kipas.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_buka",
+   "who": "narator",
+   "text": "Pancinya dibuka. Kosong.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "b3_buku",
+   "who": "narator",
+   "text": "Buku merahnya, juga hilang.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "b3_sedih",
+   "who": "dodi",
+   "text": "Maaf, Kak. Mesin lagi sedih.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "b3_tempel",
+   "who": "narator",
+   "text": "Di pintu, cuma ada tulisan.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "b3_tutup",
+   "who": "narator",
+   "text": "Bank tutup. Jangan dicari!",
+   "jeda": 0.8
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}
