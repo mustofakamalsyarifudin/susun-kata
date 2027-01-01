@@ -1,0 +1,229 @@
+{
+ "judul": [
+  "BUNGKUS",
+  "FOTO ARTIS"
+ ],
+ "seri": "Kampung Copas",
+ "part": "EP 8",
+ "lanjut": "ke Episode 9",
+ "jeda_dalam": 0.25,
+ "suara": {
+  "narator": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "rara": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "ojat": {
+   "st": "M4",
+   "speed": 1.1,
+   "nada": 1.04
+  },
+  "nini": {
+   "st": "F5",
+   "speed": 1.0,
+   "nada": 0.92
+  },
+  "dimas": {
+   "st": "F2",
+   "speed": 0.92,
+   "nada": 1.15
+  },
+  "pasal": {
+   "st": "M5",
+   "speed": 1.1,
+   "nada": 0.84
+  },
+  "kadus": {
+   "st": "M3",
+   "speed": 0.98,
+   "nada": 0.94
+  },
+  "jepret": {
+   "st": "M1",
+   "speed": 1.02
+  },
+  "gercep": {
+   "st": "M2",
+   "speed": 1.0,
+   "nada": 0.95
+  },
+  "ratu": {
+   "st": "F1",
+   "speed": 1.0
+  }
+ },
+ "musik": [
+  [
+   "c8_tv",
+   "c8_tv",
+   "stop"
+  ],
+  [
+   "c8_kadus",
+   "c8_mobil",
+   "ronda"
+  ],
+  [
+   "c8_mobil",
+   "c8_kumis",
+   "tegang"
+  ],
+  [
+   "c8_wig",
+   "c8_palsu",
+   "stop"
+  ],
+  [
+   "c8_copas",
+   "c8_siapa",
+   "stop"
+  ],
+  [
+   "c8_kata",
+   "c8_sendiri",
+   "tegang"
+  ],
+  [
+   "c8_gercep",
+   "c8_gercep",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "c8_hook",
+   "who": "narator",
+   "text": "Keripik Mang Ojat ludes! Soalnya, bungkusnya foto artis.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c8_ratu",
+   "who": "ojat",
+   "text": "Ini Ratu Gemerlap! Teman dekatku!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c8_dekat",
+   "who": "rara",
+   "text": "Sedekat apa, Mang?",
+   "jeda": 0.3
+  },
+  {
+   "shot": "c8_tv",
+   "who": "ojat",
+   "text": "Dua meter. Dari televisi.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c8_kadus",
+   "who": "kadus",
+   "text": "Saya beli dua puluh. Isinya dibuang, bungkusnya dipigura.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c8_mobil",
+   "who": "narator",
+   "text": "Terus, ada mobil pink berhenti. Yang turun, Ratu Gemerlap!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c8_muka",
+   "who": "ratu",
+   "text": "Siapa yang jualan pakai muka saya?!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c8_kumis",
+   "who": "ojat",
+   "text": "Bentar, Mbak. Nah! Udah beda orang.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c8_tetap",
+   "who": "ratu",
+   "text": "Itu muka saya, dikasih kumis!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c8_merek",
+   "who": "dimas",
+   "text": "Kak, namanya malah udah dia ajukan jadi merek. Hasilnya, ditolak.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c8_terkenal",
+   "who": "ojat",
+   "text": "Tapi Mbak kan terkenal. Berarti, milik bersama!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c8_monas",
+   "who": "ratu",
+   "text": "Monas juga terkenal. Coba, Mamang bawa pulang!",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c8_wig",
+   "who": "narator",
+   "text": "Saking emosinya, rambutnya copot.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "c8_palsu",
+   "who": "ratu",
+   "text": "Oke. Saya bukan Ratu Gemerlap. Saya, penirunya.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c8_copas",
+   "who": "dimas",
+   "text": "Di kampung ini, artisnya aja copas?!",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c8_siapa",
+   "who": "rara",
+   "text": "Terus, izinnya ke siapa?",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c8_kata",
+   "who": "pasal",
+   "text": "Fotonya, izin ke orang yang difoto. Namanya, izin ke Ratu Gemerlap yang asli.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c8_kata2",
+   "who": "pasal",
+   "text": "Merek yang memakai nama atau foto orang terkenal, ditolak. Kecuali, ada persetujuan tertulis.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c8_kata3",
+   "who": "pasal",
+   "text": "Tertulis. Bukan, kayaknya boleh.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c8_sendiri",
+   "who": "narator",
+   "text": "Akhirnya, Mang Ojat pakai fotonya sendiri.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c8_laku",
+   "who": "ojat",
+   "text": "Laku keras! Dipasang di sawah, burungnya kabur semua!",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c8_gercep",
+   "who": "gercep",
+   "text": "Kerupuk Ditinggal? Mirip merek saya! Kerupuk Tertinggal. Terdaftar enam tahun lalu!",
+   "jeda": 2.3
+  }
+ ]
+}

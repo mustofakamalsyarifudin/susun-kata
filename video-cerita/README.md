@@ -36,3 +36,5 @@ Kampung Copas Episode 5: `naskah105.json`, gambarnya di `copas5.js`. Lagu pos ro
 Kampung Copas Episode 6 dan 7: `naskah106.json` dan `naskah107.json`, gambarnya di `copas6.js` dan `copas7.js`.
 
 Cover utama Kampung Copas: `node cover-utama.js` (tegak 1080x1920 dan lebar 1920x1080).
+
+Kampung Copas Episode 8: `naskah108.json`, gambarnya di `copas8.js`.
