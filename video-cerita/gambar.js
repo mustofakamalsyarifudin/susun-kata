@@ -75,7 +75,7 @@ const EXTRA={};let BK='dir',SOPIR='supir',odongBalik=0;function tokoh(nm,o){cons
  const q0=(t*.37+(o.ph||0)*.31)%1,bl=q0<.035,ex=nm==='rini'?58:nm==='dir'?62:72,ey=(nm==='darman'?6:-6)+sy;
  for(const q of[-1,1]){const x=q*ex+sx,wd=mood==='kaget'?1.4:mood==='panik'?.62:1,jx=mood==='panik'?Math.sin(t*47+q)*3:0;
   if(nm==='dir')R(x-52-sx*.3,ey-48,104,96,'rgba(255,255,255,.55)',26,10);
-  if(bl||(mood==='senang'&&o.tutup))L(`M${x-32} ${ey+6}Q${x} ${mood==='senang'?ey-34:ey+24} ${x+32} ${ey+6}`,14);
+  if(bl||o.merem||(mood==='senang'&&o.tutup))L(`M${x-32} ${ey+6}Q${x} ${mood==='senang'?ey-34:ey+24} ${x+32} ${ey+6}`,14);
   else{const ox=lk[0]*13+jx,oy=lk[1]*13;E(x+ox,ey+oy,21*wd,31*wd,'#2a1428',0);E(x+ox-7*wd,ey+oy-11*wd,7.5*wd,9*wd,'#fff',0);E(x+ox+7*wd,ey+oy+12*wd,4*wd,4*wd,'#fff',0);if(mood==='marah')P(`M${x-46} ${ey-50}L${x+46} ${ey-50}L${x+46} ${ey-20+q*-10}L${x-46} ${ey-20+q*10}Z`,hot?'#dd6a50':k.skin,0);if(nm==='rini'||EXTRA[nm]?.bulu)L(`M${x+q*17} ${ey+oy-24}l${q*17}-13M${x+q*22} ${ey+oy-8}l${q*17}-6`,8)}
   const by=ey-(mood==='kaget'||mood==='panik'?82:mood==='marah'?48:62),an={biasa:-3,senang:-5,panik:-20,kaget:-8,marah:18,bingung:q<0?14:-14}[mood]||0;
   L(`M${x-q*28} ${by+an}Q${x} ${by-8} ${x+q*28} ${by-an}`,nm==='rini'||EXTRA[nm]?.bulu?12:21,nm==='dir'?'#8b8d98':nm==='supir'?'#e3dfd6':nm==='mak'?'#8f8b98':EXTRA[nm]?.alis||OUT);

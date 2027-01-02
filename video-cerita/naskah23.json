@@ -1,0 +1,346 @@
+{
+ "judul": [
+  "PROFESORNYA",
+  "AYAM?!"
+ ],
+ "seri": "Sekolah Mak Ijah",
+ "part": "PART 4",
+ "lanjut": "Makasih, ya!",
+ "akhir": "TAMAT",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  },
+  "kiki": {
+   "st": "F1",
+   "speed": 1.0,
+   "nada": 1.22
+  },
+  "penipu": {
+   "st": "M4",
+   "speed": 1.08
+  },
+  "satpam": {
+   "st": "M5",
+   "speed": 1.04,
+   "nada": 0.92
+  },
+  "penagih": {
+   "st": "M4",
+   "speed": 1.12,
+   "nada": 0.9
+  }
+ },
+ "musik": [
+  [
+   "s4_sidang",
+   "s4_petok",
+   "tegang"
+  ],
+  [
+   "s4_petok",
+   "s4_sisa",
+   "stop"
+  ],
+  [
+   "s4_sisa",
+   "s4_maktidur",
+   "tegang"
+  ],
+  [
+   "s4_maktidur",
+   "s4_jalan",
+   "stop"
+  ],
+  [
+   "s4_tanya",
+   "s4_kaleng",
+   "stop"
+  ],
+  [
+   "s4_janji",
+   "s4_rajin",
+   "sedih"
+  ],
+  [
+   "s4_dulu",
+   "s4_tua",
+   "sedih"
+  ],
+  [
+   "s4_tua",
+   "s4_paket",
+   "stop"
+  ],
+  [
+   "s4_ajar",
+   "s4_lulus",
+   "odong"
+  ],
+  [
+   "s4_rajin",
+   "s4_malam",
+   "stop"
+  ],
+  [
+   "s4_malam",
+   "s4_ulangan",
+   "tegang"
+  ],
+  [
+   "s4_ulangan",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "s4_hook",
+   "who": "narator",
+   "text": "Profesornya, ayam?!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_sidang",
+   "who": "narator",
+   "text": "Jago, langsung kami sidang.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "s4_petok",
+   "who": null,
+   "text": "",
+   "dur": 1.2,
+   "jeda": 0
+  },
+  {
+   "shot": "s4_sisa",
+   "who": "narator",
+   "text": "Tapi, rekamannya belum habis.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s4_matok",
+   "who": "narator",
+   "text": "Jago, ternyata cuma makan kapurnya.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s4_datang",
+   "who": "narator",
+   "text": "Terus, ada yang masuk. Sambil merem.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s4_maktidur",
+   "who": "narator",
+   "text": "Mak Ijah!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "s4_jalan",
+   "who": "kiki",
+   "text": "Dia, jalan sambil tidur!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s4_rumus",
+   "who": "narator",
+   "text": "Merem. Tapi, rumusnya benar semua.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_sambal",
+   "who": "kiki",
+   "text": "Pantesan, kapurnya bau sambal!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_tanya",
+   "who": "bayu",
+   "text": "Mak, kok bisa nulis begini?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_hah",
+   "who": "mak",
+   "text": "Hah? Itu, tulisan Mak?",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s4_melongo",
+   "who": "narator",
+   "text": "Semua melongo. Termasuk, Jago.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_kaleng",
+   "who": "narator",
+   "text": "Mak Ijah, ngambil kaleng biskuit tua.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s4_isi",
+   "who": "narator",
+   "text": "Anehnya, isinya bukan rengginang.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s4_piala",
+   "who": "narator",
+   "text": "Tapi piala. Juara satu, lomba matematika.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s4_dulu",
+   "who": "mak",
+   "text": "Dulu, Mak dipanggil, Profesor.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s4_henti",
+   "who": "mak",
+   "text": "Tapi kelas tiga SMA, Mak berhenti.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_adik",
+   "who": "mak",
+   "text": "Biar adik-adik Mak, bisa sekolah.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "s4_mimpi",
+   "who": "narator",
+   "text": "Ternyata mimpinya, nggak pernah berhenti.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "s4_tua",
+   "who": "mak",
+   "text": "Ah, sudah tua. Telat.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_telat",
+   "who": "kiki",
+   "text": "Nggak ada kata telat, Mak!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "s4_paket",
+   "who": "kiki",
+   "text": "Ada Paket C. Setara SMA. Tua muda, boleh!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_ajar",
+   "who": "narator",
+   "text": "Satu kos, gantian nemenin Mak belajar.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "s4_gosong",
+   "who": "narator",
+   "text": "Sambalnya, sampai gosong.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s4_lulus",
+   "who": "narator",
+   "text": "Dan akhirnya, Mak Ijah lulus!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "s4_wisuda",
+   "who": "narator",
+   "text": "Wisudanya, di dapur. Toganya, dari taplak meja.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_janji",
+   "who": "mak",
+   "text": "Bapak, Ibu. Ijah lulus.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "s4_kata",
+   "who": "mak",
+   "text": "Belajar itu, nggak ada umurnya.",
+   "jeda": 0.55
+  },
+  {
+   "shot": "s4_rajin",
+   "who": "kiki",
+   "text": "Murid paling rajin! Nggak pernah bolos!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_kipas",
+   "who": "narator",
+   "text": "Kipasnya, Pak Hendra.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_anak",
+   "who": "dir",
+   "text": "Itu, anak saya!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "s4_malam",
+   "who": "narator",
+   "text": "Malamnya, papan tulis bunyi lagi.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "s4_ulangan",
+   "who": "narator",
+   "text": "Besok, ulangan. Tertanda, Profesor.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.8,
+   "jeda": 0
+  }
+ ]
+}
