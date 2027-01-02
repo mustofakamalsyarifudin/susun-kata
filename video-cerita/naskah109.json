@@ -1,0 +1,277 @@
+{
+ "judul": [
+  "MEREK",
+  "TUKANG TIDUR"
+ ],
+ "seri": "Kampung Copas",
+ "part": "EP 9",
+ "lanjut": "ke Episode 10",
+ "jeda_dalam": 0.25,
+ "suara": {
+  "narator": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "rara": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "ojat": {
+   "st": "M4",
+   "speed": 1.1,
+   "nada": 1.04
+  },
+  "nini": {
+   "st": "F5",
+   "speed": 1.0,
+   "nada": 0.92
+  },
+  "dimas": {
+   "st": "F2",
+   "speed": 0.92,
+   "nada": 1.15
+  },
+  "pasal": {
+   "st": "M5",
+   "speed": 1.1,
+   "nada": 0.84
+  },
+  "kadus": {
+   "st": "M3",
+   "speed": 0.98,
+   "nada": 0.94
+  },
+  "jepret": {
+   "st": "M1",
+   "speed": 1.02
+  },
+  "gercep": {
+   "st": "M2",
+   "speed": 1.0,
+   "nada": 0.95
+  },
+  "merek": {
+   "st": "M4",
+   "speed": 0.9,
+   "nada": 1.22
+  },
+  "hakim": {
+   "st": "M3",
+   "speed": 0.9,
+   "nada": 0.86
+  }
+ },
+ "musik": [
+  [
+   "c9_sst",
+   "c9_cari",
+   "stop"
+  ],
+  [
+   "c9_cari",
+   "c9_kadus",
+   "odong"
+  ],
+  [
+   "c9_gudang",
+   "c9_laba",
+   "tegang"
+  ],
+  [
+   "c9_laba",
+   "c9_hangus",
+   "stop"
+  ],
+  [
+   "c9_tidak",
+   "c9_gugat",
+   "stop"
+  ],
+  [
+   "c9_gugat",
+   "c9_foto",
+   "tegang"
+  ],
+  [
+   "c9_jepret",
+   "c9_gugah",
+   "stop"
+  ],
+  [
+   "c9_gugah",
+   "c9_bangun",
+   "kejar"
+  ],
+  [
+   "c9_bangun",
+   "c9_putus",
+   "stop"
+  ],
+  [
+   "c9_putus",
+   "c9_hakim",
+   "sedih"
+  ],
+  [
+   "c9_hakim",
+   "c9_kata",
+   "stop"
+  ],
+  [
+   "c9_kata",
+   "c9_lanjut",
+   "tegang"
+  ],
+  [
+   "c9_kumis",
+   "c9_kumis",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "c9_hook",
+   "who": "narator",
+   "text": "Ada merek yang kerjanya cuma tidur. Enam tahun!",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c9_stop",
+   "who": "gercep",
+   "text": "Itu merek saya! Kerupukmu mirip. Jadi, berhenti jualan!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c9_mana",
+   "who": "rara",
+   "text": "Terus, kerupuknya mana, Om?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c9_sst",
+   "who": "gercep",
+   "text": "Ssst. Lagi tidur.",
+   "jeda": 0.8
+  },
+  {
+   "shot": "c9_cari",
+   "who": "narator",
+   "text": "Kami cari ke semua warung. Nggak ada yang pernah lihat.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c9_kadus",
+   "who": "kadus",
+   "text": "Saya pernah lihat! Di mimpi.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c9_gudang",
+   "who": "dimas",
+   "text": "Kak, gudangnya ketemu! Isinya, laba-laba.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c9_laba",
+   "who": "gercep",
+   "text": "Itu karyawan saya.",
+   "jeda": 0.8
+  },
+  {
+   "shot": "c9_hangus",
+   "who": "rara",
+   "text": "Enam tahun nggak dipakai? Berarti, hangus sendiri!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c9_tidak",
+   "who": "pasal",
+   "text": "Nggak. Nggak bisa hangus sendiri.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c9_gugat",
+   "who": "pasal",
+   "text": "Harus ada yang menggugat, ke Pengadilan Niaga.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c9_foto",
+   "who": "gercep",
+   "text": "Saya punya bukti! Ini foto saya jualan, tahun lalu!",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c9_jepret",
+   "who": "jepret",
+   "text": "Itu foto saya. Kepalanya aja yang diganti.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c9_copas",
+   "who": "dimas",
+   "text": "Yah, buktinya juga copas.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c9_gugah",
+   "who": "gercep",
+   "text": "Kerupuk! Bangun! Kita digugat!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c9_bangun",
+   "who": "merek",
+   "text": "Lima menit lagi.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "c9_putus",
+   "who": "narator",
+   "text": "Berbulan-bulan kemudian, putusannya keluar.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c9_hakim",
+   "who": "hakim",
+   "text": "Merek Kerupuk Tertinggal, dihapus!",
+   "jeda": 0.8
+  },
+  {
+   "shot": "c9_kata",
+   "who": "pasal",
+   "text": "Merek terdaftar yang tidak dipakai lima tahun berturut-turut, bisa dihapus lewat gugatan.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c9_kata2",
+   "who": "pasal",
+   "text": "Jadi, merek itu dipakai. Bukan dikoleksi.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c9_lanjut",
+   "who": "rara",
+   "text": "Permohonan Kerupuk Ditinggal, jalan lagi!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c9_lain",
+   "who": "gercep",
+   "text": "Tenang. Koleksi saya masih banyak.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c9_ranjang",
+   "who": "dimas",
+   "text": "Yang ini juga tidur semua, Om.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c9_kumis",
+   "who": "narator",
+   "text": "Besoknya, ada yang melamar kerja. Kok, kumisnya dua?",
+   "jeda": 2.3
+  }
+ ]
+}
