@@ -1,0 +1,227 @@
+{
+ "judul": [
+  "FOTO",
+  "SEBLAK CANTIK"
+ ],
+ "seri": "Kampung Copas",
+ "part": "EP 6",
+ "lanjut": "ke Episode 7",
+ "jeda_dalam": 0.25,
+ "suara": {
+  "narator": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "rara": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "ojat": {
+   "st": "M4",
+   "speed": 1.1,
+   "nada": 1.04
+  },
+  "nini": {
+   "st": "F5",
+   "speed": 1.0,
+   "nada": 0.92
+  },
+  "dimas": {
+   "st": "F2",
+   "speed": 0.92,
+   "nada": 1.15
+  },
+  "pasal": {
+   "st": "M5",
+   "speed": 1.1,
+   "nada": 0.84
+  },
+  "kadus": {
+   "st": "M3",
+   "speed": 0.98,
+   "nada": 0.94
+  },
+  "jepret": {
+   "st": "M1",
+   "speed": 1.02
+  },
+  "gercep": {
+   "st": "M2",
+   "speed": 1.0,
+   "nada": 0.95
+  }
+ },
+ "musik": [
+  [
+   "c6_bukan",
+   "c6_gratis",
+   "tegang"
+  ],
+  [
+   "c6_spons",
+   "c6_baskom",
+   "stop"
+  ],
+  [
+   "c6_baskom",
+   "c6_kata",
+   "odong"
+  ],
+  [
+   "c6_kata",
+   "c6_maaf",
+   "tegang"
+  ],
+  [
+   "c6_gercep",
+   "c6_gercep",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "c6_hook",
+   "who": "narator",
+   "text": "Antrean warungku nyambung sampai kuburan.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c6_gara",
+   "who": "narator",
+   "text": "Gara-gara foto seblak cantik, yang aku ambil dari internet.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c6_protes",
+   "who": "kadus",
+   "text": "Neng, di foto cantik. Kok aslinya begini?",
+   "jeda": 0.3
+  },
+  {
+   "shot": "c6_efek",
+   "who": "rara",
+   "text": "Itu, efek kamera, Pak.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c6_cilok",
+   "who": "ojat",
+   "text": "Cilok Ojat! Fotonya sama, rasanya beda!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c6_mang",
+   "who": "rara",
+   "text": "Mang! Itu fotoku!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c6_bukan",
+   "who": "jepret",
+   "text": "Bukan. Itu foto saya.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c6_kang",
+   "who": "narator",
+   "text": "Namanya Kang Jepret. Tukang foto kampung sebelah.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c6_gratis",
+   "who": "rara",
+   "text": "Kan ada di internet, Kang. Berarti gratis!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c6_jemur",
+   "who": "jepret",
+   "text": "Jemuran saya juga ada di luar. Boleh diambil?",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c6_sarung",
+   "who": "ojat",
+   "text": "Oh, nggak boleh, ya?",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c6_nama",
+   "who": "jepret",
+   "text": "Terus, nama saya di foto ini, ke mana?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c6_potong",
+   "who": "rara",
+   "text": "Aku potong. Nutupin kerupuk.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c6_spons",
+   "who": "jepret",
+   "text": "Kerupuk apa? Itu spons.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "c6_baskom",
+   "who": "narator",
+   "text": "Ternyata, itu bukan seblak. Itu baskom cucian Nini.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c6_nini",
+   "who": "nini",
+   "text": "Pantesan, spons Nini hilang.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c6_dimas",
+   "who": "dimas",
+   "text": "Jadi, sekampung antre gara-gara cucian piring?",
+   "jeda": 0.8
+  },
+  {
+   "shot": "c6_kata",
+   "who": "pasal",
+   "text": "Foto itu ciptaan yang dilindungi. Ada di internet, bukan berarti bebas dipakai.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c6_kata2",
+   "who": "pasal",
+   "text": "Mau dipakai jualan? Minta izin. Nama pembuatnya, jangan dihapus.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c6_maaf",
+   "who": "rara",
+   "text": "Maaf, Kang. Fotoin seblakku yang asli, boleh?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c6_bayar",
+   "who": "jepret",
+   "text": "Boleh. Bayarnya, seblak level lima.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c6_asli",
+   "who": "narator",
+   "text": "Kali ini fotonya asli. Nama Kang Jepret, aku pasang.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c6_viral",
+   "who": "narator",
+   "text": "Tiga bulan kemudian, malah kerupuknya yang terkenal. Namanya, Kerupuk Ditinggal.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c6_gercep",
+   "who": "gercep",
+   "text": "Kerupuk Ditinggal? Itu merek saya. Sudah saya daftarkan.",
+   "jeda": 2.3
+  }
+ ]
+}
