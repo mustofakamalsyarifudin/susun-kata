@@ -29,6 +29,8 @@ Kampung Copas Episode 3: `naskah103.json`, gambarnya di `copas3.js` (memakai ala
 
 Kampung Copas Episode 4: `naskah104.json`, gambarnya di `copas4.js`. Mulai Episode 2, nomor Kampung Copas = 100 + episode, supaya tidak bentrok dengan seri lain.
 
+Seri Warung Mak Ijah: `naskah24.json` (Part 1), gambarnya di `warung.js`.
+
 Seri Sekolah Mak Ijah: `naskah20.json` (Part 1), `naskah21.json` (Part 2), `naskah22.json` (Part 3), `naskah23.json` (Part 4, tamat), gambarnya di `sekolah.js`.
 
 Kampung Copas Episode 5: `naskah105.json`, gambarnya di `copas5.js`. Lagu pos rondanya asli, ada di `suara.py` (musik `ronda` dan `kaset`).

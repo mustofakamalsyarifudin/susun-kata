@@ -1,0 +1,338 @@
+{
+ "judul": [
+  "RAMAI TAPI",
+  "BANGKRUT?!"
+ ],
+ "seri": "Warung Mak Ijah",
+ "part": "PART 1",
+ "lanjut": "ke Part 2",
+ "jeda_dalam": 0.2,
+ "suara": {
+  "narator": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "bayu": {
+   "st": "M1",
+   "speed": 1.07
+  },
+  "mak": {
+   "st": "F5",
+   "speed": 1.08,
+   "nada": 0.9
+  },
+  "dodi": {
+   "st": "F2",
+   "speed": 0.95,
+   "nada": 1.2
+  },
+  "supir": {
+   "st": "M5",
+   "speed": 1.05
+  },
+  "bude": {
+   "st": "F5",
+   "speed": 1.06
+  },
+  "ibu": {
+   "st": "F3",
+   "speed": 1.08
+  },
+  "darman": {
+   "st": "M3",
+   "speed": 1.04
+  },
+  "dir": {
+   "st": "M2",
+   "speed": 1.08
+  },
+  "kiki": {
+   "st": "F1",
+   "speed": 1.0,
+   "nada": 1.22
+  },
+  "penipu": {
+   "st": "M4",
+   "speed": 1.08
+  },
+  "satpam": {
+   "st": "M5",
+   "speed": 1.04,
+   "nada": 0.92
+  },
+  "penagih": {
+   "st": "M4",
+   "speed": 1.12,
+   "nada": 0.9
+  }
+ },
+ "musik": [
+  [
+   "w1_laci",
+   "w1_bangkrut",
+   "stop"
+  ],
+  [
+   "w1_baca",
+   "w1_nunggu",
+   "stop"
+  ],
+  [
+   "w1_nagih",
+   "w1_lunas",
+   "kejar"
+  ],
+  [
+   "w1_kurang",
+   "w1_makijah",
+   "tegang"
+  ],
+  [
+   "w1_makijah",
+   "w1_kerupuk",
+   "stop"
+  ],
+  [
+   "w1_bayar",
+   "w1_seberang",
+   "odong"
+  ],
+  [
+   "w1_seberang",
+   "w1_jago",
+   "tegang"
+  ],
+  [
+   "w1_jago",
+   "akhir",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "w1_hook",
+   "who": "narator",
+   "text": "Warung paling ramai. Untungnya, lima ratus perak!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "w1_buka",
+   "who": "narator",
+   "text": "Mak Ijah buka warung. Di depan kos.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "w1_kasir",
+   "who": "narator",
+   "text": "Kasirnya, Jago.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "w1_petok",
+   "who": null,
+   "text": "",
+   "dur": 1.1,
+   "jeda": 0
+  },
+  {
+   "shot": "w1_kopi",
+   "who": "darman",
+   "text": "Kopi satu, Mak. Bayarnya, besok.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "w1_mi",
+   "who": "satpam",
+   "text": "Mi dua. Catat ya, Mak.",
+   "jeda": 0.25
+  },
+  {
+   "shot": "w1_telur",
+   "who": "dir",
+   "text": "Telur satu. Catat, atas nama kipas.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "w1_ngutang",
+   "who": "narator",
+   "text": "Semuanya, ngutang.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "w1_jilid",
+   "who": "narator",
+   "text": "Buku utangnya, sampai tiga jilid.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "w1_laci",
+   "who": "narator",
+   "text": "Pas dihitung, lacinya kosong. Tinggal, lima ratus.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "w1_enak",
+   "who": "mak",
+   "text": "Mak nggak enak, nagihnya.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "w1_bangkrut",
+   "who": "kiki",
+   "text": "Kalau nggak ditagih, bisa bangkrut!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "w1_pasang",
+   "who": "narator",
+   "text": "Jadi, Mak Ijah pasang tulisan.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "w1_tulisan",
+   "who": "narator",
+   "text": "Hari ini bayar. Besok, boleh ngutang.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "w1_besok",
+   "who": "narator",
+   "text": "Besoknya, semua datang lagi.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "w1_kan",
+   "who": "dir",
+   "text": "Mak, sekarang kan sudah besok!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "w1_baca",
+   "who": "mak",
+   "text": "Baca lagi.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "w1_nunggu",
+   "who": "narator",
+   "text": "Pak Hendra, nungguin besok. Tiga hari.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "w1_nagih",
+   "who": "narator",
+   "text": "Akhirnya, Jago yang nagih.",
+   "jeda": 0.2
+  },
+  {
+   "shot": "w1_kejar",
+   "who": null,
+   "text": "",
+   "dur": 1.5,
+   "jeda": 0
+  },
+  {
+   "shot": "w1_lunas",
+   "who": "narator",
+   "text": "Satu jam. Semua, lunas.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "w1_kurang",
+   "who": "narator",
+   "text": "Tapi, uangnya masih kurang.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "w1_nama",
+   "who": "kiki",
+   "text": "Ada satu nama. Utangnya, paling banyak!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "w1_curiga",
+   "who": "narator",
+   "text": "Semua, saling curiga.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "w1_halaman",
+   "who": "narator",
+   "text": "Kiki buka, halaman terakhir.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "w1_makijah",
+   "who": "narator",
+   "text": "Mak Ijah.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "w1_kerupuk",
+   "who": "narator",
+   "text": "Tiap malam, dia makan kerupuk. Dari warung sendiri.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "w1_punya",
+   "who": "mak",
+   "text": "Lho, itu kan warung Mak!",
+   "jeda": 0.3
+  },
+  {
+   "shot": "w1_pisah",
+   "who": "kiki",
+   "text": "Uang warung, dan uang pribadi, harus dipisah!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "w1_catat",
+   "who": "kiki",
+   "text": "Ambil barang sendiri, tetap dicatat. Tetap dibayar.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "w1_bayar",
+   "who": "narator",
+   "text": "Mak Ijah bayar. Ke dirinya sendiri.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "w1_untung",
+   "who": "narator",
+   "text": "Sejak itu, warungnya mulai untung.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "w1_seberang",
+   "who": "narator",
+   "text": "Tapi di seberang, ada warung baru.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "w1_murah",
+   "who": "narator",
+   "text": "Semua harganya, separuh.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "w1_kasirnya",
+   "who": "narator",
+   "text": "Dan kasirnya.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "w1_jago",
+   "who": "narator",
+   "text": "Jago.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "akhir",
+   "who": null,
+   "text": "",
+   "dur": 2.6,
+   "jeda": 0
+  }
+ ]
+}
