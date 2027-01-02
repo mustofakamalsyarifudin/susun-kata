@@ -40,3 +40,5 @@ Cover utama Kampung Copas: `node cover-utama.js` (tegak 1080x1920 dan lebar 1920
 Kampung Copas Episode 8: `naskah108.json`, gambarnya di `copas8.js`.
 
 Kampung Copas Episode 9: `naskah109.json`, gambarnya di `copas9.js`.
+
+Kampung Copas Episode 10: `naskah110.json`, gambarnya di `copas10.js`.

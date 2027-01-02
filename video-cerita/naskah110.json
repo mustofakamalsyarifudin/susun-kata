@@ -1,0 +1,246 @@
+{
+ "judul": [
+  "BUMBU",
+  "RAHASIA NINI"
+ ],
+ "seri": "Kampung Copas",
+ "part": "EP 10",
+ "lanjut": "ke Episode 11",
+ "jeda_dalam": 0.25,
+ "suara": {
+  "narator": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "rara": {
+   "st": "F4",
+   "speed": 0.93
+  },
+  "ojat": {
+   "st": "M4",
+   "speed": 1.1,
+   "nada": 1.04
+  },
+  "nini": {
+   "st": "F5",
+   "speed": 1.0,
+   "nada": 0.92
+  },
+  "dimas": {
+   "st": "F2",
+   "speed": 0.92,
+   "nada": 1.15
+  },
+  "pasal": {
+   "st": "M5",
+   "speed": 1.1,
+   "nada": 0.84
+  },
+  "kadus": {
+   "st": "M3",
+   "speed": 0.98,
+   "nada": 0.94
+  },
+  "jepret": {
+   "st": "M1",
+   "speed": 1.02
+  },
+  "gercep": {
+   "st": "M2",
+   "speed": 1.0,
+   "nada": 0.95
+  },
+  "merek": {
+   "st": "M4",
+   "speed": 0.9,
+   "nada": 1.22
+  },
+  "hakim": {
+   "st": "M3",
+   "speed": 0.9,
+   "nada": 0.86
+  }
+ },
+ "musik": [
+  [
+   "c10_hari",
+   "c10_panci",
+   "odong"
+  ],
+  [
+   "c10_panci",
+   "c10_kumis",
+   "tegang"
+  ],
+  [
+   "c10_kaget",
+   "c10_sore",
+   "stop"
+  ],
+  [
+   "c10_sore",
+   "c10_jadwal",
+   "ronda"
+  ],
+  [
+   "c10_jadwal",
+   "c10_asli",
+   "stop"
+  ],
+  [
+   "c10_satu",
+   "c10_kata",
+   "stop"
+  ],
+  [
+   "c10_kata",
+   "c10_jatuh",
+   "tegang"
+  ],
+  [
+   "c10_dua",
+   "c10_cabai",
+   "stop"
+  ]
+ ],
+ "baris": [
+  {
+   "shot": "c10_hook",
+   "who": "narator",
+   "text": "Pegawai baruku, kumisnya dua. Namanya, Bukan Ojat.",
+   "jeda": 0.45
+  },
+  {
+   "shot": "c10_lamar",
+   "who": "ojat",
+   "text": "Saya bukan Ojat! Ojat itu siapa, ya?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c10_terima",
+   "who": "rara",
+   "text": "Ya udah. Besok mulai kerja!",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c10_hari",
+   "who": "narator",
+   "text": "Hari pertama, dia nanya bumbu. Dua puluh kali.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c10_tanya",
+   "who": "ojat",
+   "text": "Neng, bumbu rahasianya apa? Cuma penasaran!",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c10_rahasia",
+   "who": "rara",
+   "text": "Itu rahasia Nini. Aku aja nggak tahu.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c10_panci",
+   "who": "narator",
+   "text": "Hari kedua, dia sembunyi di dalam panci.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c10_kumis",
+   "who": "nini",
+   "text": "Lho. Pancinya kok punya kumis?",
+   "jeda": 0.8
+  },
+  {
+   "shot": "c10_grup",
+   "who": "dimas",
+   "text": "Kak, maaf. Resepnya kekirim ke grup kampung.",
+   "jeda": 0.3
+  },
+  {
+   "shot": "c10_kaget",
+   "who": "rara",
+   "text": "Dimas!",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c10_sore",
+   "who": "narator",
+   "text": "Sorenya, sekampung masak resep Nini.",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c10_kaus",
+   "who": "kadus",
+   "text": "Resepnya aneh. Kaus kaki kiri, direndam tiga jam.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c10_rasa",
+   "who": "ojat",
+   "text": "Pantesan. Kuahnya rasa kaki!",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c10_jadwal",
+   "who": "nini",
+   "text": "Itu bukan resep. Itu jadwal nyuci Nini.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "c10_asli",
+   "who": "rara",
+   "text": "Terus, yang tahu resep aslinya siapa?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c10_satu",
+   "who": "nini",
+   "text": "Cuma satu. Dan dia nggak pernah cerita.",
+   "jeda": 0.7
+  },
+  {
+   "shot": "c10_saya",
+   "who": "pasal",
+   "text": "Saya.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "c10_kata",
+   "who": "pasal",
+   "text": "Rahasia dagang dilindungi tanpa didaftarkan. Asal rahasia, bernilai ekonomi, dan dijaga.",
+   "jeda": 0.5
+  },
+  {
+   "shot": "c10_kata2",
+   "who": "pasal",
+   "text": "Jadi, batasi siapa yang tahu. Buat perjanjian tertulis. Jangan dikirim ke grup.",
+   "jeda": 0.6
+  },
+  {
+   "shot": "c10_jatuh",
+   "who": "narator",
+   "text": "Terus, kumis Mang Ojat jatuh ke kuah.",
+   "jeda": 0.4
+  },
+  {
+   "shot": "c10_palsu",
+   "who": "ojat",
+   "text": "Yang jatuh, yang palsu, kan?",
+   "jeda": 0.35
+  },
+  {
+   "shot": "c10_dua",
+   "who": "rara",
+   "text": "Dua-duanya, Mang.",
+   "jeda": 0.9
+  },
+  {
+   "shot": "c10_cabai",
+   "who": "narator",
+   "text": "Besoknya, cabai kampungku terkenal. Semua orang ngaku, itu cabai dia!",
+   "jeda": 2.3
+  }
+ ]
+}
